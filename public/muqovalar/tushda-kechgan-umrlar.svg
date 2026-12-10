@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="Tushda kechgan umrlar — O'tkir Hoshimov">
+<title>Tushda kechgan umrlar — O'tkir Hoshimov</title>
+<defs><linearGradient id="bgtushdakechganumrlar" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a3a4a"/><stop offset="1" stop-color="#121218"/></linearGradient><radialGradient id="gltushdakechganumrlar" cx=".5" cy=".38" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><linearGradient id="sptushdakechganumrlar" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient></defs>
+<rect width="400" height="600" fill="url(#bgtushdakechganumrlar)"/>
+<rect width="400" height="600" fill="url(#gltushdakechganumrlar)"/>
+<rect x="42" y="28" width="330" height="544" fill="none" stroke="#e4bd5c" stroke-opacity=".75" stroke-width="1.6"/>
+<rect x="50" y="36" width="314" height="528" fill="none" stroke="#e4bd5c" stroke-opacity=".45" stroke-width=".8"/>
+<g transform="translate(56 42) scale(1 1)" fill="#e4bd5c"><path d="M0 0 L30 0 L22 4 L4 4 L4 22 L0 30 Z"/><path d="M10 10 L18 10 L10 18 Z" opacity=".8"/></g>
+<g transform="translate(358 42) scale(-1 1)" fill="#e4bd5c"><path d="M0 0 L30 0 L22 4 L4 4 L4 22 L0 30 Z"/><path d="M10 10 L18 10 L10 18 Z" opacity=".8"/></g>
+<g transform="translate(56 558) scale(1 -1)" fill="#e4bd5c"><path d="M0 0 L30 0 L22 4 L4 4 L4 22 L0 30 Z"/><path d="M10 10 L18 10 L10 18 Z" opacity=".8"/></g>
+<g transform="translate(358 558) scale(-1 -1)" fill="#e4bd5c"><path d="M0 0 L30 0 L22 4 L4 4 L4 22 L0 30 Z"/><path d="M10 10 L18 10 L10 18 Z" opacity=".8"/></g>
+<path d="M189 112 l5 6 l-5 6 l-5 -6 Z" fill="#e4bd5c" opacity=".85"/>
+<path d="M207 112 l5 6 l-5 6 l-5 -6 Z" fill="#e4bd5c" opacity=".85"/>
+<path d="M225 112 l5 6 l-5 6 l-5 -6 Z" fill="#e4bd5c" opacity=".85"/>
+<line x1="150" y1="410" x2="264" y2="410" stroke="#e4bd5c" stroke-width="1" opacity=".7"/>
+<text x="207" y="82" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="12" letter-spacing="4" fill="rgba(228,189,92,.8)">ROMAN</text>
+<text x="207" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" fill="#f5e3b0" font-size="46"><tspan x="207" y="247.3">Tushda</tspan><tspan x="207" y="300.6">kechgan</tspan><tspan x="207" y="354">umrlar</tspan></text>
+<text x="207" text-anchor="middle" font-family="Verdana, Arial, sans-serif" letter-spacing="2" fill="rgba(245,227,176,.85)" font-size="15"><tspan x="207" y="497.1">OʼTKIR HOSHIMOV</tspan></text>
+<text x="207" y="548" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="6" fill="rgba(228,189,92,.75)">ZARLIB</text>
+<rect x="0" y="0" width="26" height="600" fill="url(#sptushdakechganumrlar)"/>
+<line x1="26" y1="0" x2="26" y2="600" stroke="#000" stroke-opacity=".25"/>
+</svg>

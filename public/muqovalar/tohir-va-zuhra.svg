@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="Tohir va Zuhra — Sayyodiy">
+<title>Tohir va Zuhra — Sayyodiy</title>
+<defs><linearGradient id="bgtohirvazuhra" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7a1f4a"/><stop offset="1" stop-color="#2b0a1a"/></linearGradient><radialGradient id="gltohirvazuhra" cx=".5" cy=".38" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><linearGradient id="sptohirvazuhra" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient></defs>
+<rect width="400" height="600" fill="url(#bgtohirvazuhra)"/>
+<rect width="400" height="600" fill="url(#gltohirvazuhra)"/>
+<g fill="#e4bd5c" fill-opacity=".16" stroke="#e4bd5c" stroke-width="1.1"><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(0 207 205)"/><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(30 207 205)"/><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(60 207 205)"/><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(90 207 205)"/><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(120 207 205)"/><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(150 207 205)"/><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(180 207 205)"/><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(210 207 205)"/><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(240 207 205)"/><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(270 207 205)"/><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(300 207 205)"/><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(330 207 205)"/></g>
+<circle cx="207" cy="205" r="58" fill="#2b0a1a" stroke="#e4bd5c" stroke-width="2"/>
+<circle cx="207" cy="205" r="48" fill="none" stroke="#e4bd5c" stroke-opacity=".6"/>
+<polygon points="207,167 215,185.7 233.9,178.1 226.3,197 245,205 226.3,213 233.9,231.9 215,224.3 207,243 199,224.3 180.1,231.9 187.7,213 169,205 187.7,197 180.1,178.1 199,185.7" fill="#e4bd5c" opacity=".9"/>
+<circle cx="207" cy="205" r="9" fill="#2b0a1a"/>
+<rect x="44" y="30" width="326" height="540" rx="6" fill="none" stroke="#e4bd5c" stroke-opacity=".5"/>
+<text x="207" y="82" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="12" letter-spacing="4" fill="rgba(228,189,92,.8)">DOSTON</text>
+<text x="207" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" fill="#f5e3b0" font-size="40"><tspan x="207" y="372.4">Tohir va</tspan><tspan x="207" y="418.8">Zuhra</tspan></text>
+<text x="207" text-anchor="middle" font-family="Verdana, Arial, sans-serif" letter-spacing="2" fill="rgba(245,227,176,.85)" font-size="15"><tspan x="207" y="505.1">SAYYODIY</tspan></text>
+<text x="207" y="548" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="6" fill="rgba(228,189,92,.75)">ZARLIB</text>
+<rect x="0" y="0" width="26" height="600" fill="url(#sptohirvazuhra)"/>
+<line x1="26" y1="0" x2="26" y2="600" stroke="#000" stroke-opacity=".25"/>
+</svg>

@@ -1,0 +1,206 @@
+"use client"
+
+import Link from "next/link"
+import { useCallback, useEffect, useRef, useState } from "react"
+import { LogIn, Sparkles } from "lucide-react"
+
+import { AiMatn } from "@/components/ai/ai-matn"
+import { buttonVariants } from "@/components/ui/button"
+import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle } from "@/components/ui/sheet"
+import { aiOqim } from "@/lib/ai-client"
+import { AI_MATN_MAX } from "@/lib/ai-shared"
+
+type Holat = { ai: boolean; user: boolean }
+type Tanlov = { text: string; kontekst: string; x: number; y: number; pastda: boolean }
+
+const MATN_SELECTOR = "article.oqish-matn"
+
+/** Belgilash atrofidagi 2–3 xatboshi (oldingi, belgilangan(lar), keyingi) */
+function kontekstOl(range: Range, article: Element): string {
+  const blok = (n: Node | null) => {
+    const el = n instanceof Element ? n : n?.parentElement
+    const p = el?.closest("p, li, h1")
+    return p && article.contains(p) ? p : null
+  }
+  const bosh = blok(range.startContainer)
+  const oxir = blok(range.endContainer) ?? bosh
+  if (!bosh || !oxir) return ""
+  const qismlar: string[] = []
+  const oldingi = bosh.previousElementSibling
+  if (oldingi?.matches("p")) qismlar.push(oldingi.textContent ?? "")
+  for (let el: Element | null = bosh; el; el = el.nextElementSibling) {
+    qismlar.push(el.textContent ?? "")
+    if (el === oxir) break
+  }
+  const keyingi = oxir.nextElementSibling
+  if (keyingi?.matches("p")) qismlar.push(keyingi.textContent ?? "")
+  return qismlar.map((s) => s.trim()).filter(Boolean).join("\n\n").slice(0, 4000)
+}
+
+/**
+ * O'qish oynasida matn belgilanganda "Tushuntir" tugmasi; bosilsa panelda AI izohi.
+ * AI o'chiq bo'lsa — hech narsa ko'rsatilmaydi. Telefonda belgilash tugagach (selectionchange) ishlaydi.
+ */
+export function Tushuntir({ bookId, bob }: { bookId: string; bob: number }) {
+  const [holat, setHolat] = useState<Holat | null>(null)
+  const [tanlov, setTanlov] = useState<Tanlov | null>(null)
+  const [ochiq, setOchiq] = useState(false)
+  const [parcha, setParcha] = useState("")
+  const [javob, setJavob] = useState("")
+  const [xato, setXato] = useState("")
+  const [band, setBand] = useState(false)
+  const abort = useRef<AbortController | null>(null)
+  const kontekstRef = useRef("")
+
+  useEffect(() => {
+    let tirik = true
+    fetch("/api/ai/holat")
+      .then((r) => (r.ok ? r.json() : null))
+      .then((h: Holat | null) => tirik && setHolat(h ?? { ai: false, user: false }))
+      .catch(() => tirik && setHolat({ ai: false, user: false }))
+    return () => {
+      tirik = false
+      abort.current?.abort()
+    }
+  }, [])
+
+  const tekshir = useCallback(() => {
+    const sel = window.getSelection()
+    const article = document.querySelector(MATN_SELECTOR)
+    if (!sel || sel.isCollapsed || sel.rangeCount === 0 || !article) return setTanlov(null)
+    const range = sel.getRangeAt(0)
+    if (!article.contains(range.commonAncestorContainer)) return setTanlov(null)
+    const text = sel.toString().replace(/\s+/g, " ").trim()
+    if (text.length < 2) return setTanlov(null)
+    const r = range.getBoundingClientRect()
+    // Tugma belgilash ostida (telefonda tepada tizim menyusi chiqadi); joy bo'lmasa — tepasida
+    const pastda = r.bottom + 56 < window.innerHeight - 70
+    setTanlov({
+      text,
+      kontekst: kontekstOl(range, article),
+      x: Math.min(window.innerWidth - 70, Math.max(70, r.left + r.width / 2)),
+      y: pastda ? r.bottom + 10 : Math.max(64, r.top - 50),
+      pastda,
+    })
+  }, [])
+
+  useEffect(() => {
+    if (!holat?.ai) return
+    let t: ReturnType<typeof setTimeout> | undefined
+    // selectionchange telefonda belgilash tutqichlarini surganda ko'p marta keladi — biroz kutamiz
+    const onChange = () => {
+      clearTimeout(t)
+      t = setTimeout(tekshir, 300)
+    }
+    const onScroll = () => setTanlov(null)
+    document.addEventListener("selectionchange", onChange)
+    window.addEventListener("scroll", onScroll, { passive: true })
+    window.addEventListener("resize", onScroll)
+    return () => {
+      clearTimeout(t)
+      document.removeEventListener("selectionchange", onChange)
+      window.removeEventListener("scroll", onScroll)
+      window.removeEventListener("resize", onScroll)
+    }
+  }, [holat?.ai, tekshir])
+
+  async function tushuntir() {
+    if (!tanlov) return
+    const text = tanlov.text
+    kontekstRef.current = tanlov.kontekst
+    setParcha(text)
+    setJavob("")
+    setXato("")
+    setOchiq(true)
+    setTanlov(null)
+    window.getSelection()?.removeAllRanges()
+    if (!holat?.user) return
+    if (text.length > AI_MATN_MAX) return setXato(`Belgilangan matn ${AI_MATN_MAX} belgidan oshmasin — qisqaroq parcha tanlang.`)
+
+    abort.current?.abort()
+    const ctrl = new AbortController()
+    abort.current = ctrl
+    setBand(true)
+    const res = await aiOqim(
+      "/api/ai/tushuntir",
+      { bookId, bob, tanlangan: text, kontekst: kontekstRef.current },
+      setJavob,
+      ctrl.signal
+    )
+    if (abort.current === ctrl) abort.current = null
+    setBand(false)
+    if (!res.ok && res.reason !== "toxtatildi") setXato(res.error)
+  }
+
+  if (!holat?.ai) return null
+
+  return (
+    <>
+      {tanlov && (
+        <button
+          type="button"
+          // Bosilganda belgilash o'chib ketmasin (kompyuterda)
+          onPointerDown={(e) => e.preventDefault()}
+          onClick={() => void tushuntir()}
+          style={{ left: tanlov.x, top: tanlov.y }}
+          className="fixed z-40 flex h-10 -translate-x-1/2 items-center gap-1.5 rounded-full bg-[var(--r-text)] px-4 font-sans text-sm font-semibold text-[var(--r-bg)] shadow-lg shadow-black/30 ring-1 ring-[var(--r-accent)]/50 animate-in fade-in zoom-in-95"
+        >
+          <Sparkles className="size-4 text-[var(--r-accent)]" /> Tushuntir
+        </button>
+      )}
+
+      <Sheet
+        open={ochiq}
+        onOpenChange={(o) => {
+          setOchiq(o)
+          if (!o) abort.current?.abort()
+        }}
+      >
+        <SheetContent
+          side="bottom"
+          className="max-h-[80dvh] gap-0 overflow-y-auto p-0 font-sans sm:mx-auto sm:max-w-2xl sm:rounded-t-2xl sm:border-x"
+        >
+          <SheetHeader className="border-b px-4 py-3 pr-12 sm:px-6">
+            <SheetTitle className="flex items-center gap-2 font-heading text-lg">
+              <Sparkles className="size-5 text-zar" /> Tushuntirish
+            </SheetTitle>
+            <SheetDescription className="line-clamp-3 border-l-2 border-zar/60 pl-3 text-sm italic">
+              «{parcha}»
+            </SheetDescription>
+          </SheetHeader>
+          <div className="flex flex-col gap-3 px-4 py-4 pb-[max(1.25rem,env(safe-area-inset-bottom))] sm:px-6" aria-live="polite">
+            {!holat.user ? (
+              <div className="flex flex-col items-start gap-3 text-sm">
+                <p>Yordamchidan foydalanish uchun kiring.</p>
+                <Link
+                  href={`/kirish?keyin=${encodeURIComponent(`/oqish/${bookId}?bob=${bob}`)}`}
+                  className={buttonVariants({ size: "sm", className: "h-9 px-3" })}
+                >
+                  <LogIn /> Kirish
+                </Link>
+              </div>
+            ) : javob ? (
+              <AiMatn text={javob} />
+            ) : (
+              band && (
+                <span className="inline-flex gap-1 py-2" aria-label="Javob yozilmoqda">
+                  <span className="size-1.5 animate-bounce rounded-full bg-muted-foreground [animation-delay:-0.3s]" />
+                  <span className="size-1.5 animate-bounce rounded-full bg-muted-foreground [animation-delay:-0.15s]" />
+                  <span className="size-1.5 animate-bounce rounded-full bg-muted-foreground" />
+                </span>
+              )
+            )}
+            {xato && (
+              <p role="alert" className="rounded-lg border border-destructive/30 bg-destructive/10 px-3 py-2 text-sm text-destructive">
+                {xato}
+              </p>
+            )}
+            {holat.user && !band && javob && (
+              <p className="text-xs text-muted-foreground">Izohni sun&apos;iy intellekt yozdi — muhim joylarda lug&apos;at bilan solishtiring.</p>
+            )}
+          </div>
+        </SheetContent>
+      </Sheet>
+    </>
+  )
+}

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="Besh bolali yigitcha — Xudoyberdi To'xtaboyev">
+<title>Besh bolali yigitcha — Xudoyberdi To'xtaboyev</title>
+<defs><linearGradient id="bgbeshbolaliyigitcha" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2d8a5a"/><stop offset="1" stop-color="#0c3320"/></linearGradient><radialGradient id="glbeshbolaliyigitcha" cx=".5" cy=".38" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><linearGradient id="spbeshbolaliyigitcha" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient></defs>
+<rect width="400" height="600" fill="url(#bgbeshbolaliyigitcha)"/>
+<rect width="400" height="600" fill="url(#glbeshbolaliyigitcha)"/>
+<polygon points="52,39.6 56.8,51.1 69.2,52.1 59.7,60.2 62.6,72.3 52,65.8 41.4,72.3 44.3,60.2 34.8,52.1 47.2,51.1" fill="#a06cd5" opacity=".85"/>
+<circle cx="333.9" cy="5.3" r="9.6" fill="#7bd389" opacity=".55"/>
+<circle cx="335" cy="85.7" r="9.3" fill="#ffffff" opacity=".55"/>
+<polygon points="301.5,56.2 304.3,62.9 311.5,63.5 306,68.2 307.7,75.2 301.5,71.4 295.3,75.2 297,68.2 291.5,63.5 298.7,62.9" fill="#4ecdc4" opacity=".85"/>
+<polygon points="16.1,162.4 22.9,178.8 40.6,180.2 27.1,191.8 31.3,209.1 16.1,199.8 0.9,209.1 5.1,191.8 -8.4,180.2 9.3,178.8" fill="#ff6b6b" opacity=".85"/>
+<circle cx="36.2" cy="276.1" r="6.6" fill="#a06cd5" opacity=".55"/>
+<circle cx="216.7" cy="0.2" r="4.2" fill="#4ecdc4" opacity=".55"/>
+<circle cx="384.8" cy="31.8" r="6" fill="#a06cd5" opacity=".55"/>
+<circle cx="21.8" cy="116.9" r="5.6" fill="#ffffff" opacity=".55"/>
+<polygon points="18.8,158.7 24.6,172.6 39.5,173.8 28.1,183.5 31.6,198.1 18.8,190.3 6,198.1 9.5,183.5 -1.9,173.8 13,172.6" fill="#4ecdc4" opacity=".85"/>
+<circle cx="373.5" cy="536.1" r="8.2" fill="#ffffff" opacity=".55"/>
+<polygon points="133.7,140.3 136.7,147.6 144.6,148.2 138.6,153.4 140.5,161.1 133.7,157 126.9,161.1 128.8,153.4 122.8,148.2 130.7,147.6" fill="#ffffff" opacity=".85"/>
+<circle cx="228.2" cy="48.8" r="13.9" fill="#a06cd5" opacity=".55"/>
+<circle cx="144.2" cy="447.8" r="13.7" fill="#ffffff" opacity=".55"/>
+<polygon points="172,513.7 174.9,520.6 182.4,521.2 176.7,526.1 178.4,533.4 172,529.5 165.6,533.4 167.3,526.1 161.6,521.2 169.1,520.6" fill="#ffd23f" opacity=".85"/>
+<polygon points="229.5,65.1 234.9,78.1 248.9,79.2 238.2,88.3 241.5,102 229.5,94.7 217.5,102 220.8,88.3 210.1,79.2 224.1,78.1" fill="#7bd389" opacity=".85"/>
+<polygon points="0.2,85.8 7.5,103.4 26.5,104.9 12.1,117.4 16.5,135.9 0.2,126 -16.1,135.9 -11.7,117.4 -26.1,104.9 -7.1,103.4" fill="#ffffff" opacity=".85"/>
+<circle cx="274.2" cy="29" r="11.8" fill="#ffffff" opacity=".55"/>
+<circle cx="254.1" cy="47.1" r="7.3" fill="#7bd389" opacity=".55"/>
+<rect x="58" y="206" width="298" height="190" rx="28" fill="#fff" fill-opacity=".95"/>
+<text x="207" y="82" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="12" letter-spacing="4" fill="#fff" font-weight="bold">BOLALAR ADABIYOTI</text>
+<text x="207" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" fill="#0c3320" font-size="36"><tspan x="207" y="281.4">Besh bolali</tspan><tspan x="207" y="323.1">yigitcha</tspan></text>
+<text x="207" text-anchor="middle" font-family="Verdana, Arial, sans-serif" letter-spacing="2" fill="#fff" font-size="15"><tspan x="207" y="497.1">XUDOYBERDI TOʼXTABOYEV</tspan></text>
+<text x="207" y="548" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="6" fill="rgba(255,255,255,.85)">ZARLIB</text>
+<rect x="0" y="0" width="26" height="600" fill="url(#spbeshbolaliyigitcha)"/>
+<line x1="26" y1="0" x2="26" y2="600" stroke="#000" stroke-opacity=".25"/>
+</svg>

@@ -1,0 +1,23 @@
+import type { Metadata } from "next"
+import { Suspense } from "react"
+
+import { AuthShell } from "@/components/auth-shell"
+
+import { ResetForm } from "./reset-form"
+
+export const metadata: Metadata = {
+  title: "Parolni tiklash",
+  description: "ZARLIB hisobingiz parolini tiklang.",
+  robots: { index: false, follow: false },
+}
+
+export default function ParolniTiklashPage() {
+  return (
+    <AuthShell>
+      {/* Forma manzildagi ?email= ni o'qiydi, shuning uchun Suspense ichida turadi. */}
+      <Suspense fallback={<div className="h-[420px] w-full max-w-sm rounded-3xl border bg-card/40" />}>
+        <ResetForm />
+      </Suspense>
+    </AuthShell>
+  )
+}

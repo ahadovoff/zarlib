@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="Sayohatnoma, Tanobchilar va she'rlar — Muhammad Aminxo'ja Muqimiy">
+<title>Sayohatnoma, Tanobchilar va she'rlar — Muhammad Aminxo'ja Muqimiy</title>
+<defs><linearGradient id="bgmuqimiysherlar" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a5a14"/><stop offset="1" stop-color="#3a2306"/></linearGradient><radialGradient id="glmuqimiysherlar" cx=".5" cy=".38" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><pattern id="ptmuqimiysherlar" width="53" height="53" patternUnits="userSpaceOnUse" patternTransform="rotate(33.75)"><polygon points="26.5,4.2 31.8,13.7 42.2,10.8 39.3,21.2 48.8,26.5 39.3,31.8 42.2,42.2 31.8,39.3 26.5,48.8 21.2,39.3 10.8,42.2 13.7,31.8 4.2,26.5 13.7,21.2 10.8,10.8 21.2,13.7" fill="none" stroke="#e4bd5c" stroke-width="1"/><path d="M0 0 L6.359999999999999 0 M0 0 L0 6.359999999999999" stroke="#e4bd5c"/></pattern><linearGradient id="spmuqimiysherlar" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient></defs>
+<rect width="400" height="600" fill="url(#bgmuqimiysherlar)"/>
+<rect width="400" height="600" fill="url(#glmuqimiysherlar)"/>
+<rect x="0" y="0" width="400" height="600" fill="url(#ptmuqimiysherlar)" opacity=".16"/>
+<path d="M74 210 Q207 168 340 210 L340 384 Q207 426 74 384 Z" fill="#3a2306" fill-opacity=".82" stroke="#e4bd5c" stroke-width="1.6"/>
+<path d="M84 218 Q207 180 330 218 L330 376 Q207 414 84 376 Z" fill="none" stroke="#e4bd5c" stroke-opacity=".5" stroke-width=".8"/>
+<polygon points="207,94 213.2,105.1 225.4,101.6 221.9,113.8 233,120 221.9,126.2 225.4,138.4 213.2,134.9 207,146 200.8,134.9 188.6,138.4 192.1,126.2 181,120 192.1,113.8 188.6,101.6 200.8,105.1" fill="none" stroke="#e4bd5c" stroke-width="1.6"/>
+<polygon points="207,108 209.8,113.1 215.5,111.5 213.9,117.2 219,120 213.9,122.8 215.5,128.5 209.8,126.9 207,132 204.2,126.9 198.5,128.5 200.1,122.8 195,120 200.1,117.2 198.5,111.5 204.2,113.1" fill="#e4bd5c" opacity=".85"/>
+<text x="207" y="82" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="12" letter-spacing="4" fill="rgba(228,189,92,.8)">SHEʼRIYAT</text>
+<text x="207" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" fill="#f5e3b0" font-size="34"><tspan x="207" y="269.1">Sayohatnoma,</tspan><tspan x="207" y="308.6">Tanobchilar</tspan><tspan x="207" y="348">va sheʼrlar</tspan></text>
+<text x="207" text-anchor="middle" font-family="Verdana, Arial, sans-serif" letter-spacing="2" fill="rgba(245,227,176,.85)" font-size="15"><tspan x="207" y="497.1">MUHAMMAD AMINXOʼJA MUQIMIY</tspan></text>
+<text x="207" y="548" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="6" fill="rgba(228,189,92,.75)">ZARLIB</text>
+<rect x="0" y="0" width="26" height="600" fill="url(#spmuqimiysherlar)"/>
+<line x1="26" y1="0" x2="26" y2="600" stroke="#000" stroke-opacity=".25"/>
+</svg>

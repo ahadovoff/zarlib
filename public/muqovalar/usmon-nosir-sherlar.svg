@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="She'rlar — Usmon Nosir">
+<title>She'rlar — Usmon Nosir</title>
+<defs><linearGradient id="bgusmonnosirsherlar" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7a1f2b"/><stop offset="1" stop-color="#2b0a10"/></linearGradient><radialGradient id="glusmonnosirsherlar" cx=".5" cy=".38" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><pattern id="ptusmonnosirsherlar" width="58" height="58" patternUnits="userSpaceOnUse" patternTransform="rotate(0)"><polygon points="29,4.6 34.8,15 46.2,11.8 43,23.2 53.4,29 43,34.8 46.2,46.2 34.8,43 29,53.4 23.2,43 11.8,46.2 15,34.8 4.6,29 15,23.2 11.8,11.8 23.2,15" fill="none" stroke="#e4bd5c" stroke-width="1"/><path d="M0 0 L6.96 0 M0 0 L0 6.96" stroke="#e4bd5c"/></pattern><linearGradient id="spusmonnosirsherlar" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient></defs>
+<rect width="400" height="600" fill="url(#bgusmonnosirsherlar)"/>
+<rect width="400" height="600" fill="url(#glusmonnosirsherlar)"/>
+<rect x="0" y="0" width="400" height="600" fill="url(#ptusmonnosirsherlar)" opacity=".16"/>
+<path d="M74 210 Q207 168 340 210 L340 384 Q207 426 74 384 Z" fill="#2b0a10" fill-opacity=".82" stroke="#e4bd5c" stroke-width="1.6"/>
+<path d="M84 218 Q207 180 330 218 L330 376 Q207 414 84 376 Z" fill="none" stroke="#e4bd5c" stroke-opacity=".5" stroke-width=".8"/>
+<polygon points="207,94 213.2,105.1 225.4,101.6 221.9,113.8 233,120 221.9,126.2 225.4,138.4 213.2,134.9 207,146 200.8,134.9 188.6,138.4 192.1,126.2 181,120 192.1,113.8 188.6,101.6 200.8,105.1" fill="none" stroke="#e4bd5c" stroke-width="1.6"/>
+<polygon points="207,108 209.8,113.1 215.5,111.5 213.9,117.2 219,120 213.9,122.8 215.5,128.5 209.8,126.9 207,132 204.2,126.9 198.5,128.5 200.1,122.8 195,120 200.1,117.2 198.5,111.5 204.2,113.1" fill="#e4bd5c" opacity=".85"/>
+<text x="207" y="82" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="12" letter-spacing="4" fill="rgba(228,189,92,.8)">SHEʼRIYAT</text>
+<text x="207" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" fill="#f5e3b0" font-size="46"><tspan x="207" y="312.6">Sheʼrlar</tspan></text>
+<text x="207" text-anchor="middle" font-family="Verdana, Arial, sans-serif" letter-spacing="2" fill="rgba(245,227,176,.85)" font-size="15"><tspan x="207" y="497.1">USMON NOSIR</tspan></text>
+<text x="207" y="548" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="6" fill="rgba(228,189,92,.75)">ZARLIB</text>
+<rect x="0" y="0" width="26" height="600" fill="url(#spusmonnosirsherlar)"/>
+<line x1="26" y1="0" x2="26" y2="600" stroke="#000" stroke-opacity=".25"/>
+</svg>

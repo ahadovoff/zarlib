@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="Sehrgarlar jangi — Xudoyberdi To'xtaboyev">
+<title>Sehrgarlar jangi — Xudoyberdi To'xtaboyev</title>
+<defs><linearGradient id="bgsehrgarlarjangi" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5a2d8a"/><stop offset="1" stop-color="#1f0c33"/></linearGradient><radialGradient id="glsehrgarlarjangi" cx=".5" cy=".38" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><linearGradient id="spsehrgarlarjangi" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient></defs>
+<rect width="400" height="600" fill="url(#bgsehrgarlarjangi)"/>
+<rect width="400" height="600" fill="url(#glsehrgarlarjangi)"/>
+<polygon points="326.5,95.9 331.8,108.7 345.7,109.9 335.1,118.9 338.4,132.4 326.5,125.2 314.6,132.4 317.9,118.9 307.3,109.9 321.2,108.7" fill="#7bd389" opacity=".85"/>
+<polygon points="338.4,100.9 340.3,105.4 345.2,105.8 341.4,109 342.6,113.7 338.4,111.2 334.2,113.7 335.4,109 331.6,105.8 336.5,105.4" fill="#ffffff" opacity=".85"/>
+<circle cx="352.1" cy="442" r="6.1" fill="#7bd389" opacity=".55"/>
+<polygon points="190.1,172.2 197.3,189.5 216,191 201.7,203.2 206.1,221.4 190.1,211.6 174.1,221.4 178.5,203.2 164.2,191 182.9,189.5" fill="#ff6b6b" opacity=".85"/>
+<circle cx="53.2" cy="405.4" r="9.8" fill="#a06cd5" opacity=".55"/>
+<circle cx="304.9" cy="30.2" r="5.7" fill="#7bd389" opacity=".55"/>
+<polygon points="33.2,526 38.4,538.6 52,539.7 41.7,548.6 44.8,561.8 33.2,554.7 21.6,561.8 24.7,548.6 14.4,539.7 28,538.6" fill="#ffd23f" opacity=".85"/>
+<polygon points="392.5,125.3 397.7,137.7 411,138.8 400.8,147.5 404,160.6 392.5,153.6 381,160.6 384.2,147.5 374,138.8 387.3,137.7" fill="#7bd389" opacity=".85"/>
+<polygon points="132.3,6.3 135.7,14.6 144.7,15.3 137.9,21.1 139.9,29.8 132.3,25.2 124.7,29.8 126.7,21.1 119.9,15.3 128.9,14.6" fill="#ff6b6b" opacity=".85"/>
+<circle cx="105.4" cy="552.8" r="14.6" fill="#4ecdc4" opacity=".55"/>
+<polygon points="253.6,485.7 260.2,501.7 277.5,503 264.3,514.3 268.4,531.1 253.6,522.1 238.8,531.1 242.9,514.3 229.7,503 247,501.7" fill="#ffffff" opacity=".85"/>
+<circle cx="157.9" cy="143.7" r="13.5" fill="#7bd389" opacity=".55"/>
+<circle cx="361.5" cy="219.6" r="14.8" fill="#ffd23f" opacity=".55"/>
+<circle cx="260.1" cy="196.9" r="15.3" fill="#a06cd5" opacity=".55"/>
+<polygon points="367.8,584.7 369.6,589 374.2,589.3 370.7,592.3 371.7,596.8 367.8,594.4 363.9,596.8 364.9,592.3 361.4,589.3 366,589" fill="#ff6b6b" opacity=".85"/>
+<circle cx="281.2" cy="185.4" r="12.3" fill="#ffffff" opacity=".55"/>
+<polygon points="386.5,276.6 388.9,282.5 395.2,283 390.4,287.1 391.9,293.2 386.5,289.9 381.1,293.2 382.6,287.1 377.8,283 384.1,282.5" fill="#4ecdc4" opacity=".85"/>
+<circle cx="268.7" cy="44.5" r="15.4" fill="#4ecdc4" opacity=".55"/>
+<rect x="58" y="206" width="298" height="190" rx="28" fill="#fff" fill-opacity=".95"/>
+<text x="207" y="82" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="12" letter-spacing="4" fill="#fff" font-weight="bold">BOLALAR ADABIYOTI</text>
+<text x="207" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" fill="#1f0c33" font-size="36"><tspan x="207" y="281.4">Sehrgarlar</tspan><tspan x="207" y="323.1">jangi</tspan></text>
+<text x="207" text-anchor="middle" font-family="Verdana, Arial, sans-serif" letter-spacing="2" fill="#fff" font-size="15"><tspan x="207" y="497.1">XUDOYBERDI TOʼXTABOYEV</tspan></text>
+<text x="207" y="548" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="6" fill="rgba(255,255,255,.85)">ZARLIB</text>
+<rect x="0" y="0" width="26" height="600" fill="url(#spsehrgarlarjangi)"/>
+<line x1="26" y1="0" x2="26" y2="600" stroke="#000" stroke-opacity=".25"/>
+</svg>

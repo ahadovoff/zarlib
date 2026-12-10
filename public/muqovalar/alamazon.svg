@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="Alamazon va uning pismadonlari — Anvar Obidjon">
+<title>Alamazon va uning pismadonlari — Anvar Obidjon</title>
+<defs><linearGradient id="bgalamazon" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d4542a"/><stop offset="1" stop-color="#6b1d08"/></linearGradient><radialGradient id="glalamazon" cx=".5" cy=".38" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><linearGradient id="spalamazon" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient></defs>
+<rect width="400" height="600" fill="url(#bgalamazon)"/>
+<rect width="400" height="600" fill="url(#glalamazon)"/>
+<circle cx="191.3" cy="123.5" r="8.4" fill="#a06cd5" opacity=".55"/>
+<polygon points="89.1,458 91.6,463.9 97.9,464.4 93.1,468.6 94.6,474.8 89.1,471.5 83.6,474.8 85.1,468.6 80.3,464.4 86.6,463.9" fill="#ffd23f" opacity=".85"/>
+<circle cx="8.9" cy="415.8" r="8.1" fill="#7bd389" opacity=".55"/>
+<circle cx="26.9" cy="109.8" r="18.1" fill="#a06cd5" opacity=".55"/>
+<circle cx="193.4" cy="116.8" r="17.9" fill="#7bd389" opacity=".55"/>
+<circle cx="230.7" cy="507" r="17" fill="#a06cd5" opacity=".55"/>
+<circle cx="24.1" cy="331.5" r="17.7" fill="#ffffff" opacity=".55"/>
+<circle cx="45.2" cy="506.2" r="19.4" fill="#a06cd5" opacity=".55"/>
+<polygon points="156.1,439.8 162.3,454.6 178.3,455.9 166.1,466.3 169.8,482 156.1,473.6 142.4,482 146.1,466.3 133.9,455.9 149.9,454.6" fill="#4ecdc4" opacity=".85"/>
+<circle cx="323.6" cy="434.2" r="5.6" fill="#ffffff" opacity=".55"/>
+<polygon points="350.7,401.8 354.5,410.9 364.3,411.7 356.8,418.1 359.1,427.7 350.7,422.5 342.3,427.7 344.6,418.1 337.1,411.7 346.9,410.9" fill="#ff6b6b" opacity=".85"/>
+<polygon points="33.7,371 39.9,385.9 56,387.2 43.7,397.7 47.5,413.3 33.7,404.9 19.9,413.3 23.7,397.7 11.4,387.2 27.5,385.9" fill="#4ecdc4" opacity=".85"/>
+<circle cx="256.1" cy="477.2" r="12.2" fill="#4ecdc4" opacity=".55"/>
+<circle cx="53.5" cy="369" r="16.2" fill="#4ecdc4" opacity=".55"/>
+<circle cx="116.4" cy="156.2" r="16.7" fill="#a06cd5" opacity=".55"/>
+<circle cx="228.7" cy="508.3" r="13.6" fill="#ff6b6b" opacity=".55"/>
+<circle cx="263.5" cy="115" r="16.3" fill="#ff6b6b" opacity=".55"/>
+<rect x="58" y="206" width="298" height="190" rx="28" fill="#fff" fill-opacity=".95"/>
+<text x="207" y="82" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="12" letter-spacing="4" fill="#fff" font-weight="bold">BOLALAR ADABIYOTI</text>
+<text x="207" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" fill="#6b1d08" font-size="36"><tspan x="207" y="260.5">Alamazon va</tspan><tspan x="207" y="302.2">uning</tspan><tspan x="207" y="344">pismadonlari</tspan></text>
+<text x="207" text-anchor="middle" font-family="Verdana, Arial, sans-serif" letter-spacing="2" fill="#fff" font-size="15"><tspan x="207" y="497.1">ANVAR OBIDJON</tspan></text>
+<text x="207" y="548" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="6" fill="rgba(255,255,255,.85)">ZARLIB</text>
+<rect x="0" y="0" width="26" height="600" fill="url(#spalamazon)"/>
+<line x1="26" y1="0" x2="26" y2="600" stroke="#000" stroke-opacity=".25"/>
+</svg>

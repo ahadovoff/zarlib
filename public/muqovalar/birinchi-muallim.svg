@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="Birinchi muallim — Abdulla Avloniy">
+<title>Birinchi muallim — Abdulla Avloniy</title>
+<defs><linearGradient id="bgbirinchimuallim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d5c3a"/><stop offset="1" stop-color="#082615"/></linearGradient><radialGradient id="glbirinchimuallim" cx=".5" cy=".38" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><linearGradient id="spbirinchimuallim" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient></defs>
+<rect width="400" height="600" fill="url(#bgbirinchimuallim)"/>
+<rect width="400" height="600" fill="url(#glbirinchimuallim)"/>
+<line x1="30" y1="150" x2="400" y2="150" stroke="#f5e3b0" stroke-opacity=".13"/>
+<line x1="30" y1="172" x2="400" y2="172" stroke="#f5e3b0" stroke-opacity=".13"/>
+<line x1="30" y1="194" x2="400" y2="194" stroke="#f5e3b0" stroke-opacity=".13"/>
+<line x1="30" y1="216" x2="400" y2="216" stroke="#f5e3b0" stroke-opacity=".13"/>
+<line x1="30" y1="238" x2="400" y2="238" stroke="#f5e3b0" stroke-opacity=".13"/>
+<line x1="30" y1="260" x2="400" y2="260" stroke="#f5e3b0" stroke-opacity=".13"/>
+<line x1="30" y1="282" x2="400" y2="282" stroke="#f5e3b0" stroke-opacity=".13"/>
+<line x1="30" y1="304" x2="400" y2="304" stroke="#f5e3b0" stroke-opacity=".13"/>
+<line x1="30" y1="326" x2="400" y2="326" stroke="#f5e3b0" stroke-opacity=".13"/>
+<line x1="30" y1="348" x2="400" y2="348" stroke="#f5e3b0" stroke-opacity=".13"/>
+<line x1="30" y1="370" x2="400" y2="370" stroke="#f5e3b0" stroke-opacity=".13"/>
+<line x1="30" y1="392" x2="400" y2="392" stroke="#f5e3b0" stroke-opacity=".13"/>
+<line x1="30" y1="414" x2="400" y2="414" stroke="#f5e3b0" stroke-opacity=".13"/>
+<line x1="30" y1="436" x2="400" y2="436" stroke="#f5e3b0" stroke-opacity=".13"/>
+<line x1="30" y1="458" x2="400" y2="458" stroke="#f5e3b0" stroke-opacity=".13"/>
+<line x1="30" y1="480" x2="400" y2="480" stroke="#f5e3b0" stroke-opacity=".13"/>
+<line x1="30" y1="502" x2="400" y2="502" stroke="#f5e3b0" stroke-opacity=".13"/>
+<line x1="30" y1="524" x2="400" y2="524" stroke="#f5e3b0" stroke-opacity=".13"/>
+<line x1="30" y1="546" x2="400" y2="546" stroke="#f5e3b0" stroke-opacity=".13"/>
+<line x1="70" y1="0" x2="70" y2="600" stroke="#ff7b7b" stroke-opacity=".5" stroke-width="1.5"/>
+<circle cx="44" cy="70" r="6" fill="#000" fill-opacity=".35"/>
+<circle cx="44" cy="140" r="6" fill="#000" fill-opacity=".35"/>
+<circle cx="44" cy="210" r="6" fill="#000" fill-opacity=".35"/>
+<circle cx="44" cy="280" r="6" fill="#000" fill-opacity=".35"/>
+<circle cx="44" cy="350" r="6" fill="#000" fill-opacity=".35"/>
+<circle cx="44" cy="420" r="6" fill="#000" fill-opacity=".35"/>
+<circle cx="44" cy="490" r="6" fill="#000" fill-opacity=".35"/>
+<rect x="90" y="204" width="270" height="180" rx="8" fill="#fbf6e8"/>
+<rect x="98" y="212" width="254" height="164" rx="5" fill="none" stroke="#1d5c3a" stroke-width="1.5"/>
+<line x1="120" y1="240" x2="330" y2="240" stroke="#1d5c3a" stroke-opacity=".25"/>
+<text x="225" y="82" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="12" letter-spacing="4" fill="rgba(228,189,92,.8)">DARSLIK</text>
+<text x="225" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" fill="#082615" font-size="34"><tspan x="225" y="291.8">Birinchi</tspan><tspan x="225" y="331.3">muallim</tspan></text>
+<text x="225" text-anchor="middle" font-family="Verdana, Arial, sans-serif" letter-spacing="2" fill="rgba(245,227,176,.85)" font-size="15"><tspan x="225" y="497.1">ABDULLA AVLONIY</tspan></text>
+<text x="225" y="548" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="6" fill="rgba(228,189,92,.75)">ZARLIB</text>
+<rect x="0" y="0" width="26" height="600" fill="url(#spbirinchimuallim)"/>
+<line x1="26" y1="0" x2="26" y2="600" stroke="#000" stroke-opacity=".25"/>
+</svg>

@@ -1,0 +1,233 @@
+"use client"
+
+import { useEffect, useMemo, useState } from "react"
+import { useSearchParams } from "next/navigation"
+import { SearchX, Search, X } from "lucide-react"
+
+import { BookCard } from "@/components/book-card"
+import { Button } from "@/components/ui/button"
+import { Input } from "@/components/ui/input"
+import {
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from "@/components/ui/select"
+import {
+  type BookSummary,
+  compareUz,
+  normalize,
+  yilKaliti,
+} from "@/lib/kitob-utils"
+
+const HAMMASI = "hammasi"
+
+const HOLAT_ITEMS = [
+  { value: HAMMASI, label: "Barcha holatlar" },
+  { value: "matn", label: "To'liq matn bor" },
+  { value: "mavjud", label: "Faqat tavsif" },
+]
+
+const SARALASH_ITEMS = [
+  { value: "nomi", label: "Nomi bo'yicha" },
+  { value: "muallif", label: "Muallif bo'yicha" },
+  { value: "yil", label: "Yil bo'yicha" },
+]
+
+type Saralash = "nomi" | "muallif" | "yil"
+
+/** URL parametrini yangilaydi — sahifa qayta yuklanmaydi, tarixga yangi yozuv qo'shilmaydi */
+function setParams(updates: Record<string, string | null>) {
+  const params = new URLSearchParams(window.location.search)
+  for (const [key, value] of Object.entries(updates)) {
+    if (value) params.set(key, value)
+    else params.delete(key)
+  }
+  const qs = params.toString()
+  window.history.replaceState(null, "", qs ? `?${qs}` : window.location.pathname)
+}
+
+export function KatalogClient({
+  books,
+  janrlar,
+  mualliflar,
+}: {
+  books: BookSummary[]
+  janrlar: string[]
+  mualliflar: string[]
+}) {
+  const searchParams = useSearchParams()
+  const janr = searchParams.get("janr") ?? ""
+  const muallif = searchParams.get("muallif") ?? ""
+  const holatParam = searchParams.get("holat")
+  const holat = holatParam === "matn" || holatParam === "mavjud" ? holatParam : ""
+  const saralashParam = searchParams.get("saralash")
+  const saralash: Saralash =
+    saralashParam === "muallif" || saralashParam === "yil" ? saralashParam : "nomi"
+
+  // Qidiruv maydoni mahalliy holatda (har harfda tez javob), URL ga ham yoziladi
+  const [query, setQuery] = useState(() => searchParams.get("q") ?? "")
+
+  // Tashqaridan kelgan o'zgarish (masalan, bosh sahifadan yangi qidiruv) bo'lsa — sinxronlash.
+  // window.location bilan solishtiramiz: u har doim eng so'nggi qiymatni ko'rsatadi.
+  useEffect(() => {
+    const urlQ = new URLSearchParams(window.location.search).get("q") ?? ""
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- URL bilan sinxronlash
+    setQuery((cur) => (cur === urlQ ? cur : urlQ))
+  }, [searchParams])
+
+  const janrItems = useMemo(
+    () => [{ value: HAMMASI, label: "Barcha janrlar" }, ...janrlar.map((j) => ({ value: j, label: j }))],
+    [janrlar]
+  )
+  const muallifItems = useMemo(
+    () => [
+      { value: HAMMASI, label: "Barcha mualliflar" },
+      ...mualliflar.map((m) => ({ value: m, label: m })),
+    ],
+    [mualliflar]
+  )
+
+  const natija = useMemo(() => {
+    const sozlar = normalize(query).split(" ").filter(Boolean)
+    const filtered = books.filter((b) => {
+      if (janr && b.janr !== janr) return false
+      if (muallif && b.muallif !== muallif) return false
+      if (holat && b.holat !== holat) return false
+      if (sozlar.length > 0) {
+        const matn = normalize(`${b.nomi} ${b.muallif}`)
+        if (!sozlar.every((s) => matn.includes(s))) return false
+      }
+      return true
+    })
+    return filtered.sort((a, b) => {
+      if (saralash === "muallif") return compareUz(a.muallif, b.muallif) || compareUz(a.nomi, b.nomi)
+      if (saralash === "yil") return yilKaliti(a.yil) - yilKaliti(b.yil) || compareUz(a.nomi, b.nomi)
+      return compareUz(a.nomi, b.nomi)
+    })
+  }, [books, query, janr, muallif, holat, saralash])
+
+  const filtrBor = Boolean(query || janr || muallif || holat)
+
+  function tozalash() {
+    setQuery("")
+    setParams({ q: null, janr: null, muallif: null, holat: null })
+  }
+
+  return (
+    <div className="flex flex-col gap-6">
+      <div className="flex flex-col gap-3">
+        <div className="relative">
+          <Search className="pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2 text-muted-foreground" />
+          <Input
+            type="search"
+            value={query}
+            onChange={(e) => {
+              setQuery(e.target.value)
+              setParams({ q: e.target.value.trim() ? e.target.value : null })
+            }}
+            placeholder="Kitob yoki muallif nomi…"
+            aria-label="Kitob yoki muallif nomi bo'yicha qidirish"
+            className="h-11 pl-9 text-base"
+          />
+        </div>
+
+        <div className="grid grid-cols-2 gap-2 lg:grid-cols-4">
+          <FilterSelect
+            label="Janr"
+            items={janrItems}
+            value={janr || HAMMASI}
+            onChange={(v) => setParams({ janr: v === HAMMASI ? null : v })}
+          />
+          <FilterSelect
+            label="Muallif"
+            items={muallifItems}
+            value={muallif || HAMMASI}
+            onChange={(v) => setParams({ muallif: v === HAMMASI ? null : v })}
+          />
+          <FilterSelect
+            label="Holat"
+            items={HOLAT_ITEMS}
+            value={holat || HAMMASI}
+            onChange={(v) => setParams({ holat: v === HAMMASI ? null : v })}
+          />
+          <FilterSelect
+            label="Saralash"
+            items={SARALASH_ITEMS}
+            value={saralash}
+            onChange={(v) => setParams({ saralash: v === "nomi" ? null : v })}
+          />
+        </div>
+
+        <div className="flex min-h-8 items-center justify-between gap-2 text-sm text-muted-foreground">
+          <p aria-live="polite">
+            <span className="font-medium text-foreground">{natija.length}</span> ta kitob topildi
+          </p>
+          {filtrBor && (
+            <Button variant="ghost" size="sm" onClick={tozalash}>
+              <X /> Filtrlarni tozalash
+            </Button>
+          )}
+        </div>
+      </div>
+
+      {natija.length > 0 ? (
+        <ul className="grid grid-cols-2 gap-x-2 gap-y-4 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5">
+          {natija.map((book) => (
+            <li key={book.id}>
+              <BookCard book={book} />
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <div className="flex flex-col items-center gap-4 rounded-2xl border border-dashed px-6 py-16 text-center">
+          <span className="flex size-14 items-center justify-center rounded-full bg-muted text-zar">
+            <SearchX className="size-7" />
+          </span>
+          <div className="flex flex-col gap-1">
+            <h2 className="font-heading text-xl font-semibold">Topilmadi</h2>
+            <p className="max-w-sm text-sm text-muted-foreground">
+              So&apos;rovingizga mos kitob topilmadi. Boshqa so&apos;z bilan qidirib ko&apos;ring yoki filtrlarni
+              tozalang.
+            </p>
+          </div>
+          <Button variant="outline" onClick={tozalash}>
+            Filtrlarni tozalash
+          </Button>
+        </div>
+      )}
+    </div>
+  )
+}
+
+function FilterSelect({
+  label,
+  items,
+  value,
+  onChange,
+}: {
+  label: string
+  items: { value: string; label: string }[]
+  value: string
+  onChange: (value: string) => void
+}) {
+  return (
+    <Select
+      items={items}
+      value={value}
+      onValueChange={(v) => onChange(typeof v === "string" ? v : HAMMASI)}
+    >
+      <SelectTrigger aria-label={label} className="h-9 w-full min-w-0">
+        <SelectValue />
+      </SelectTrigger>
+      <SelectContent alignItemWithTrigger={false} className="max-h-72">
+        {items.map((item) => (
+          <SelectItem key={item.value} value={item.value}>
+            {item.label}
+          </SelectItem>
+        ))}
+      </SelectContent>
+    </Select>
+  )
+}
