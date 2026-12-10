@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next"
 import { Inter, Playfair_Display } from "next/font/google"
 import "./globals.css"
+import { INTRO_HEAD_SCRIPT } from "@/lib/intro-skript"
 import { saytManzili } from "@/lib/sayt"
 
 // latin-ext — o'zbek harflari (oʻ, gʻ) va boshqa kengaytirilgan lotin belgilari uchun
@@ -44,6 +45,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+        <script dangerouslySetInnerHTML={{ __html: INTRO_HEAD_SCRIPT }} />
       </head>
       <body className="flex min-h-full flex-col">{children}</body>
     </html>

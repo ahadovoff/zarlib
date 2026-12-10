@@ -6,6 +6,7 @@ import { BookCover } from "@/components/book-cover"
 import { BookRow } from "@/components/book-row"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
+import { Intro } from "@/components/intro"
 import {
   getAllBooks,
   getJanrlar,
@@ -33,6 +34,7 @@ export default async function HomePage() {
 
   return (
     <>
+      <Intro />
       {/* ===== Hero ===== */}
       <section className="relative overflow-hidden border-b">
         <div
