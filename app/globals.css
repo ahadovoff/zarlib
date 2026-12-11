@@ -317,3 +317,71 @@ html.intro-on .zarlib-intro,
 }
 .zarlib-intro.playing .intro-bar i { animation: zarlibIntroBar var(--intro-dur, 5s) linear forwards; }
 @keyframes zarlibIntroBar { to { transform: scaleX(1); } }
+
+/* ---------- Qishki bezak (components/qish/*) ----------
+   html.qor-yoq — foydalanuvchi qor yog'ishini o'chirgan (bezaklar qoladi, faqat yog'ish to'xtaydi). */
+
+/* Ayozli osmon: sahifa tepasida sovuq ko'kish nur */
+.qish-osmon {
+  background:
+    radial-gradient(60rem 26rem at 15% -6rem, rgb(150 190 245 / 0.22), transparent 70%),
+    radial-gradient(50rem 22rem at 90% -4rem, rgb(190 215 255 / 0.18), transparent 70%);
+}
+.dark .qish-osmon {
+  background:
+    radial-gradient(60rem 26rem at 15% -6rem, rgb(110 160 255 / 0.13), transparent 70%),
+    radial-gradient(50rem 22rem at 90% -4rem, rgb(170 205 255 / 0.09), transparent 70%);
+}
+
+/* Shapka ostidagi qor qatlami va muz sumalaklari */
+.qor-shapka::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -13px;
+  height: 14px;
+  pointer-events: none;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='14' viewBox='0 0 220 14'%3E%3Cpath d='M0 0H220V3C210 6 200 4 190 5.5C183 6.5 178 5 172 5.5L170.5 13L168.5 5.8C158 6.8 150 4 140 5C131 6 124 4.5 116 5.2C108 6 100 4 92 5L90.8 10L89.5 5.2C80 6.2 70 3.6 60 4.8C50 6 42 4 34 5L32.6 12L31 5.2C22 6 12 3.6 0 4.5Z' fill='white'/%3E%3C/svg%3E")
+    repeat-x top left / 220px 14px;
+  filter: drop-shadow(0 1px 1px rgb(60 90 140 / 0.28));
+  opacity: 0.95;
+}
+.dark .qor-shapka::after { opacity: 0.9; filter: drop-shadow(0 1px 2px rgb(0 0 0 / 0.45)); }
+
+/* Pastki qismdagi qor uyumi */
+.qor-tepalik { position: relative; }
+.qor-tepalik::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -15px;
+  height: 16px;
+  pointer-events: none;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='16' viewBox='0 0 300 16'%3E%3Cpath d='M0 16V10C25 3 50 4 80 9C105 2 140 2 170 8C195 4 215 5 240 9C262 3 285 5 300 10V16Z' fill='white'/%3E%3C/svg%3E")
+    repeat-x bottom left / 300px 16px;
+  filter: drop-shadow(0 -1px 1px rgb(60 90 140 / 0.2));
+  opacity: 0.95;
+}
+.dark .qor-tepalik::before { opacity: 0.88; }
+
+/* Kitob muqovasi ustidagi qor */
+.qor-muqova {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 1;
+  height: 7%;
+  min-height: 5px;
+  max-height: 14px;
+  pointer-events: none;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='12' viewBox='0 0 100 12' preserveAspectRatio='none'%3E%3Cpath d='M0 0H100V5C92 8 86 6 80 7C74 8 70 11 66 8C60 6 52 8 44 6.5C36 5 30 9 22 7C14 5 8 8 0 6Z' fill='white'/%3E%3C/svg%3E")
+    no-repeat top left / 100% 100%;
+  filter: drop-shadow(0 1px 1px rgb(0 0 0 / 0.3));
+}
+
+/* Qor tugmasi: o'chirilganda xira va chizilgan ko'rinadi */
+.qor-tugma svg { transition: transform 0.6s ease, opacity 0.3s; }
+.qor-tugma:hover svg { transform: rotate(60deg); }
+html:not(.qor-yoq) .qor-tugma { color: rgb(125 175 245); }
+html.qor-yoq .qor-tugma svg { opacity: 0.45; }

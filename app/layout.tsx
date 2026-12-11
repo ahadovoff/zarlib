@@ -34,7 +34,8 @@ export const viewport: Viewport = {
 
 // Sahifa chizilishidan oldin mavzuni qo'yadi (miltillash bo'lmasligi uchun).
 // Standart — qorong'i; foydalanuvchi tanlovi localStorage da saqlanadi.
-const themeScript = `(function(){try{var t=localStorage.getItem("zarlib-mavzu");document.documentElement.classList.toggle("dark",t!=="light")}catch(e){document.documentElement.classList.add("dark")}})()`
+// Qor yog'ishi o'chirilgan bo'lsa (zarlib-qor=off) — html.qor-yoq ham shu yerda qo'yiladi.
+const themeScript = `(function(){try{if(localStorage.getItem("zarlib-qor")==="off")document.documentElement.classList.add("qor-yoq");var t=localStorage.getItem("zarlib-mavzu");document.documentElement.classList.toggle("dark",t!=="light")}catch(e){document.documentElement.classList.add("dark")}})()`
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
