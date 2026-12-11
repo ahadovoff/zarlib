@@ -1,7 +1,9 @@
 import { Suspense } from "react"
 
 import { YordamchiTugma } from "@/components/ai/yordamchi-tugma"
+import { QishFon } from "@/components/qish/qish-fon"
 import { QorYogishi } from "@/components/qish/qor-yogishi"
+import { YangiYilTabrik } from "@/components/qish/yangi-yil-tabrik"
 import { SessionProvider } from "@/components/session-provider"
 import { SiteFooter } from "@/components/site-footer"
 import { SiteHeader } from "@/components/site-header"
@@ -14,10 +16,12 @@ export default function SaytLayout({ children }: { children: React.ReactNode }) 
 
   return (
     <SessionProvider sessionPromise={sessionPromise}>
-      {/* Qishki bezak: tepada ayozli nur va yog'ayotgan qor (sarlavhadagi ❄ tugmasi bilan o'chiriladi) */}
-      <div aria-hidden="true" className="qish-osmon pointer-events-none absolute inset-x-0 top-0 -z-10 h-[32rem]" />
+      {/* Qishki bezak: tungi qishki manzara, yog'ayotgan qor (sarlavhadagi ❄ tugmasi bilan o'chiriladi)
+          va Yangi yil tabrigi (dekabr — sanoq, 1–14-yanvar — "muborak") */}
+      <QishFon />
       <QorYogishi />
       <SiteHeader />
+      <YangiYilTabrik />
       <main className="flex flex-1 flex-col">{children}</main>
       <SiteFooter />
       {/* AI yordamchi tugmasi: kalit bo'lmasa ko'rinmaydi (sessiya ma'lumoti kelgach aniqlanadi) */}

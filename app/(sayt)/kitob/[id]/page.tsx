@@ -6,7 +6,6 @@ import {
   BookOpen,
   Calendar,
   ChevronLeft,
-  Download,
   ExternalLink,
   FileText,
   Info,
@@ -21,8 +20,8 @@ import { BookCover } from "@/components/book-cover"
 import { BookRow } from "@/components/book-row"
 import { LibraryButton } from "@/components/library-button"
 import { ReadButton } from "@/components/read-button"
+import { YuklabOlish } from "@/components/yuklab-olish"
 import { Badge } from "@/components/ui/badge"
-import { buttonVariants } from "@/components/ui/button"
 import { Separator } from "@/components/ui/separator"
 import { Skeleton } from "@/components/ui/skeleton"
 import {
@@ -152,15 +151,7 @@ async function KitobContent({ params }: { params: PageProps<"/kitob/[id]">["para
                 </Badge>
               )}
               <LibraryButton bookId={book.id} />
-              {matnBor && (
-                <a
-                  href={`/api/kitob/${book.id}/txt`}
-                  download
-                  className={buttonVariants({ variant: "ghost", size: "lg", className: "h-11 px-4 text-base" })}
-                >
-                  <Download /> Yuklab olish (TXT)
-                </a>
-              )}
+              {matnBor && <YuklabOlish bookId={book.id} />}
             </div>
 
             <Separator />

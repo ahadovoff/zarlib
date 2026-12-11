@@ -175,13 +175,20 @@ async function BookEnd({ book, raqam }: { book: Book; raqam: number }) {
           </p>
         </div>
         <MarkReadButton bookId={book.id} bob={raqam} />
-        <a
-          href={`/api/kitob/${book.id}/txt`}
-          download
-          className="inline-flex items-center gap-1.5 text-sm text-[var(--r-accent)] hover:underline"
-        >
-          <Download className="size-4" /> Yuklab olish (TXT)
-        </a>
+        <p className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-sm">
+          <span className="inline-flex items-center gap-1.5 text-[var(--r-muted)]">
+            <Download className="size-4" /> Yuklab olish:
+          </span>
+          <a href={`/api/kitob/${book.id}/epub`} download className="font-medium text-[var(--r-accent)] hover:underline">
+            EPUB
+          </a>
+          <Link href={`/chop/${book.id}`} className="font-medium text-[var(--r-accent)] hover:underline">
+            PDF
+          </Link>
+          <a href={`/api/kitob/${book.id}/txt`} download className="font-medium text-[var(--r-accent)] hover:underline">
+            TXT
+          </a>
+        </p>
       </div>
 
       {book.manba && (

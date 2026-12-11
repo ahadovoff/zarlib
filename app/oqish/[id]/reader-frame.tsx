@@ -157,14 +157,21 @@ function Frame({ book, mundarija, children }: FrameProps) {
               })}
             </ol>
           </nav>
-          <div className="border-t p-3">
-            <a
-              href={`/api/kitob/${book.id}/txt`}
-              download
-              className="flex h-11 items-center justify-center gap-2 rounded-lg border text-sm font-medium hover:bg-muted"
-            >
-              <Download className="size-4" /> Yuklab olish (TXT)
-            </a>
+          <div className="flex flex-col gap-2 border-t p-3">
+            <p className="flex items-center gap-1.5 text-xs font-medium text-muted-foreground">
+              <Download className="size-3.5" /> Yuklab olish
+            </p>
+            <div className="grid grid-cols-3 gap-2">
+              <a href={`/api/kitob/${book.id}/epub`} download className="flex h-10 items-center justify-center rounded-lg border text-sm font-medium hover:bg-muted">
+                EPUB
+              </a>
+              <Link href={`/chop/${book.id}`} className="flex h-10 items-center justify-center rounded-lg border text-sm font-medium hover:bg-muted">
+                PDF
+              </Link>
+              <a href={`/api/kitob/${book.id}/txt`} download className="flex h-10 items-center justify-center rounded-lg border text-sm font-medium hover:bg-muted">
+                TXT
+              </a>
+            </div>
           </div>
         </SheetContent>
       </Sheet>

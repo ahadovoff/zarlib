@@ -7,6 +7,7 @@ import { Menu } from "lucide-react"
 
 import { Logo } from "@/components/logo"
 import { isActive, NAV_ITEMS } from "@/components/site-nav"
+import { Girlyanda } from "@/components/qish/girlyanda"
 import { QorTugma } from "@/components/qish/qor-tugma"
 import { ThemeToggle } from "@/components/theme-toggle"
 import { DesktopUserMenu, MobileUserSection } from "@/components/user-menu"
@@ -139,6 +140,7 @@ function SiteHeaderView({ pathname }: { pathname: string | null }) {
           </Sheet>
         </div>
       </div>
+      <Girlyanda />
     </header>
   )
 }
