@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react"
 
 /**
- * Kirish videosi (faqat bosh sahifada).
+ * Kirish videosi (bosh sahifa va /kirish da).
  * Chiqish-chiqmasligini app/layout.tsx <head> dagi skript sahifa chizilishidan OLDIN hal qiladi
  * (html ga "intro-on" klassi) — shuning uchun miltillash yo'q. Bu qatlam server HTML ida bor,
  * lekin faqat html.intro-on da ko'rinadi (globals.css). Sayt ichida Link bilan "/" ga

@@ -1,5 +1,5 @@
 // proxy.ts uchun yengil baza so'rovlari (sahifalardan oldin ishlaydi).
-// Faqat ikkita tekshiruv: kitob mavjudligi va sessiya egasi adminligi.
+// Tekshiruvlar: kitob mavjudligi, sessiya amaldaligi va sessiya egasi adminligi.
 // Asosiy tekshiruvlar sahifa/API ning o'zida takrorlanadi.
 
 import { createHash } from "node:crypto"
@@ -28,5 +28,22 @@ export async function isAdminSession(token: string | undefined): Promise<boolean
     return isAdminEmail(r?.email)
   } catch {
     return false
+  }
+}
+
+/**
+ * Sessiya cookie'si amaldagi (muddati o'tmagan) sessiyaga tegishlimi.
+ * Bazani o'qib bo'lmasa — undefined (tekshirib bo'lmadi).
+ */
+export async function sessiyaAmalda(token: string | undefined): Promise<boolean | undefined> {
+  if (!token) return false
+  try {
+    const r = await qator<{ ok: number }>("SELECT 1 AS ok FROM sessions WHERE token_hash = ? AND expires_at > ?", [
+      createHash("sha256").update(token).digest("hex"),
+      Date.now(),
+    ])
+    return Boolean(r)
+  } catch {
+    return undefined
   }
 }

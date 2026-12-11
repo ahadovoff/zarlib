@@ -1,5 +1,4 @@
 import Link from "next/link"
-import { ChevronLeft } from "lucide-react"
 
 import { Logo } from "@/components/logo"
 
@@ -17,9 +16,6 @@ export function AuthShell({ children }: { children: React.ReactNode }) {
       <header className="mx-auto flex w-full max-w-6xl items-center justify-between px-4 py-4 sm:px-6">
         <Link href="/" aria-label="ZARLIB — bosh sahifa" className="rounded-md outline-none focus-visible:ring-3 focus-visible:ring-ring/50">
           <Logo />
-        </Link>
-        <Link href="/" className="inline-flex items-center gap-1 text-sm text-muted-foreground hover:text-zar">
-          <ChevronLeft className="size-4" /> Bosh sahifa
         </Link>
       </header>
 
