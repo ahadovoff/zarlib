@@ -250,7 +250,7 @@ html.intro-on .zarlib-intro,
   inset: 0;
   z-index: 10000;
   display: block;
-  background: #040c1a;
+  background: radial-gradient(ellipse at 50% 45%, #0e2347 0%, #071530 45%, #030a17 100%);
 }
 .zarlib-intro.leaving {
   opacity: 0;
@@ -263,11 +263,13 @@ html.intro-on .zarlib-intro,
   inset: 0;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain; /* chetlarida fon zarrachalari ko'rinib turadi */
   opacity: 0;
   transition: opacity 0.6s ease;
 }
 .zarlib-intro.playing video { opacity: 1; }
+.zarlib-intro.yakun video { opacity: 0; transition-duration: 0.8s; }
+.zarlib-intro .intro-fon { position: absolute; inset: 0; width: 100%; height: 100%; }
 .zarlib-intro .intro-skip {
   position: absolute;
   top: calc(20px + env(safe-area-inset-top, 0px));
@@ -317,6 +319,96 @@ html.intro-on .zarlib-intro,
 }
 .zarlib-intro.playing .intro-bar i { animation: zarlibIntroBar var(--intro-dur, 5s) linear forwards; }
 @keyframes zarlibIntroBar { to { transform: scaleX(1); } }
+.zarlib-intro.yakun .intro-bar,
+.zarlib-intro.yakun .intro-skip { opacity: 0 !important; visibility: hidden; transition: opacity 0.4s, visibility 0s 0.4s; animation: none; }
+
+/* Yakuniy ekran: logo, yozuvlar va "Davom etish" — ketma-ket pastdan suzib chiqadi */
+.zarlib-intro .intro-yakun {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  padding: 24px 20px calc(24px + env(safe-area-inset-bottom, 0px));
+  text-align: center;
+  visibility: hidden;
+}
+.zarlib-intro.yakun .intro-yakun { visibility: visible; }
+.zarlib-intro .intro-yakun > * { opacity: 0; transform: translateY(18px); }
+.zarlib-intro.yakun .intro-yakun > * { animation: zarlibIntroChiq 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+.zarlib-intro.yakun .intro-yakun > :nth-child(1) { animation-delay: 0.15s; }
+.zarlib-intro.yakun .intro-yakun > :nth-child(2) { animation-delay: 0.27s; }
+.zarlib-intro.yakun .intro-yakun > :nth-child(3) { animation-delay: 0.39s; }
+.zarlib-intro.yakun .intro-yakun > :nth-child(4) { animation-delay: 0.51s; }
+.zarlib-intro.yakun .intro-yakun > :nth-child(5) { animation-delay: 0.63s; }
+.zarlib-intro.yakun .intro-yakun > :nth-child(6) { animation-delay: 0.9s; }
+@keyframes zarlibIntroChiq { to { opacity: 1; transform: none; } }
+.zarlib-intro .intro-logo {
+  margin-bottom: 26px;
+  filter: drop-shadow(0 0 22px rgb(212 162 76 / 0.45)) drop-shadow(0 0 60px rgb(212 162 76 / 0.2));
+}
+.zarlib-intro.yakun .intro-logo svg { animation: zarlibIntroNafas 4.5s ease-in-out 1s infinite; }
+@keyframes zarlibIntroNafas { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.03); } }
+.zarlib-intro .intro-kicker {
+  margin-bottom: 14px;
+  font: 600 0.72rem/1.4 var(--font-inter), system-ui, sans-serif;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: rgb(227 201 141 / 0.75);
+}
+.zarlib-intro .intro-sarlavha {
+  margin-bottom: 14px;
+  font: 700 clamp(2rem, 7vw, 3.6rem)/1.1 var(--font-playfair), Georgia, serif;
+  color: #f5efe3;
+  text-wrap: balance;
+}
+.zarlib-intro .intro-sarlavha span {
+  background: linear-gradient(100deg, #b8873a, #f1d38f 50%, #d4a24c);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.zarlib-intro .intro-matn {
+  margin-bottom: 34px;
+  font: 400 clamp(1rem, 3.6vw, 1.2rem)/1.5 var(--font-inter), system-ui, sans-serif;
+  color: rgb(220 228 242 / 0.8);
+}
+.zarlib-intro .intro-davom {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 56px;
+  padding: 0 34px;
+  border-radius: 999px;
+  border: 2px solid #f5efe3;
+  outline: 1px solid rgb(212 162 76 / 0.7);
+  outline-offset: 3px;
+  background: #fbf6ea;
+  color: #0b1a33;
+  font: 600 1.05rem/1 var(--font-inter), system-ui, sans-serif;
+  box-shadow: 0 0 28px rgb(212 162 76 / 0.35), 0 10px 30px -10px rgb(0 0 0 / 0.6);
+  cursor: pointer;
+  transition: transform 0.25s, box-shadow 0.25s, background 0.25s;
+  -webkit-tap-highlight-color: transparent;
+}
+.zarlib-intro .intro-davom:hover { transform: scale(1.04); background: #fff; box-shadow: 0 0 40px rgb(212 162 76 / 0.55), 0 12px 34px -10px rgb(0 0 0 / 0.6); }
+.zarlib-intro .intro-davom:focus-visible { outline: 2px solid #e3c98d; outline-offset: 4px; }
+.zarlib-intro .intro-davom span { transition: transform 0.25s; }
+.zarlib-intro .intro-davom:hover span { transform: translateX(4px); }
+.zarlib-intro .intro-versiya {
+  position: absolute;
+  bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+  left: 0;
+  right: 0;
+  font: 500 0.7rem/1 var(--font-inter), system-ui, sans-serif;
+  letter-spacing: 0.3em;
+  color: rgb(220 228 242 / 0.3);
+}
+/* Harakatni kamaytirish: hammasi darhol, animatsiyasiz */
+.zarlib-intro.statik .intro-yakun > * { animation: none !important; opacity: 1; transform: none; }
+.zarlib-intro.statik .intro-logo svg { animation: none !important; }
 
 /* ---------- Qishki bezak (components/qish/*) ----------
    html.qor-yoq — foydalanuvchi qor yog'ishini o'chirgan (bezaklar qoladi, faqat yog'ish to'xtaydi). */
