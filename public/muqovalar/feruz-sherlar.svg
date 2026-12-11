@@ -1,17 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="She'rlar — Muhammad Rahimxon Feruz">
 <title>She'rlar — Muhammad Rahimxon Feruz</title>
-<defs><linearGradient id="bgferuzsherlar" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5c1d1d"/><stop offset="1" stop-color="#210808"/></linearGradient><radialGradient id="glferuzsherlar" cx=".5" cy=".38" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><pattern id="ptferuzsherlar" width="52" height="52" patternUnits="userSpaceOnUse" patternTransform="rotate(22.5)"><polygon points="26,4.2 31.2,13.5 41.4,10.6 38.5,20.8 47.8,26 38.5,31.2 41.4,41.4 31.2,38.5 26,47.8 20.8,38.5 10.6,41.4 13.5,31.2 4.2,26 13.5,20.8 10.6,10.6 20.8,13.5" fill="none" stroke="#e4bd5c" stroke-width="1"/><path d="M0 0 L6.24 0 M0 0 L0 6.24" stroke="#e4bd5c"/></pattern><linearGradient id="spferuzsherlar" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient></defs>
-<rect width="400" height="600" fill="url(#bgferuzsherlar)"/>
-<rect width="400" height="600" fill="url(#glferuzsherlar)"/>
-<rect x="0" y="0" width="400" height="600" fill="url(#ptferuzsherlar)" opacity=".16"/>
-<path d="M74 210 Q207 168 340 210 L340 384 Q207 426 74 384 Z" fill="#210808" fill-opacity=".82" stroke="#e4bd5c" stroke-width="1.6"/>
-<path d="M84 218 Q207 180 330 218 L330 376 Q207 414 84 376 Z" fill="none" stroke="#e4bd5c" stroke-opacity=".5" stroke-width=".8"/>
-<polygon points="207,94 213.2,105.1 225.4,101.6 221.9,113.8 233,120 221.9,126.2 225.4,138.4 213.2,134.9 207,146 200.8,134.9 188.6,138.4 192.1,126.2 181,120 192.1,113.8 188.6,101.6 200.8,105.1" fill="none" stroke="#e4bd5c" stroke-width="1.6"/>
-<polygon points="207,108 209.8,113.1 215.5,111.5 213.9,117.2 219,120 213.9,122.8 215.5,128.5 209.8,126.9 207,132 204.2,126.9 198.5,128.5 200.1,122.8 195,120 200.1,117.2 198.5,111.5 204.2,113.1" fill="#e4bd5c" opacity=".85"/>
-<text x="207" y="82" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="12" letter-spacing="4" fill="rgba(228,189,92,.8)">SHEʼRIYAT</text>
-<text x="207" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" fill="#f5e3b0" font-size="46"><tspan x="207" y="312.6">Sheʼrlar</tspan></text>
-<text x="207" text-anchor="middle" font-family="Verdana, Arial, sans-serif" letter-spacing="2" fill="rgba(245,227,176,.85)" font-size="15"><tspan x="207" y="497.1">MUHAMMAD RAHIMXON FERUZ</tspan></text>
-<text x="207" y="548" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="6" fill="rgba(228,189,92,.75)">ZARLIB</text>
+<defs>
+<linearGradient id="spferuzsherlar" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
+<filter id="dnferuzsherlar" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .12 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<linearGradient id="feruzsherlar0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1a4a"/><stop offset="0.5" stop-color="#6a3a7a"/><stop offset="1" stop-color="#d88a6a"/></linearGradient>
+<radialGradient id="feruzsherlar1"><stop offset="0" stop-color="#fff0d0" stop-opacity="0.35"/><stop offset="1" stop-color="#fff0d0" stop-opacity="0"/></radialGradient>
+<linearGradient id="ppferuzsherlar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e0610" stop-opacity="0"/><stop offset="1" stop-color="#0e0610" stop-opacity=".88"/></linearGradient>
+<linearGradient id="ptferuzsherlar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e0610" stop-opacity=".7"/><stop offset="1" stop-color="#0e0610" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="400" height="600" fill="url(#feruzsherlar0)"/>
+<circle cx="320" cy="250" r="66" fill="url(#feruzsherlar1)"/>
+<path d="M320 228 A22 22 0 1 1 320 272 A15.8 22 0 1 0 320 228 Z" fill="#fff0d0" transform="rotate(-25 320 250)"/>
+<path d="M26 480 V380 h14 v-10 h14 v10 h14 v-10 h14 v10 h14 v-10 h14 v10 h14 v-10 h14 v10 h14 v-10 h14 v10 h14 v-10 h14 v10 h14 v-10 h14 v10 h14 v-10 h14 v10 h14 v-10 h14 v10 h14 v-10 h14 v10 h14 v-10 h14 v10 h14 v-10 h14 v10 V480 Z" fill="#3a1a3a"/>
+<g fill="#2a1030"><path d="M112 400 L113.6 250 L126.4 250 L128 400 Z"/><rect x="110.1" y="242" width="19.8" height="8"/><rect x="114.2" y="228" width="11.5" height="14"/><path d="M114.2 228 Q120 210.4 125.8 228 Z"/></g>
+<g transform="translate(290 400) scale(0.6)"><path d="M-46 0 L-36 -150 L36 -150 L46 0 Z" fill="#3a9aa8"/><rect x="-38" y="-158" width="76" height="8" fill="#3a9aa8"/><rect x="-42.8" y="-27" width="85.6" height="9" fill="#e8d8a0"/><rect x="-41.3" y="-52" width="82.6" height="9" fill="#1a5a6a"/><rect x="-39.5" y="-82" width="79" height="9" fill="#e8d8a0"/><rect x="-37.7" y="-112" width="75.4" height="9" fill="#1a5a6a"/><rect x="-36.08" y="-139" width="72.16" height="9" fill="#e8d8a0"/></g>
+<g fill="#2a1030"><rect x="170" y="364" width="60" height="36"/><rect x="178.4" y="353.6" width="43.2" height="11.2"/><path d="M178.4 354.4 Q177.2 318.4 200 316.8 Q222.8 318.4 221.6 354.4 Z"/><rect x="199" y="307.2" width="2" height="10.4"/></g>
+<g><rect x="173" y="380" width="80" height="100" fill="#4a2a4a"/><path d="M193 480 V425 Q213 385 233 425 V480 Z" fill="#ffcf7a"/></g>
+<rect x="0" y="480" width="400" height="120" fill="#1a0a1a"/>
+<rect x="0" y="470" width="400" height="130" fill="url(#ppferuzsherlar)"/>
+<rect x="0" y="0" width="400" height="173.3" fill="url(#ptferuzsherlar)"/>
+<rect width="400" height="600" fill="#000" filter="url(#dnferuzsherlar)"/>
+<text x="213" y="56" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="11" letter-spacing="5" fill="#e8b8d0">SHEʼRIYAT</text>
+<text x="213" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="64.5" letter-spacing="-1" fill="#fff0d0"><tspan x="213" y="133.3">Sheʼrlar</tspan></text>
+<text x="213" y="556" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="14" letter-spacing="3" fill="#fff0d0">MUHAMMAD RAHIMXON FERUZ</text>
+<text x="213" y="578" text-anchor="middle" font-family="Georgia, serif" font-size="10" letter-spacing="6" fill="#fff0d0" fill-opacity=".6">ZARLIB</text>
 <rect x="0" y="0" width="26" height="600" fill="url(#spferuzsherlar)"/>
 <line x1="26" y1="0" x2="26" y2="600" stroke="#000" stroke-opacity=".25"/>
 </svg>

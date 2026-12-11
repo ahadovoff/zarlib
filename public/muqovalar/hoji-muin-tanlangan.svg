@@ -1,94 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="Tanlangan asarlar — Hoji Muin">
 <title>Tanlangan asarlar — Hoji Muin</title>
-<defs><linearGradient id="bghojimuintanlangan" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d4f6b"/><stop offset="1" stop-color="#081c27"/></linearGradient><radialGradient id="glhojimuintanlangan" cx=".5" cy=".38" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><linearGradient id="sphojimuintanlangan" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient></defs>
-<rect width="400" height="600" fill="url(#bghojimuintanlangan)"/>
-<rect width="400" height="600" fill="url(#glhojimuintanlangan)"/>
-<rect x="44" y="46" width="326" height="4" fill="#e4bd5c" opacity=".8"/>
-<rect x="44" y="56" width="326" height="1" fill="#e4bd5c" opacity=".6"/>
-<rect x="44" y="132" width="326" height="1" fill="#e4bd5c" opacity=".6"/>
-<rect x="44" y="152" width="91.6" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="166" width="90.9" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="180" width="89.6" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="194" width="90.1" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="208" width="93.4" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="222" width="41.6" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="236" width="94.1" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="250" width="95.1" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="264" width="86.4" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="278" width="50.9" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="292" width="89" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="306" width="29" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="320" width="93.1" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="334" width="32.6" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="348" width="89.5" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="362" width="94.9" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="376" width="94.4" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="390" width="38.5" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="404" width="26.3" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="418" width="91.4" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="432" width="92.9" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="446" width="45.3" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="460" width="88.7" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="474" width="93.3" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="488" width="28.3" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="502" width="88.4" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="152" width="90.4" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="166" width="88.7" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="180" width="87.4" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="194" width="58.1" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="208" width="91.1" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="222" width="90" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="236" width="91" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="250" width="86.1" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="264" width="86.8" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="278" width="95.3" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="292" width="89.8" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="306" width="86.7" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="320" width="87.5" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="334" width="91.2" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="348" width="90.1" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="362" width="57.4" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="376" width="87.3" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="390" width="52.7" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="404" width="92.5" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="418" width="53.2" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="432" width="33.7" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="446" width="89.7" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="460" width="87.1" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="474" width="87" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="488" width="95.7" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="502" width="36.9" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="152" width="91.6" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="166" width="94.3" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="180" width="60.5" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="194" width="94" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="208" width="86.6" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="222" width="87.6" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="236" width="86.5" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="250" width="92" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="264" width="87.8" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="278" width="94.4" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="292" width="90.5" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="306" width="89.4" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="320" width="30.1" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="334" width="43.2" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="348" width="91.3" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="362" width="94" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="376" width="92.2" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="390" width="88.4" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="404" width="93.8" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="418" width="93.4" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="432" width="26.5" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="446" width="90" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="460" width="64" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="474" width="95.4" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="488" width="61.4" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="502" width="92.7" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="62" y="214" width="290" height="174" fill="#081c27" fill-opacity=".92" stroke="#e4bd5c" stroke-width="1.4"/>
-<text x="207" y="100" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="15" letter-spacing="6" fill="rgba(228,189,92,.8)">PUBLITSISTIKA</text>
-<text x="207" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" fill="#f5e3b0" font-size="38"><tspan x="207" y="291.9">Tanlangan</tspan><tspan x="207" y="336">asarlar</tspan></text>
-<text x="207" text-anchor="middle" font-family="Verdana, Arial, sans-serif" letter-spacing="2" fill="rgba(245,227,176,.85)" font-size="15"><tspan x="207" y="497.1">HOJI MUIN</tspan></text>
-<text x="207" y="548" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="6" fill="rgba(228,189,92,.75)">ZARLIB</text>
+<defs>
+<linearGradient id="sphojimuintanlangan" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
+<filter id="dnhojimuintanlangan" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .12 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<linearGradient id="hojimuintanlangan0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dceaf2"/><stop offset="0.5" stop-color="#8ab8d8"/><stop offset="1" stop-color="#2a5a8a"/></linearGradient>
+<radialGradient id="hojimuintanlangan1"><stop offset="0" stop-color="#fff8e0" stop-opacity="0.45"/><stop offset="1" stop-color="#fff8e0" stop-opacity="0"/></radialGradient>
+
+</defs>
+<rect x="0" y="0" width="400" height="600" fill="url(#hojimuintanlangan0)"/>
+<circle cx="213" cy="280" r="88.4" fill="url(#hojimuintanlangan1)"/>
+<circle cx="213" cy="280" r="34" fill="#fff8e0"/>
+<g fill="#1a3a6a">
+<g><rect x="148" y="280" width="130" height="200" fill="#1a3a6a"/><path d="M180.5 480 V370 Q213 290 245.5 370 V480 Z" fill="#0a1a30"/></g>
+<g><rect x="40" y="320" width="100" height="160" fill="#1a3a6a"/><path d="M65 480 V392 Q90 328 115 392 V480 Z" fill="#0a1a30"/></g>
+<g><rect x="286" y="320" width="100" height="160" fill="#1a3a6a"/><path d="M311 480 V392 Q336 328 361 392 V480 Z" fill="#0a1a30"/></g>
+</g>
+<g fill="#122a50"><path d="M144 480 L145.2 330 L154.8 330 L156 480 Z"/><rect x="142.6" y="322" width="14.9" height="8"/><rect x="145.7" y="308" width="8.6" height="14"/><path d="M145.7 308 Q150 294.8 154.3 308 Z"/></g>
+<g fill="#122a50"><path d="M270 480 L271.2 330 L280.8 330 L282 480 Z"/><rect x="268.6" y="322" width="14.9" height="8"/><rect x="271.7" y="308" width="8.6" height="14"/><path d="M271.7 308 Q276 294.8 280.3 308 Z"/></g>
+<g fill="#3a8ab8"><rect x="178" y="253" width="70" height="27"/><rect x="187.8" y="245.2" width="50.4" height="8.4"/><path d="M187.8 245.8 Q186.4 218.8 213 217.6 Q239.6 218.8 238.2 245.8 Z"/><rect x="212" y="210.4" width="2" height="7.8"/></g>
+<rect x="0" y="480" width="400" height="120" fill="#0a1a30"/>
+
+
+<rect width="400" height="600" fill="#000" filter="url(#dnhojimuintanlangan)"/>
+<text x="213" y="56" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="11" letter-spacing="5" fill="#2a5a8a">PUBLITSISTIKA</text>
+<text x="213" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="56" letter-spacing="-1" fill="#0a1a30"><tspan x="213" y="125.5">Tanlangan</tspan><tspan x="213" y="183.8">asarlar</tspan></text>
+<text x="213" y="556" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="14" letter-spacing="3" fill="#dceaf2">HOJI MUIN</text>
+<text x="213" y="578" text-anchor="middle" font-family="Georgia, serif" font-size="10" letter-spacing="6" fill="#dceaf2" fill-opacity=".6">ZARLIB</text>
 <rect x="0" y="0" width="26" height="600" fill="url(#sphojimuintanlangan)"/>
 <line x1="26" y1="0" x2="26" y2="600" stroke="#000" stroke-opacity=".25"/>
 </svg>

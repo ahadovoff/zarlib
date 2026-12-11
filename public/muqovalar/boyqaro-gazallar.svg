@@ -1,17 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="G'azallar — Husayn Boyqaro">
 <title>G'azallar — Husayn Boyqaro</title>
-<defs><linearGradient id="bgboyqarogazallar" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5c4a12"/><stop offset="1" stop-color="#211a04"/></linearGradient><radialGradient id="glboyqarogazallar" cx=".5" cy=".38" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><pattern id="ptboyqarogazallar" width="44" height="44" patternUnits="userSpaceOnUse" patternTransform="rotate(0)"><polygon points="22,3.5 26.4,11.4 35.1,8.9 32.6,17.6 40.5,22 32.6,26.4 35.1,35.1 26.4,32.6 22,40.5 17.6,32.6 8.9,35.1 11.4,26.4 3.5,22 11.4,17.6 8.9,8.9 17.6,11.4" fill="none" stroke="#e4bd5c" stroke-width="1"/><path d="M0 0 L5.279999999999999 0 M0 0 L0 5.279999999999999" stroke="#e4bd5c"/></pattern><linearGradient id="spboyqarogazallar" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient></defs>
-<rect width="400" height="600" fill="url(#bgboyqarogazallar)"/>
-<rect width="400" height="600" fill="url(#glboyqarogazallar)"/>
-<rect x="0" y="0" width="400" height="600" fill="url(#ptboyqarogazallar)" opacity=".16"/>
-<path d="M74 210 Q207 168 340 210 L340 384 Q207 426 74 384 Z" fill="#211a04" fill-opacity=".82" stroke="#e4bd5c" stroke-width="1.6"/>
-<path d="M84 218 Q207 180 330 218 L330 376 Q207 414 84 376 Z" fill="none" stroke="#e4bd5c" stroke-opacity=".5" stroke-width=".8"/>
-<polygon points="207,94 213.2,105.1 225.4,101.6 221.9,113.8 233,120 221.9,126.2 225.4,138.4 213.2,134.9 207,146 200.8,134.9 188.6,138.4 192.1,126.2 181,120 192.1,113.8 188.6,101.6 200.8,105.1" fill="none" stroke="#e4bd5c" stroke-width="1.6"/>
-<polygon points="207,108 209.8,113.1 215.5,111.5 213.9,117.2 219,120 213.9,122.8 215.5,128.5 209.8,126.9 207,132 204.2,126.9 198.5,128.5 200.1,122.8 195,120 200.1,117.2 198.5,111.5 204.2,113.1" fill="#e4bd5c" opacity=".85"/>
-<text x="207" y="82" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="12" letter-spacing="4" fill="rgba(228,189,92,.8)">SHEʼRIYAT</text>
-<text x="207" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" fill="#f5e3b0" font-size="46"><tspan x="207" y="312.6">Gʼazallar</tspan></text>
-<text x="207" text-anchor="middle" font-family="Verdana, Arial, sans-serif" letter-spacing="2" fill="rgba(245,227,176,.85)" font-size="15"><tspan x="207" y="497.1">HUSAYN BOYQARO</tspan></text>
-<text x="207" y="548" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="6" fill="rgba(228,189,92,.75)">ZARLIB</text>
+<defs>
+<linearGradient id="spboyqarogazallar" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
+<filter id="dnboyqarogazallar" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .12 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<linearGradient id="boyqarogazallar0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fde0b0"/><stop offset="0.5" stop-color="#f0a070"/><stop offset="1" stop-color="#a04a5a"/></linearGradient>
+<radialGradient id="boyqarogazallar1"><stop offset="0" stop-color="#fff0d0" stop-opacity="0.45"/><stop offset="1" stop-color="#fff0d0" stop-opacity="0"/></radialGradient>
+
+</defs>
+<rect x="0" y="0" width="400" height="600" fill="url(#boyqarogazallar0)"/>
+<circle cx="213" cy="340" r="156" fill="url(#boyqarogazallar1)"/>
+<circle cx="213" cy="340" r="60" fill="#fff0d0"/>
+<g fill="#2a6a8a"><path d="M61 480 L62.8 260 L77.2 260 L79 480 Z"/><rect x="58.8" y="252" width="22.3" height="8"/><rect x="63.5" y="238" width="13" height="14"/><path d="M63.5 238 Q70 218.2 76.5 238 Z"/></g>
+<g fill="#2a6a8a"><path d="M121 480 L122.8 220 L137.2 220 L139 480 Z"/><rect x="118.8" y="212" width="22.3" height="8"/><rect x="123.5" y="198" width="13" height="14"/><path d="M123.5 198 Q130 178.2 136.5 198 Z"/></g>
+<g fill="#2a6a8a"><path d="M287 480 L288.8 220 L303.2 220 L305 480 Z"/><rect x="284.8" y="212" width="22.3" height="8"/><rect x="289.5" y="198" width="13" height="14"/><path d="M289.5 198 Q296 178.2 302.5 198 Z"/></g>
+<g fill="#2a6a8a"><path d="M347 480 L348.8 260 L363.2 260 L365 480 Z"/><rect x="344.8" y="252" width="22.3" height="8"/><rect x="349.5" y="238" width="13" height="14"/><path d="M349.5 238 Q356 218.2 362.5 238 Z"/></g>
+<g fill="#1a4a6a"><rect x="158" y="412.5" width="110" height="67.5"/><rect x="173.4" y="393" width="79.2" height="21"/><path d="M173.4 394.5 Q171.2 327 213 324 Q254.8 327 252.6 394.5 Z"/><rect x="212" y="306" width="2" height="19.5"/></g>
+<rect x="0" y="480" width="400" height="120" fill="#2a1a20"/>
+
+
+<rect width="400" height="600" fill="#000" filter="url(#dnboyqarogazallar)"/>
+<text x="213" y="56" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="11" letter-spacing="5" fill="#7a3a3a">SHEʼRIYAT</text>
+<text x="213" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="57.3" letter-spacing="-1" fill="#3a1420"><tspan x="213" y="126.7">Gʼazallar</tspan></text>
+<text x="213" y="556" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="14" letter-spacing="3" fill="#fde0b0">HUSAYN BOYQARO</text>
+<text x="213" y="578" text-anchor="middle" font-family="Georgia, serif" font-size="10" letter-spacing="6" fill="#fde0b0" fill-opacity=".6">ZARLIB</text>
 <rect x="0" y="0" width="26" height="600" fill="url(#spboyqarogazallar)"/>
 <line x1="26" y1="0" x2="26" y2="600" stroke="#000" stroke-opacity=".25"/>
 </svg>

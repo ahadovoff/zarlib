@@ -1,33 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="Sariq devni minib — Xudoyberdi To'xtaboyev">
 <title>Sariq devni minib — Xudoyberdi To'xtaboyev</title>
-<defs><linearGradient id="bgsariqdevniminib" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c98a12"/><stop offset="1" stop-color="#5a3a03"/></linearGradient><radialGradient id="glsariqdevniminib" cx=".5" cy=".38" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><linearGradient id="spsariqdevniminib" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient></defs>
-<rect width="400" height="600" fill="url(#bgsariqdevniminib)"/>
-<rect width="400" height="600" fill="url(#glsariqdevniminib)"/>
-<circle cx="379.2" cy="38.7" r="9.3" fill="#7bd389" opacity=".55"/>
-<circle cx="219.5" cy="567.1" r="5.5" fill="#4ecdc4" opacity=".55"/>
-<circle cx="39.4" cy="186.1" r="6.4" fill="#ff6b6b" opacity=".55"/>
-<circle cx="396.9" cy="193" r="6.6" fill="#ffd23f" opacity=".55"/>
-<circle cx="307.7" cy="591.9" r="4.3" fill="#ffd23f" opacity=".55"/>
-<polygon points="47.1,288.9 54.2,306.1 72.8,307.6 58.7,319.7 63,337.7 47.1,328 31.2,337.7 35.5,319.7 21.4,307.6 40,306.1" fill="#4ecdc4" opacity=".85"/>
-<circle cx="63.4" cy="507.1" r="15.4" fill="#7bd389" opacity=".55"/>
-<polygon points="355.8,94.6 362.7,111.1 380.4,112.5 366.9,124.1 371,141.5 355.8,132.2 340.6,141.5 344.7,124.1 331.2,112.5 348.9,111.1" fill="#7bd389" opacity=".85"/>
-<polygon points="307,40.8 311.4,51.4 322.9,52.3 314.1,59.8 316.8,71 307,65 297.2,71 299.9,59.8 291.1,52.3 302.6,51.4" fill="#a06cd5" opacity=".85"/>
-<polygon points="31.3,3.2 37,16.8 51.7,18 40.5,27.6 43.9,41.9 31.3,34.2 18.7,41.9 22.1,27.6 10.9,18 25.6,16.8" fill="#ffd23f" opacity=".85"/>
-<polygon points="42.7,228.3 48,241.1 61.9,242.3 51.3,251.3 54.6,264.8 42.7,257.6 30.8,264.8 34.1,251.3 23.5,242.3 37.4,241.1" fill="#4ecdc4" opacity=".85"/>
-<polygon points="205.8,549.4 212.2,564.8 228.8,566.1 216.2,577 220,593.2 205.8,584.5 191.6,593.2 195.4,577 182.8,566.1 199.4,564.8" fill="#a06cd5" opacity=".85"/>
-<circle cx="338.4" cy="136.8" r="13.7" fill="#7bd389" opacity=".55"/>
-<polygon points="140.2,-1.2 145,10.4 157.6,11.4 148,19.6 151,31.9 140.2,25.3 129.4,31.9 132.4,19.6 122.8,11.4 135.4,10.4" fill="#ff6b6b" opacity=".85"/>
-<polygon points="112.4,460.5 114.2,464.9 119,465.3 115.4,468.4 116.5,473 112.4,470.5 108.3,473 109.4,468.4 105.8,465.3 110.6,464.9" fill="#a06cd5" opacity=".85"/>
-<polygon points="280.5,163.7 287.1,179.6 304.3,181 291.2,192.2 295.2,208.9 280.5,200 265.8,208.9 269.8,192.2 256.7,181 273.9,179.6" fill="#ffffff" opacity=".85"/>
-<circle cx="283.5" cy="170.1" r="13.5" fill="#4ecdc4" opacity=".55"/>
-<circle cx="6.6" cy="75.5" r="14.2" fill="#a06cd5" opacity=".55"/>
-<polygon points="173.2,54.8 178.4,67.4 192,68.5 181.7,77.4 184.8,90.6 173.2,83.5 161.6,90.6 164.7,77.4 154.4,68.5 168,67.4" fill="#ffd23f" opacity=".85"/>
-<circle cx="43.9" cy="69.2" r="7.1" fill="#7bd389" opacity=".55"/>
-<rect x="58" y="206" width="298" height="190" rx="28" fill="#fff" fill-opacity=".95"/>
-<text x="207" y="82" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="12" letter-spacing="4" fill="#fff" font-weight="bold">BOLALAR ADABIYOTI</text>
-<text x="207" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" fill="#5a3a03" font-size="36"><tspan x="207" y="281.4">Sariq devni</tspan><tspan x="207" y="323.1">minib</tspan></text>
-<text x="207" text-anchor="middle" font-family="Verdana, Arial, sans-serif" letter-spacing="2" fill="#fff" font-size="15"><tspan x="207" y="497.1">XUDOYBERDI TOʼXTABOYEV</tspan></text>
-<text x="207" y="548" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="6" fill="rgba(255,255,255,.85)">ZARLIB</text>
+<defs>
+<linearGradient id="spsariqdevniminib" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
+<filter id="dnsariqdevniminib" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .12 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<linearGradient id="sariqdevniminib0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7ac8f0"/><stop offset="1" stop-color="#c8ecfc"/></linearGradient>
+
+</defs>
+<rect x="0" y="0" width="400" height="600" fill="url(#sariqdevniminib0)"/>
+<g fill="#ffffff" opacity="1" transform="translate(90 470) scale(1.6)"><ellipse cx="0" cy="0" rx="34" ry="12"/><ellipse cx="-14" cy="-8" rx="16" ry="12"/><ellipse cx="10" cy="-12" rx="18" ry="15"/><ellipse cx="28" cy="-4" rx="12" ry="9"/></g>
+<g fill="#ffffff" opacity="1" transform="translate(320 500) scale(1.3)"><ellipse cx="0" cy="0" rx="34" ry="12"/><ellipse cx="-14" cy="-8" rx="16" ry="12"/><ellipse cx="10" cy="-12" rx="18" ry="15"/><ellipse cx="28" cy="-4" rx="12" ry="9"/></g>
+<g fill="#ffffff" opacity="0.9" transform="translate(330 300) scale(0.8)"><ellipse cx="0" cy="0" rx="34" ry="12"/><ellipse cx="-14" cy="-8" rx="16" ry="12"/><ellipse cx="10" cy="-12" rx="18" ry="15"/><ellipse cx="28" cy="-4" rx="12" ry="9"/></g>
+<g transform="translate(213 410)"><ellipse cx="0" cy="40" rx="90" ry="60" fill="#f6c21a"/><circle cx="0" cy="-40" r="50" fill="#f6c21a"/><circle cx="-18" cy="-46" r="8" fill="#fff"/><circle cx="18" cy="-46" r="8" fill="#fff"/><circle cx="-16" cy="-44" r="4" fill="#2a1a0a"/><circle cx="20" cy="-44" r="4" fill="#2a1a0a"/><path d="M-20 -18 Q0 -4 20 -18" stroke="#2a1a0a" stroke-width="4" fill="none"/><path d="M-50 -70 L-40 -100 L-28 -80 Z M50 -70 L40 -100 L28 -80 Z" fill="#e8a010"/><path d="M-86 20 Q-130 -10 -120 -60" stroke="#f6c21a" stroke-width="22" stroke-linecap="round" fill="none"/><path d="M86 20 Q130 0 140 30" stroke="#f6c21a" stroke-width="22" stroke-linecap="round" fill="none"/></g>
+<g fill="#2a3a6a" transform="translate(213 324) scale(0.8)"><circle cx="0" cy="-45" r="5.25"/><path d="M-5.25 -39 L5.25 -39 L6 -18 L-6 -18 Z"/><path d="M-5.25 -18.75 L-4.5 0 L-0.75 0 L0 -16.5 Z M0 -16.5 L0.75 0 L4.5 0 L5.25 -18.75 Z"/><path d="M4.5 -37.5 L16.5 -52.5 L18.75 -50.25 L6.75 -34.5 Z"/></g>
+<g transform="translate(213 280) scale(0.32)"><path d="M-40 0 L-36 -34 L36 -34 L40 0 Z" fill="#1a1a1a"/><path d="M-36 -34 L-30 -50 L30 -50 L36 -34 Z" fill="#1a1a1a"/><g fill="none" stroke="#ffffff" stroke-width="2.4"><path d="M-24 -6 Q-18 -26 -10 -6 M10 -6 Q18 -26 24 -6 M-6 -38 Q0 -48 6 -38"/><path d="M-40 -2 H40"/></g></g>
+<g fill="#ffffff" opacity=".9"><circle cx="221.8" cy="302.1" r="2.1"/><circle cx="371.8" cy="232.9" r="1.1"/><circle cx="318.8" cy="381" r="1.5"/><circle cx="167.2" cy="363.6" r="1.1"/><path d="M162.2 323.4 L164 327.9 L168.5 329.7 L164 331.5 L162.2 336 L160.4 331.5 L155.9 329.7 L160.4 327.9 Z"/><circle cx="187.3" cy="394.5" r="0.8"/><circle cx="89.6" cy="275.1" r="1.4"/><circle cx="209" cy="362.3" r="0.8"/><circle cx="209.9" cy="257.2" r="2"/><circle cx="152.6" cy="251.4" r="0.8"/><path d="M309.2 415.5 L309.7 416.8 L311 417.3 L309.7 417.8 L309.2 419.1 L308.7 417.8 L307.4 417.3 L308.7 416.8 Z"/><circle cx="280.8" cy="243.6" r="1.4"/></g>
+
+
+<rect width="400" height="600" fill="#000" filter="url(#dnsariqdevniminib)"/>
+<text x="213" y="56" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="11" letter-spacing="5" fill="#1a3a6a">BOLALAR ADABIYOTI</text>
+<text x="213" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="56" letter-spacing="-1" fill="#1a3a6a"><tspan x="213" y="125.5">Sariq</tspan><tspan x="213" y="183.8">devni</tspan><tspan x="213" y="242">minib</tspan></text>
+<text x="213" y="556" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="14" letter-spacing="3" fill="#1a3a6a">XUDOYBERDI TOʼXTABOYEV</text>
+<text x="213" y="578" text-anchor="middle" font-family="Georgia, serif" font-size="10" letter-spacing="6" fill="#1a3a6a" fill-opacity=".6">ZARLIB</text>
 <rect x="0" y="0" width="26" height="600" fill="url(#spsariqdevniminib)"/>
 <line x1="26" y1="0" x2="26" y2="600" stroke="#000" stroke-opacity=".25"/>
 </svg>

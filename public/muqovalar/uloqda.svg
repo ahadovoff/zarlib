@@ -1,23 +1,48 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="Uloqda — Abdulla Qodiriy">
 <title>Uloqda — Abdulla Qodiriy</title>
-<defs><linearGradient id="bguloqda" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6b4a1f"/><stop offset="1" stop-color="#261a08"/></linearGradient><radialGradient id="gluloqda" cx=".5" cy=".38" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><linearGradient id="spuloqda" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient></defs>
-<rect width="400" height="600" fill="url(#bguloqda)"/>
-<rect width="400" height="600" fill="url(#gluloqda)"/>
-<rect x="45" y="31" width="324" height="538" fill="none" stroke="#e4bd5c" stroke-opacity=".75" stroke-width="1.6"/>
-<rect x="53" y="39" width="308" height="522" fill="none" stroke="#e4bd5c" stroke-opacity=".45" stroke-width=".8"/>
-<g transform="translate(59 45) scale(1 1)" fill="none" stroke="#e4bd5c" stroke-width="1.4"><path d="M0 34 C0 14 14 0 34 0"/><path d="M0 22 C0 10 10 0 22 0"/><circle cx="9" cy="9" r="3" fill="#e4bd5c"/></g>
-<g transform="translate(355 45) scale(-1 1)" fill="none" stroke="#e4bd5c" stroke-width="1.4"><path d="M0 34 C0 14 14 0 34 0"/><path d="M0 22 C0 10 10 0 22 0"/><circle cx="9" cy="9" r="3" fill="#e4bd5c"/></g>
-<g transform="translate(59 555) scale(1 -1)" fill="none" stroke="#e4bd5c" stroke-width="1.4"><path d="M0 34 C0 14 14 0 34 0"/><path d="M0 22 C0 10 10 0 22 0"/><circle cx="9" cy="9" r="3" fill="#e4bd5c"/></g>
-<g transform="translate(355 555) scale(-1 -1)" fill="none" stroke="#e4bd5c" stroke-width="1.4"><path d="M0 34 C0 14 14 0 34 0"/><path d="M0 22 C0 10 10 0 22 0"/><circle cx="9" cy="9" r="3" fill="#e4bd5c"/></g>
-<path d="M180 112 l5 6 l-5 6 l-5 -6 Z" fill="#e4bd5c" opacity=".85"/>
-<path d="M198 112 l5 6 l-5 6 l-5 -6 Z" fill="#e4bd5c" opacity=".85"/>
-<path d="M216 112 l5 6 l-5 6 l-5 -6 Z" fill="#e4bd5c" opacity=".85"/>
-<path d="M234 112 l5 6 l-5 6 l-5 -6 Z" fill="#e4bd5c" opacity=".85"/>
-<line x1="150" y1="410" x2="264" y2="410" stroke="#e4bd5c" stroke-width="1" opacity=".7"/>
-<text x="207" y="82" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="12" letter-spacing="4" fill="rgba(228,189,92,.8)">HIKOYA</text>
-<text x="207" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" fill="#f5e3b0" font-size="46"><tspan x="207" y="300.6">Uloqda</tspan></text>
-<text x="207" text-anchor="middle" font-family="Verdana, Arial, sans-serif" letter-spacing="2" fill="rgba(245,227,176,.85)" font-size="15"><tspan x="207" y="497.1">ABDULLA QODIRIY</tspan></text>
-<text x="207" y="548" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="6" fill="rgba(228,189,92,.75)">ZARLIB</text>
+<defs>
+<linearGradient id="spuloqda" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
+<filter id="dnuloqda" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .12 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<linearGradient id="uloqda0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe3ee"/><stop offset="0.5" stop-color="#f4dcae"/><stop offset="1" stop-color="#e6b77a"/></linearGradient>
+<radialGradient id="uloqda1"><stop offset="0" stop-color="#fff2cf" stop-opacity="0.45"/><stop offset="1" stop-color="#fff2cf" stop-opacity="0"/></radialGradient>
+<radialGradient id="uloqda2"><stop offset="0" stop-color="#f4dcae" stop-opacity="0.6"/><stop offset="1" stop-color="#f4dcae" stop-opacity="0"/></radialGradient>
+
+</defs>
+<rect x="0" y="0" width="400" height="600" fill="url(#uloqda0)"/>
+<circle cx="320" cy="250" r="62.400000000000006" fill="url(#uloqda1)"/>
+<circle cx="320" cy="250" r="24" fill="#fff2cf"/>
+<path d="M0 330 L35 330 L70 230 L110 284.5 L150 260 L195 284.5 L240 210 L285 278 L330 250 L360 278 L390 225 L400 320 L400 600 L0 600 Z" fill="#8aa1b4"/>
+<g fill="#eef4f8"><path d="M70 230 L52 252 L62 247 L70 256 L79 246 L88 252 Z"/><path d="M150 260 L132 282 L142 277 L150 286 L159 276 L168 282 Z"/><path d="M240 210 L222 232 L232 227 L240 236 L249 226 L258 232 Z"/><path d="M330 250 L312 272 L322 267 L330 276 L339 266 L348 272 Z"/><path d="M390 225 L372 247 L382 242 L390 251 L399 241 L408 247 Z"/></g>
+<path d="M0 600 L0 380 L0 380 L20 385.2 L40 388.9 L60 390.2 L80 389.5 L100 387.9 L120 386.5 L140 386 L160 385.9 L180 385.2 L200 383 L220 379 L240 374.1 L260 369.8 L280 367.5 L300 367.9 L320 370.5 L340 374 L360 377.1 L380 379 L400 380 L400 600 Z" fill="#c79a5a" opacity="1"/>
+<path d="M0 600 L0 430 L0 434.1 L20 432.6 L40 431.8 L60 431.3 L80 430.7 L100 429.3 L120 427.1 L140 424.6 L160 422.8 L180 422.2 L200 423.4 L220 425.7 L240 428.4 L260 430.6 L280 431.9 L300 432.4 L320 432.7 L340 433.4 L360 434.7 L380 436.1 L400 436.8 L400 600 Z" fill="#a8743a" opacity="1"/>
+<circle cx="200" cy="470" r="150" fill="url(#uloqda2)"/>
+<g transform="translate(150 480) scale(1.3)" fill="#3a2210">
+<ellipse cx="0" cy="-17" rx="20" ry="8"/><path d="M-12 -21 L-22 -38 L-26 -37 L-34 -30 L-32 -27 L-24 -31 L-16 -16 Z"/><path d="M-23 -38 L-21 -44 L-19 -38 Z"/>
+<path d="M18 -21 C27 -20 30 -10 26 -2 C25 -9 22 -14 17 -14 Z"/>
+<path d="M-15 -12 L-26 -4 L-24 -1 L-12 -9 Z M-8 -11 L-14 0 L-10 1 L-4 -10 Z M9 -11 L18 -2 L21 -4 L12 -12 Z M15 -12 L28 -8 L28 -5 L16 -9 Z"/>
+<path d="M-5 -24 L-3 -42 L4 -42 L6 -24 Z"/><circle cx="0.5" cy="-47" r="5"/><path d="M-5 -50 Q0.5 -57 6 -50 Z"/>
+<path d="M1 -25 L3 -12 L6 -12 L5 -25 Z"/><path d="M4 -40 L14 -33 L12 -31 L3 -37 Z"/></g>
+<g transform="translate(250 470) scale(1.1)" fill="#3a2210">
+<ellipse cx="0" cy="-17" rx="20" ry="8"/><path d="M-12 -21 L-22 -38 L-26 -37 L-34 -30 L-32 -27 L-24 -31 L-16 -16 Z"/><path d="M-23 -38 L-21 -44 L-19 -38 Z"/>
+<path d="M18 -21 C27 -20 30 -10 26 -2 C25 -9 22 -14 17 -14 Z"/>
+<path d="M-15 -12 L-26 -4 L-24 -1 L-12 -9 Z M-8 -11 L-14 0 L-10 1 L-4 -10 Z M9 -11 L18 -2 L21 -4 L12 -12 Z M15 -12 L28 -8 L28 -5 L16 -9 Z"/>
+<path d="M-5 -24 L-3 -42 L4 -42 L6 -24 Z"/><circle cx="0.5" cy="-47" r="5"/><path d="M-5 -50 Q0.5 -57 6 -50 Z"/>
+<path d="M1 -25 L3 -12 L6 -12 L5 -25 Z"/><path d="M4 -40 L14 -33 L12 -31 L3 -37 Z"/></g>
+<g transform="translate(330 486) scale(1)" fill="#3a2210">
+<ellipse cx="0" cy="-17" rx="20" ry="8"/><path d="M-12 -21 L-22 -38 L-26 -37 L-34 -30 L-32 -27 L-24 -31 L-16 -16 Z"/><path d="M-23 -38 L-21 -44 L-19 -38 Z"/>
+<path d="M18 -21 C27 -20 30 -10 26 -2 C25 -9 22 -14 17 -14 Z"/>
+<path d="M-15 -12 L-26 -4 L-24 -1 L-12 -9 Z M-8 -11 L-14 0 L-10 1 L-4 -10 Z M9 -11 L18 -2 L21 -4 L12 -12 Z M15 -12 L28 -8 L28 -5 L16 -9 Z"/>
+<path d="M-5 -24 L-3 -42 L4 -42 L6 -24 Z"/><circle cx="0.5" cy="-47" r="5"/><path d="M-5 -50 Q0.5 -57 6 -50 Z"/>
+<path d="M1 -25 L3 -12 L6 -12 L5 -25 Z"/><path d="M4 -40 L14 -33 L12 -31 L3 -37 Z"/></g>
+<g fill="#3a2210" transform="translate(80 500) scale(0.7)"><circle cx="0" cy="-45" r="5.25"/><path d="M-5.25 -39 L5.25 -39 L6 -18 L-6 -18 Z"/><path d="M-5.25 -18.75 L-4.5 0 L-0.75 0 L0 -16.5 Z M0 -16.5 L0.75 0 L4.5 0 L5.25 -18.75 Z"/><path d="M4.5 -37.5 L16.5 -52.5 L18.75 -50.25 L6.75 -34.5 Z"/></g>
+<rect x="0" y="500" width="400" height="100" fill="#6e4620"/>
+
+
+<rect width="400" height="600" fill="#000" filter="url(#dnuloqda)"/>
+<text x="213" y="56" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="11" letter-spacing="5" fill="#6e4620">HIKOYA</text>
+<text x="213" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="72" letter-spacing="-1" fill="#3a2210"><tspan x="213" y="140.2">Uloqda</tspan></text>
+<text x="213" y="556" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="14" letter-spacing="3" fill="#f4dcae">ABDULLA QODIRIY</text>
+<text x="213" y="578" text-anchor="middle" font-family="Georgia, serif" font-size="10" letter-spacing="6" fill="#f4dcae" fill-opacity=".6">ZARLIB</text>
 <rect x="0" y="0" width="26" height="600" fill="url(#spuloqda)"/>
 <line x1="26" y1="0" x2="26" y2="600" stroke="#000" stroke-opacity=".25"/>
 </svg>

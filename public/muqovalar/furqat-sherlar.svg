@@ -1,17 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="She'rlar — Zokirjon Furqat">
 <title>She'rlar — Zokirjon Furqat</title>
-<defs><linearGradient id="bgfurqatsherlar" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2d4a6b"/><stop offset="1" stop-color="#0c1a28"/></linearGradient><radialGradient id="glfurqatsherlar" cx=".5" cy=".38" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><pattern id="ptfurqatsherlar" width="57" height="57" patternUnits="userSpaceOnUse" patternTransform="rotate(22.5)"><polygon points="28.5,4.6 34.2,14.8 45.4,11.6 42.2,22.8 52.4,28.5 42.2,34.2 45.4,45.4 34.2,42.2 28.5,52.4 22.8,42.2 11.6,45.4 14.8,34.2 4.6,28.5 14.8,22.8 11.6,11.6 22.8,14.8" fill="none" stroke="#e4bd5c" stroke-width="1"/><path d="M0 0 L6.84 0 M0 0 L0 6.84" stroke="#e4bd5c"/></pattern><linearGradient id="spfurqatsherlar" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient></defs>
-<rect width="400" height="600" fill="url(#bgfurqatsherlar)"/>
-<rect width="400" height="600" fill="url(#glfurqatsherlar)"/>
-<rect x="0" y="0" width="400" height="600" fill="url(#ptfurqatsherlar)" opacity=".16"/>
-<path d="M74 210 Q207 168 340 210 L340 384 Q207 426 74 384 Z" fill="#0c1a28" fill-opacity=".82" stroke="#e4bd5c" stroke-width="1.6"/>
-<path d="M84 218 Q207 180 330 218 L330 376 Q207 414 84 376 Z" fill="none" stroke="#e4bd5c" stroke-opacity=".5" stroke-width=".8"/>
-<polygon points="207,94 213.2,105.1 225.4,101.6 221.9,113.8 233,120 221.9,126.2 225.4,138.4 213.2,134.9 207,146 200.8,134.9 188.6,138.4 192.1,126.2 181,120 192.1,113.8 188.6,101.6 200.8,105.1" fill="none" stroke="#e4bd5c" stroke-width="1.6"/>
-<polygon points="207,108 209.8,113.1 215.5,111.5 213.9,117.2 219,120 213.9,122.8 215.5,128.5 209.8,126.9 207,132 204.2,126.9 198.5,128.5 200.1,122.8 195,120 200.1,117.2 198.5,111.5 204.2,113.1" fill="#e4bd5c" opacity=".85"/>
-<text x="207" y="82" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="12" letter-spacing="4" fill="rgba(228,189,92,.8)">SHEʼRIYAT</text>
-<text x="207" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" fill="#f5e3b0" font-size="46"><tspan x="207" y="312.6">Sheʼrlar</tspan></text>
-<text x="207" text-anchor="middle" font-family="Verdana, Arial, sans-serif" letter-spacing="2" fill="rgba(245,227,176,.85)" font-size="15"><tspan x="207" y="497.1">ZOKIRJON FURQAT</tspan></text>
-<text x="207" y="548" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="6" fill="rgba(228,189,92,.75)">ZARLIB</text>
+<defs>
+<linearGradient id="spfurqatsherlar" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
+<filter id="dnfurqatsherlar" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .12 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<linearGradient id="furqatsherlar0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c8dcea"/><stop offset="0.5" stop-color="#e8eef0"/><stop offset="1" stop-color="#b8c8a0"/></linearGradient>
+
+</defs>
+<rect x="0" y="0" width="400" height="600" fill="url(#furqatsherlar0)"/>
+<path d="M0 360 L30 360 L60 220 L110 269 L160 180 L210 275.5 L260 230 L310 275.5 L360 190 L400 350 L400 600 L0 600 Z" fill="#6a8aa8"/>
+<g fill="#ffffff"><path d="M60 220 L42 242 L52 237 L60 246 L69 236 L78 242 Z"/><path d="M160 180 L142 202 L152 197 L160 206 L169 196 L178 202 Z"/><path d="M260 230 L242 252 L252 247 L260 256 L269 246 L278 252 Z"/><path d="M360 190 L342 212 L352 207 L360 216 L369 206 L378 212 Z"/></g>
+<path d="M0 420 L25 420 L50 340 L100 368 L150 320 L200 374.5 L250 350 L300 374.5 L350 320 L400 410 L400 600 L0 600 Z" fill="#4a6a5a"/>
+<path d="M0 450 Q120 436 220 454 T400 444 V490 Q260 476 160 494 T0 486 Z" fill="#8ab8d0"/>
+<g stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity=".6"><path d="M90 464 h40"/><path d="M200 472 h60"/><path d="M300 462 h34"/></g>
+<g fill="#3a2a1a" transform="translate(210 430) scale(1.6)"><path d="M-26 -40 Q-10 -48 14 -44 L22 -56 L20 -70 L26 -72 L28 -58 L32 -66 L36 -64 L30 -52 L34 -44 L42 -40 L40 -36 L30 -38 Q24 -30 20 -26 L22 0 L18 0 L14 -24 L-10 -24 L-14 0 L-18 0 L-18 -26 L-24 -20 L-28 0 L-32 0 L-30 -28 Q-34 -36 -26 -40 Z"/><path d="M-26 -40 L-34 -46 L-30 -38 Z"/></g>
+<rect x="0" y="490" width="400" height="110" fill="#2a4a3a"/>
+<path d="M60 380 C73.2 424 71 479 60 490 C49 479 46.8 424 60 380 Z" fill="#1a3a2a"/>
+<path d="M360 360 C375.6 412 373 477 360 490 C347 477 344.4 412 360 360 Z" fill="#1a3a2a"/>
+
+
+<rect width="400" height="600" fill="#000" filter="url(#dnfurqatsherlar)"/>
+<text x="213" y="56" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="11" letter-spacing="5" fill="#4a6a7a">SHEʼRIYAT</text>
+<text x="213" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="64.5" letter-spacing="-1" fill="#1a2a3a"><tspan x="213" y="133.3">Sheʼrlar</tspan></text>
+<text x="213" y="556" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="14" letter-spacing="3" fill="#e8eef0">ZOKIRJON FURQAT</text>
+<text x="213" y="578" text-anchor="middle" font-family="Georgia, serif" font-size="10" letter-spacing="6" fill="#e8eef0" fill-opacity=".6">ZARLIB</text>
 <rect x="0" y="0" width="26" height="600" fill="url(#spfurqatsherlar)"/>
 <line x1="26" y1="0" x2="26" y2="600" stroke="#000" stroke-opacity=".25"/>
 </svg>

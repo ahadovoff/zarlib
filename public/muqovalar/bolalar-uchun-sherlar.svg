@@ -1,33 +1,34 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="Bolalar uchun she'rlar, masal va chistonlar — Hamza, Avloniy, Elbek, Uvaysiy va boshqalar">
 <title>Bolalar uchun she'rlar, masal va chistonlar — Hamza, Avloniy, Elbek, Uvaysiy va boshqalar</title>
-<defs><linearGradient id="bgbolalaruchunsherlar" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e08a1e"/><stop offset="1" stop-color="#8a3a0a"/></linearGradient><radialGradient id="glbolalaruchunsherlar" cx=".5" cy=".38" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><linearGradient id="spbolalaruchunsherlar" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient></defs>
-<rect width="400" height="600" fill="url(#bgbolalaruchunsherlar)"/>
-<rect width="400" height="600" fill="url(#glbolalaruchunsherlar)"/>
-<polygon points="187,567.1 191.4,577.7 202.9,578.6 194.1,586.1 196.8,597.3 187,591.3 177.2,597.3 179.9,586.1 171.1,578.6 182.6,577.7" fill="#a06cd5" opacity=".85"/>
-<circle cx="300.2" cy="105.1" r="9.6" fill="#7bd389" opacity=".55"/>
-<circle cx="390.9" cy="224.7" r="11.4" fill="#ff6b6b" opacity=".55"/>
-<circle cx="341.8" cy="561.8" r="10" fill="#4ecdc4" opacity=".55"/>
-<circle cx="399.8" cy="537.2" r="17.3" fill="#4ecdc4" opacity=".55"/>
-<polygon points="6.5,9.7 11.2,20.9 23.2,21.9 14,29.7 16.8,41.5 6.5,35.2 -3.8,41.5 -1,29.7 -10.2,21.9 1.8,20.9" fill="#ffd23f" opacity=".85"/>
-<circle cx="396.8" cy="324" r="14.6" fill="#a06cd5" opacity=".55"/>
-<polygon points="55.6,140.5 62.4,156.8 80,158.3 66.6,169.8 70.7,187 55.6,177.8 40.5,187 44.6,169.8 31.2,158.3 48.8,156.8" fill="#7bd389" opacity=".85"/>
-<circle cx="45.7" cy="525.2" r="12.6" fill="#ffd23f" opacity=".55"/>
-<polygon points="361.4,368.3 366.7,381 380.4,382.1 370,391.1 373.2,404.5 361.4,397.3 349.6,404.5 352.8,391.1 342.4,382.1 356.1,381" fill="#ff6b6b" opacity=".85"/>
-<circle cx="304.7" cy="592.2" r="4.8" fill="#a06cd5" opacity=".55"/>
-<circle cx="352.2" cy="131.2" r="7.1" fill="#a06cd5" opacity=".55"/>
-<polygon points="108.5,157.1 111.4,164 118.9,164.6 113.2,169.5 114.9,176.8 108.5,172.9 102.1,176.8 103.8,169.5 98.1,164.6 105.6,164" fill="#4ecdc4" opacity=".85"/>
-<circle cx="191" cy="11.3" r="11" fill="#ffffff" opacity=".55"/>
-<polygon points="357.1,328.4 360.3,336.1 368.6,336.8 362.3,342.2 364.2,350.3 357.1,345.9 350,350.3 351.9,342.2 345.6,336.8 353.9,336.1" fill="#ffffff" opacity=".85"/>
-<polygon points="192.3,79.3 198.2,93.4 213.4,94.6 201.8,104.6 205.3,119.5 192.3,111.5 179.3,119.5 182.8,104.6 171.2,94.6 186.4,93.4" fill="#a06cd5" opacity=".85"/>
-<circle cx="60.5" cy="170.9" r="8.4" fill="#ffffff" opacity=".55"/>
-<circle cx="234.9" cy="92.9" r="10.1" fill="#ffd23f" opacity=".55"/>
-<circle cx="378.4" cy="40.8" r="19.5" fill="#a06cd5" opacity=".55"/>
-<circle cx="239.2" cy="421.4" r="9.8" fill="#a06cd5" opacity=".55"/>
-<rect x="58" y="206" width="298" height="190" rx="28" fill="#fff" fill-opacity=".95"/>
-<text x="207" y="82" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="12" letter-spacing="4" fill="#fff" font-weight="bold">BOLALAR ADABIYOTI</text>
-<text x="207" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" fill="#8a3a0a" font-size="36"><tspan x="207" y="239.6">Bolalar uchun</tspan><tspan x="207" y="281.4">sheʼrlar,</tspan><tspan x="207" y="323.1">masal va</tspan><tspan x="207" y="364.9">chistonlar</tspan></text>
-<text x="207" text-anchor="middle" font-family="Verdana, Arial, sans-serif" letter-spacing="2" fill="#fff" font-size="15"><tspan x="207" y="486.6">HAMZA, AVLONIY, ELBEK, UVAYSIY VA</tspan><tspan x="207" y="507.6">BOSHQALAR</tspan></text>
-<text x="207" y="548" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="6" fill="rgba(255,255,255,.85)">ZARLIB</text>
+<defs>
+<linearGradient id="spbolalaruchunsherlar" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
+<filter id="dnbolalaruchunsherlar" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .12 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<linearGradient id="bolalaruchunsherlar0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a8dcf8"/><stop offset="1" stop-color="#e8f6fc"/></linearGradient>
+<radialGradient id="bolalaruchunsherlar1"><stop offset="0" stop-color="#ffd23a" stop-opacity="0.45"/><stop offset="1" stop-color="#ffd23a" stop-opacity="0"/></radialGradient>
+
+</defs>
+<rect x="0" y="0" width="400" height="600" fill="url(#bolalaruchunsherlar0)"/>
+<circle cx="330" cy="270" r="78" fill="url(#bolalaruchunsherlar1)"/>
+<g stroke="#ffd23a" stroke-width="3" stroke-linecap="round"><path d="M367.5 270 L379.5 270"/><path d="M362.5 288.8 L372.9 294.8"/><path d="M348.8 302.5 L354.8 312.9"/><path d="M330 307.5 L330 319.5"/><path d="M311.3 302.5 L305.3 312.9"/><path d="M297.5 288.8 L287.1 294.8"/><path d="M292.5 270 L280.5 270"/><path d="M297.5 251.3 L287.1 245.3"/><path d="M311.3 237.5 L305.3 227.1"/><path d="M330 232.5 L330 220.5"/><path d="M348.8 237.5 L354.8 227.1"/><path d="M362.5 251.2 L372.9 245.2"/></g>
+<circle cx="330" cy="270" r="30" fill="#ffd23a"/>
+<g fill="#ffffff" opacity="1" transform="translate(110 330) scale(1.2)"><ellipse cx="0" cy="0" rx="34" ry="12"/><ellipse cx="-14" cy="-8" rx="16" ry="12"/><ellipse cx="10" cy="-12" rx="18" ry="15"/><ellipse cx="28" cy="-4" rx="12" ry="9"/></g>
+<g fill="#ffffff" opacity="0.9" transform="translate(240 300) scale(0.9)"><ellipse cx="0" cy="0" rx="34" ry="12"/><ellipse cx="-14" cy="-8" rx="16" ry="12"/><ellipse cx="10" cy="-12" rx="18" ry="15"/><ellipse cx="28" cy="-4" rx="12" ry="9"/></g>
+<g transform="translate(120 290) scale(0.7) rotate(-12)"><path d="M0 -40 L30 0 L0 46 L-30 0 Z" fill="#e8403a"/><path d="M0 -40 V46 M-30 0 H30" stroke="#00000030" stroke-width="2"/><path d="M0 46 Q-12 80 6 110 Q22 140 4 170" stroke="#3a3a3a" stroke-width="2" fill="none"/><path d="M4 80 l-8 -4 l2 8 Z" fill="#3a3a3a"/><path d="M0 110 l-8 -4 l2 8 Z" fill="#3a3a3a"/><path d="M4 140 l-8 -4 l2 8 Z" fill="#3a3a3a"/></g>
+<path d="M0 600 L0 440 L0 440 L20 448.3 L40 454.2 L60 456.3 L80 455.2 L100 452.6 L120 450.4 L140 449.6 L160 449.4 L180 448.3 L200 444.8 L220 438.4 L240 430.6 L260 423.7 L280 420 L300 420.6 L320 424.8 L340 430.4 L360 435.4 L380 438.4 L400 440 L400 600 Z" fill="#7acc5a" opacity="1"/>
+<path d="M0 600 L0 480 L0 486.8 L20 484.4 L40 482.9 L60 482.2 L80 481.1 L100 478.8 L120 475.2 L140 471.1 L160 467.9 L180 467.1 L200 468.9 L220 472.9 L240 477.4 L260 481 L280 483.1 L300 483.9 L320 484.5 L340 485.7 L360 487.8 L380 490.2 L400 491.4 L400 600 Z" fill="#5ab040" opacity="1"/>
+<rect x="230" y="430" width="50" height="50" rx="6" fill="#e8403a"/><text x="255" y="463.4" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="24" fill="#fff">A</text>
+<rect x="290" y="446" width="50" height="50" rx="6" fill="#3a8ae8"/><text x="315" y="479.4" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="24" fill="#fff">B</text>
+<rect x="260" y="380" width="50" height="50" rx="6" fill="#f2b81a"/><text x="285" y="413.4" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="24" fill="#fff">D</text>
+<g fill="#2a3a5a" transform="translate(120 520) scale(1)"><circle cx="0" cy="-45" r="5.25"/><path d="M-5.25 -39 L5.25 -39 L6 -18 L-6 -18 Z"/><path d="M-5.25 -18.75 L-4.5 0 L-0.75 0 L0 -16.5 Z M0 -16.5 L0.75 0 L4.5 0 L5.25 -18.75 Z"/><path d="M4.5 -37.5 L16.5 -52.5 L18.75 -50.25 L6.75 -34.5 Z"/></g>
+<g fill="#c83a6a" transform="translate(170 520) scale(0.95)"><circle cx="0" cy="-45" r="5.25"/><path d="M-4.5 -39 Q0 -42 4.5 -39 L9.75 -3 L-9.75 -3 Z"/><path d="M-3.75 -46.5 Q-9 -30 -6 -13.5 L-3.75 -13.5 Q-5.25 -30 -0.75 -43.5 Z"/><path d="M4.5 -37.5 L9 -22.5 L6.75 -21.75 L3 -34.5 Z M-4.5 -37.5 L-9 -22.5 L-6.75 -21.75 L-3 -34.5 Z"/></g>
+<rect x="0" y="520" width="400" height="80" fill="#3a8a2a"/>
+
+
+<rect width="400" height="600" fill="#000" filter="url(#dnbolalaruchunsherlar)"/>
+<text x="213" y="56" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="11" letter-spacing="5" fill="#e8403a">BOLALAR ADABIYOTI</text>
+<text x="213" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="34.4" letter-spacing="-1" fill="#1a3a6a"><tspan x="213" y="105.6">Bolalar uchun</tspan><tspan x="213" y="141.4">sheʼrlar, masal</tspan><tspan x="213" y="177.2">va chistonlar</tspan></text>
+<text x="213" y="556" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="8.6" letter-spacing="1.5" fill="#ffffff">HAMZA, AVLONIY, ELBEK, UVAYSIY VA BOSHQALAR</text>
+<text x="213" y="578" text-anchor="middle" font-family="Georgia, serif" font-size="10" letter-spacing="6" fill="#ffffff" fill-opacity=".6">ZARLIB</text>
 <rect x="0" y="0" width="26" height="600" fill="url(#spbolalaruchunsherlar)"/>
 <line x1="26" y1="0" x2="26" y2="600" stroke="#000" stroke-opacity=".25"/>
 </svg>

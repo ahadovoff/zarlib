@@ -1,22 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="Alvido, bolalik — Tohir Malik">
 <title>Alvido, bolalik — Tohir Malik</title>
-<defs><linearGradient id="bgalvidobolalik" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d6b8a"/><stop offset="1" stop-color="#082633"/></linearGradient><radialGradient id="glalvidobolalik" cx=".5" cy=".38" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><linearGradient id="spalvidobolalik" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient></defs>
-<rect width="400" height="600" fill="url(#bgalvidobolalik)"/>
-<rect width="400" height="600" fill="url(#glalvidobolalik)"/>
-<rect x="47" y="33" width="320" height="534" fill="none" stroke="#e4bd5c" stroke-opacity=".75" stroke-width="1.6"/>
-<rect x="55" y="41" width="304" height="518" fill="none" stroke="#e4bd5c" stroke-opacity=".45" stroke-width=".8"/>
-<g transform="translate(61 47) scale(1 1)" fill="#e4bd5c"><path d="M0 0 L30 0 L22 4 L4 4 L4 22 L0 30 Z"/><path d="M10 10 L18 10 L10 18 Z" opacity=".8"/></g>
-<g transform="translate(353 47) scale(-1 1)" fill="#e4bd5c"><path d="M0 0 L30 0 L22 4 L4 4 L4 22 L0 30 Z"/><path d="M10 10 L18 10 L10 18 Z" opacity=".8"/></g>
-<g transform="translate(61 553) scale(1 -1)" fill="#e4bd5c"><path d="M0 0 L30 0 L22 4 L4 4 L4 22 L0 30 Z"/><path d="M10 10 L18 10 L10 18 Z" opacity=".8"/></g>
-<g transform="translate(353 553) scale(-1 -1)" fill="#e4bd5c"><path d="M0 0 L30 0 L22 4 L4 4 L4 22 L0 30 Z"/><path d="M10 10 L18 10 L10 18 Z" opacity=".8"/></g>
-<path d="M189 112 l5 6 l-5 6 l-5 -6 Z" fill="#e4bd5c" opacity=".85"/>
-<path d="M207 112 l5 6 l-5 6 l-5 -6 Z" fill="#e4bd5c" opacity=".85"/>
-<path d="M225 112 l5 6 l-5 6 l-5 -6 Z" fill="#e4bd5c" opacity=".85"/>
-<line x1="150" y1="410" x2="264" y2="410" stroke="#e4bd5c" stroke-width="1" opacity=".7"/>
-<text x="207" y="82" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="12" letter-spacing="4" fill="rgba(228,189,92,.8)">QISSA</text>
-<text x="207" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" fill="#f5e3b0" font-size="46"><tspan x="207" y="274">Alvido,</tspan><tspan x="207" y="327.3">bolalik</tspan></text>
-<text x="207" text-anchor="middle" font-family="Verdana, Arial, sans-serif" letter-spacing="2" fill="rgba(245,227,176,.85)" font-size="15"><tspan x="207" y="497.1">TOHIR MALIK</tspan></text>
-<text x="207" y="548" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="6" fill="rgba(228,189,92,.75)">ZARLIB</text>
+<defs>
+<linearGradient id="spalvidobolalik" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
+<filter id="dnalvidobolalik" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .12 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<linearGradient id="alvidobolalik0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a7ab8"/><stop offset="0.5" stop-color="#e8a0a0"/><stop offset="1" stop-color="#f8d090"/></linearGradient>
+<radialGradient id="alvidobolalik1"><stop offset="0" stop-color="#fff0c8" stop-opacity="0.45"/><stop offset="1" stop-color="#fff0c8" stop-opacity="0"/></radialGradient>
+<linearGradient id="ppalvidobolalik" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1424" stop-opacity="0"/><stop offset="1" stop-color="#1a1424" stop-opacity=".88"/></linearGradient>
+<linearGradient id="ptalvidobolalik" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1424" stop-opacity=".7"/><stop offset="1" stop-color="#1a1424" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="400" height="600" fill="url(#alvidobolalik0)"/>
+<circle cx="213" cy="430" r="130" fill="url(#alvidobolalik1)"/>
+<circle cx="213" cy="430" r="50" fill="#fff0c8"/>
+<g transform="translate(300 200) scale(0.9) rotate(-12)"><path d="M0 -40 L30 0 L0 46 L-30 0 Z" fill="#e8403a"/><path d="M0 -40 V46 M-30 0 H30" stroke="#00000030" stroke-width="2"/><path d="M0 46 Q-12 80 6 110 Q22 140 4 170" stroke="#2a2a3a" stroke-width="2" fill="none"/><path d="M4 80 l-8 -4 l2 8 Z" fill="#2a2a3a"/><path d="M0 110 l-8 -4 l2 8 Z" fill="#2a2a3a"/><path d="M4 140 l-8 -4 l2 8 Z" fill="#2a2a3a"/></g>
+<path d="M300 246 Q240 360 160 440" stroke="#2a2a3a" stroke-width="1" fill="none" opacity=".6"/>
+<path d="M0 600 L0 470 L0 470 L20 475.2 L40 478.9 L60 480.2 L80 479.5 L100 477.9 L120 476.5 L140 476 L160 475.9 L180 475.2 L200 473 L220 469 L240 464.1 L260 459.8 L280 457.5 L300 457.9 L320 460.5 L340 464 L360 467.1 L380 469 L400 470 L400 600 Z" fill="#4a3a5a" opacity="1"/>
+<g fill="#1a1424" transform="translate(150 480) scale(1)"><circle cx="0" cy="-45" r="5.25"/><path d="M-5.25 -39 L5.25 -39 L6 -18 L-6 -18 Z"/><path d="M-5.25 -18.75 L-4.5 0 L-0.75 0 L0 -16.5 Z M0 -16.5 L0.75 0 L4.5 0 L5.25 -18.75 Z"/><path d="M4.5 -37.5 L16.5 -52.5 L18.75 -50.25 L6.75 -34.5 Z"/></g>
+<rect x="0" y="490" width="400" height="110" fill="#2a1e34"/>
+<rect x="0" y="470" width="400" height="130" fill="url(#ppalvidobolalik)"/>
+<rect x="0" y="0" width="400" height="223.8" fill="url(#ptalvidobolalik)"/>
+<rect width="400" height="600" fill="#000" filter="url(#dnalvidobolalik)"/>
+<text x="213" y="56" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="11" letter-spacing="5" fill="#ffd0b0">QISSA</text>
+<text x="213" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="56" letter-spacing="-1" fill="#fff4e0"><tspan x="213" y="125.5">Alvido,</tspan><tspan x="213" y="183.8">bolalik</tspan></text>
+<text x="213" y="556" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="14" letter-spacing="3" fill="#fff4e0">TOHIR MALIK</text>
+<text x="213" y="578" text-anchor="middle" font-family="Georgia, serif" font-size="10" letter-spacing="6" fill="#fff4e0" fill-opacity=".6">ZARLIB</text>
 <rect x="0" y="0" width="26" height="600" fill="url(#spalvidobolalik)"/>
 <line x1="26" y1="0" x2="26" y2="600" stroke="#000" stroke-opacity=".25"/>
 </svg>

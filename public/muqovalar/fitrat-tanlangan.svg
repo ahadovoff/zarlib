@@ -1,94 +1,40 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="Tanlangan asarlar — Abdurauf Fitrat">
 <title>Tanlangan asarlar — Abdurauf Fitrat</title>
-<defs><linearGradient id="bgfitrattanlangan" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1f4e5f"/><stop offset="1" stop-color="#0a1f28"/></linearGradient><radialGradient id="glfitrattanlangan" cx=".5" cy=".38" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><linearGradient id="spfitrattanlangan" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient></defs>
-<rect width="400" height="600" fill="url(#bgfitrattanlangan)"/>
-<rect width="400" height="600" fill="url(#glfitrattanlangan)"/>
-<rect x="44" y="46" width="326" height="4" fill="#e4bd5c" opacity=".8"/>
-<rect x="44" y="56" width="326" height="1" fill="#e4bd5c" opacity=".6"/>
-<rect x="44" y="132" width="326" height="1" fill="#e4bd5c" opacity=".6"/>
-<rect x="44" y="152" width="63" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="166" width="90" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="180" width="89.1" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="194" width="89.4" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="208" width="94.6" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="222" width="86.3" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="236" width="87.9" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="250" width="88.9" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="264" width="94.5" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="278" width="87.4" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="292" width="94" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="306" width="95.7" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="320" width="87.5" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="334" width="86.7" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="348" width="52" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="362" width="92.5" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="376" width="89.6" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="390" width="95" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="404" width="45" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="418" width="89" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="432" width="86.4" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="446" width="87.6" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="460" width="89.5" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="474" width="88.1" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="488" width="36.2" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="502" width="89.9" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="152" width="86.6" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="166" width="33.8" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="180" width="87.6" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="194" width="94.5" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="208" width="94.8" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="222" width="88.1" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="236" width="94" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="250" width="89.9" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="264" width="49.2" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="278" width="86.9" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="292" width="88.6" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="306" width="41.4" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="320" width="87.5" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="334" width="89.3" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="348" width="95.5" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="362" width="27.5" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="376" width="93.3" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="390" width="46.2" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="404" width="48.6" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="418" width="94.3" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="432" width="89" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="446" width="90.1" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="460" width="95.9" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="474" width="92.2" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="488" width="94.1" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="502" width="46" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="152" width="92.4" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="166" width="94.4" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="180" width="89.1" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="194" width="64.9" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="208" width="93" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="222" width="49" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="236" width="95.8" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="250" width="39.6" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="264" width="90.8" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="278" width="88.7" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="292" width="94.9" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="306" width="36.9" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="320" width="93.4" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="334" width="90.7" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="348" width="86.1" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="362" width="91.2" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="376" width="93.1" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="390" width="90.4" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="404" width="87.9" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="418" width="95.8" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="432" width="95.6" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="446" width="90.1" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="460" width="90.1" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="474" width="90.3" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="488" width="93" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="502" width="88.1" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="62" y="214" width="290" height="174" fill="#0a1f28" fill-opacity=".92" stroke="#e4bd5c" stroke-width="1.4"/>
-<text x="207" y="100" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="15" letter-spacing="6" fill="rgba(228,189,92,.8)">PUBLITSISTIKA</text>
-<text x="207" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" fill="#f5e3b0" font-size="38"><tspan x="207" y="291.9">Tanlangan</tspan><tspan x="207" y="336">asarlar</tspan></text>
-<text x="207" text-anchor="middle" font-family="Verdana, Arial, sans-serif" letter-spacing="2" fill="rgba(245,227,176,.85)" font-size="15"><tspan x="207" y="497.1">ABDURAUF FITRAT</tspan></text>
-<text x="207" y="548" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="6" fill="rgba(228,189,92,.75)">ZARLIB</text>
+<defs>
+<linearGradient id="spfitrattanlangan" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
+<filter id="dnfitrattanlangan" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .12 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<linearGradient id="fitrattanlangan0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e3a3e"/><stop offset="1" stop-color="#051a1c"/></linearGradient>
+<radialGradient id="fitrattanlangan1"><stop offset="0" stop-color="#f2e2b0" stop-opacity="0.35"/><stop offset="1" stop-color="#f2e2b0" stop-opacity="0"/></radialGradient>
+<radialGradient id="fitrattanlangan2"><stop offset="0" stop-color="#ffcf7a" stop-opacity="0.55"/><stop offset="1" stop-color="#ffcf7a" stop-opacity="0"/></radialGradient>
+<linearGradient id="ppfitrattanlangan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#031012" stop-opacity="0"/><stop offset="1" stop-color="#031012" stop-opacity=".88"/></linearGradient>
+<linearGradient id="ptfitrattanlangan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#031012" stop-opacity=".7"/><stop offset="1" stop-color="#031012" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="400" height="600" fill="url(#fitrattanlangan0)"/>
+<circle cx="310" cy="270" r="72" fill="url(#fitrattanlangan1)"/>
+<path d="M310 246 A24 24 0 1 1 310 294 A17.3 24 0 1 0 310 246 Z" fill="#f2e2b0" transform="rotate(-25 310 270)"/>
+<g fill="#f2e2b0"><path d="M342 244 L344.2 249.8 L350 252 L344.2 254.2 L342 260 L339.8 254.2 L334 252 L339.8 249.8 Z"/></g>
+<g fill="#082426"><path d="M33 420 L34.4 345.4 L45.6 345.4 L47 420 Z"/><rect x="31.3" y="337.4" width="17.4" height="8"/><rect x="35" y="323.4" width="10.1" height="14"/><path d="M35 323.4 Q40 308 45 323.4 Z"/></g>
+<g fill="#082426"><rect x="58" y="384.8" width="58" height="35.2"/><rect x="66.1" y="374.6" width="41.8" height="10.9"/><path d="M66.1 375.4 Q65 340.2 87 338.7 Q109 340.2 107.9 375.4 Z"/><rect x="86" y="329.3" width="2" height="10.2"/></g>
+<rect x="120" y="384.8" width="40.9" height="35.2" fill="#082426"/>
+<rect x="160.9" y="385.9" width="28.2" height="34.1" fill="#082426"/>
+<rect x="189.2" y="380.9" width="31.2" height="39.1" fill="#082426"/>
+<g fill="#082426"><rect x="220.3" y="385.2" width="61.2" height="34.8"/><rect x="228.9" y="375.2" width="44.1" height="10.8"/><path d="M228.9 375.9 Q227.6 341.2 250.9 339.6 Q274.2 341.2 272.9 375.9 Z"/><rect x="249.9" y="330.3" width="2" height="10"/></g>
+<g fill="#082426"><path d="M286.5 420 L287.9 296.4 L299.1 296.4 L300.5 420 Z"/><rect x="284.8" y="288.4" width="17.4" height="8"/><rect x="288.5" y="274.4" width="10.1" height="14"/><path d="M288.5 274.4 Q293.5 259 298.5 274.4 Z"/></g>
+<rect x="311.5" y="396.8" width="53.1" height="23.2" fill="#082426"/>
+<g fill="#082426"><path d="M365.6 420 L367 348.4 L378.2 348.4 L379.6 420 Z"/><rect x="363.9" y="340.4" width="17.4" height="8"/><rect x="367.6" y="326.4" width="10.1" height="14"/><path d="M367.6 326.4 Q372.6 311 377.6 326.4 Z"/></g>
+<g fill="#082426"><rect x="390.6" y="388.5" width="65.6" height="31.5"/><rect x="399.8" y="379.4" width="47.2" height="9.8"/><path d="M399.8 380.1 Q398.5 348.6 423.4 347.2 Q448.3 348.6 447 380.1 Z"/><rect x="422.4" y="338.8" width="2" height="9.1"/></g>
+<rect x="0" y="420" width="400" height="180" fill="#082426"/>
+<circle cx="110" cy="317" r="54" fill="url(#fitrattanlangan2)"/>
+<g transform="translate(110 290) scale(0.9)"><path d="M0 -60 V0" stroke="#d8b25a" stroke-width="1.5"/><path d="M-12 0 h24 l-4 8 h-16 Z" fill="#d8b25a"/><path d="M-14 8 Q-18 30 -10 50 h20 Q18 30 14 8 Z" fill="#ffcf7a" opacity=".9"/><path d="M-14 8 Q-18 30 -10 50 h20 Q18 30 14 8 Z M-6 8 V50 M6 8 V50" stroke="#d8b25a" stroke-width="2" fill="none"/><path d="M-12 50 h24 l-6 8 h-12 Z" fill="#d8b25a"/></g>
+<g transform="translate(213 430)"><path d="M-106 10.08 L0 23.520000000000003 L106 10.08 L106 92 L0 100 L-106 92 Z" fill="#6a2a1a"/><path d="M0 16.8 Q-50 -4.2 -100 4.2 L-100 84 Q-50 77.28 0 92 Z" fill="#f8eed4"/><path d="M0 16.8 Q50 -4.2 100 4.2 L100 84 Q50 77.28 0 92 Z" fill="#f8eed4"/><path d="M-84 25.2 Q-44 19.2 -8 31.2 M8 31.2 Q44 19.2 84 25.2" stroke="#b8a07a" stroke-width="1.6" fill="none"/><path d="M-84 37.8 Q-44 31.8 -8 43.8 M8 43.8 Q44 31.8 84 37.8" stroke="#b8a07a" stroke-width="1.6" fill="none"/><path d="M-84 50.4 Q-44 44.4 -8 56.4 M8 56.4 Q44 44.4 84 50.4" stroke="#b8a07a" stroke-width="1.6" fill="none"/><path d="M-84 63 Q-44 57 -8 69 M8 69 Q44 57 84 63" stroke="#b8a07a" stroke-width="1.6" fill="none"/></g>
+<g transform="translate(330 470) scale(0.8) rotate(-35)"><path d="M0 0 C-14 -40 -10 -90 0 -130 C10 -90 14 -40 0 0 Z" fill="#f2e2b0"/><path d="M0 -4 L0 -124" stroke="#6a5a3a" stroke-width="1.4"/><path d="M0 -30 L-8 -20 M0 -30 L8 -20" stroke="#6a5a3a" stroke-width=".9"/><path d="M0 -50 L-8 -40 M0 -50 L8 -40" stroke="#6a5a3a" stroke-width=".9"/><path d="M0 -70 L-8 -60 M0 -70 L8 -60" stroke="#6a5a3a" stroke-width=".9"/><path d="M0 -90 L-8 -80 M0 -90 L8 -80" stroke="#6a5a3a" stroke-width=".9"/><path d="M0 -110 L-8 -100 M0 -110 L8 -100" stroke="#6a5a3a" stroke-width=".9"/><path d="M0 0 L-2 14 L0 20 L2 14 Z" fill="#6a5a3a"/></g>
+<rect x="0" y="470" width="400" height="130" fill="url(#ppfitrattanlangan)"/>
+<rect x="0" y="0" width="400" height="223.8" fill="url(#ptfitrattanlangan)"/>
+<rect width="400" height="600" fill="#000" filter="url(#dnfitrattanlangan)"/>
+<text x="213" y="56" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="11" letter-spacing="5" fill="#8ac8c0">PUBLITSISTIKA</text>
+<text x="213" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="56" letter-spacing="-1" fill="#f2e2b0"><tspan x="213" y="125.5">Tanlangan</tspan><tspan x="213" y="183.8">asarlar</tspan></text>
+<text x="213" y="556" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="14" letter-spacing="3" fill="#f2e2b0">ABDURAUF FITRAT</text>
+<text x="213" y="578" text-anchor="middle" font-family="Georgia, serif" font-size="10" letter-spacing="6" fill="#f2e2b0" fill-opacity=".6">ZARLIB</text>
 <rect x="0" y="0" width="26" height="600" fill="url(#spfitrattanlangan)"/>
 <line x1="26" y1="0" x2="26" y2="600" stroke="#000" stroke-opacity=".25"/>
 </svg>

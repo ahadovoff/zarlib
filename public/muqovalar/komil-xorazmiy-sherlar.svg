@@ -1,17 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="She'rlar — Komil Xorazmiy">
 <title>She'rlar — Komil Xorazmiy</title>
-<defs><linearGradient id="bgkomilxorazmiysherlar" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d3a6e"/><stop offset="1" stop-color="#0b1a33"/></linearGradient><radialGradient id="glkomilxorazmiysherlar" cx=".5" cy=".38" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><pattern id="ptkomilxorazmiysherlar" width="45" height="45" patternUnits="userSpaceOnUse" patternTransform="rotate(22.5)"><polygon points="22.5,3.6 27,11.7 35.9,9.1 33.3,18 41.4,22.5 33.3,27 35.9,35.9 27,33.3 22.5,41.4 18,33.3 9.1,35.9 11.7,27 3.6,22.5 11.7,18 9.1,9.1 18,11.7" fill="none" stroke="#e4bd5c" stroke-width="1"/><path d="M0 0 L5.3999999999999995 0 M0 0 L0 5.3999999999999995" stroke="#e4bd5c"/></pattern><linearGradient id="spkomilxorazmiysherlar" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient></defs>
-<rect width="400" height="600" fill="url(#bgkomilxorazmiysherlar)"/>
-<rect width="400" height="600" fill="url(#glkomilxorazmiysherlar)"/>
-<rect x="0" y="0" width="400" height="600" fill="url(#ptkomilxorazmiysherlar)" opacity=".16"/>
-<path d="M74 210 Q207 168 340 210 L340 384 Q207 426 74 384 Z" fill="#0b1a33" fill-opacity=".82" stroke="#e4bd5c" stroke-width="1.6"/>
-<path d="M84 218 Q207 180 330 218 L330 376 Q207 414 84 376 Z" fill="none" stroke="#e4bd5c" stroke-opacity=".5" stroke-width=".8"/>
-<polygon points="207,94 213.2,105.1 225.4,101.6 221.9,113.8 233,120 221.9,126.2 225.4,138.4 213.2,134.9 207,146 200.8,134.9 188.6,138.4 192.1,126.2 181,120 192.1,113.8 188.6,101.6 200.8,105.1" fill="none" stroke="#e4bd5c" stroke-width="1.6"/>
-<polygon points="207,108 209.8,113.1 215.5,111.5 213.9,117.2 219,120 213.9,122.8 215.5,128.5 209.8,126.9 207,132 204.2,126.9 198.5,128.5 200.1,122.8 195,120 200.1,117.2 198.5,111.5 204.2,113.1" fill="#e4bd5c" opacity=".85"/>
-<text x="207" y="82" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="12" letter-spacing="4" fill="rgba(228,189,92,.8)">SHEʼRIYAT</text>
-<text x="207" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" fill="#f5e3b0" font-size="46"><tspan x="207" y="312.6">Sheʼrlar</tspan></text>
-<text x="207" text-anchor="middle" font-family="Verdana, Arial, sans-serif" letter-spacing="2" fill="rgba(245,227,176,.85)" font-size="15"><tspan x="207" y="497.1">KOMIL XORAZMIY</tspan></text>
-<text x="207" y="548" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="6" fill="rgba(228,189,92,.75)">ZARLIB</text>
+<defs>
+<linearGradient id="spkomilxorazmiysherlar" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
+<filter id="dnkomilxorazmiysherlar" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .12 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<linearGradient id="komilxorazmiysherlar0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2e6cc"/><stop offset="1" stop-color="#d8c098"/></linearGradient>
+
+</defs>
+<rect x="0" y="0" width="400" height="600" fill="url(#komilxorazmiysherlar0)"/>
+<g transform="rotate(-6 160 330)"><rect x="75" y="215" width="170" height="230" fill="#fbf4e2"/><path d="M85 231 H235" stroke="#c8b48a" stroke-width="1.6"/><path d="M85 245 H221" stroke="#c8b48a" stroke-width="1.6"/><path d="M85 259 H207" stroke="#c8b48a" stroke-width="1.6"/><path d="M85 273 H235" stroke="#c8b48a" stroke-width="1.6"/><path d="M85 287 H221" stroke="#c8b48a" stroke-width="1.6"/><path d="M85 301 H207" stroke="#c8b48a" stroke-width="1.6"/><path d="M85 315 H235" stroke="#c8b48a" stroke-width="1.6"/><path d="M85 329 H221" stroke="#c8b48a" stroke-width="1.6"/><path d="M85 343 H207" stroke="#c8b48a" stroke-width="1.6"/><path d="M85 357 H235" stroke="#c8b48a" stroke-width="1.6"/><path d="M85 371 H221" stroke="#c8b48a" stroke-width="1.6"/><path d="M85 385 H207" stroke="#c8b48a" stroke-width="1.6"/><path d="M85 399 H235" stroke="#c8b48a" stroke-width="1.6"/><path d="M85 413 H221" stroke="#c8b48a" stroke-width="1.6"/><path d="M85 427 H207" stroke="#c8b48a" stroke-width="1.6"/></g>
+<text x="160" y="320" text-anchor="middle" font-family="Georgia, serif" font-size="70" fill="#2a4a5a" transform="rotate(-6 160 330)">ك</text>
+<g transform="translate(300 380) scale(1.2) rotate(-28)"><ellipse cx="0" cy="40" rx="26" ry="34" fill="#7a3a1a"/><rect x="-4" y="-150" width="8" height="160" fill="#7a3a1a"/><path d="M-6 -150 L-8 -166 L8 -166 L6 -150 Z" fill="#7a3a1a"/><g stroke="#f2e6cc" stroke-width=".8"><path d="M-2 -150 V60 M0 -150 V62 M2 -150 V60"/></g><path d="M-5 -120 H5" stroke="#f2e6cc" stroke-width="1.4"/><path d="M-5 -90 H5" stroke="#f2e6cc" stroke-width="1.4"/><path d="M-5 -60 H5" stroke="#f2e6cc" stroke-width="1.4"/><path d="M-5 -30 H5" stroke="#f2e6cc" stroke-width="1.4"/></g>
+<g transform="translate(140 470) scale(0.9) rotate(-35)"><path d="M0 0 C-14 -40 -10 -90 0 -130 C10 -90 14 -40 0 0 Z" fill="#2a4a5a"/><path d="M0 -4 L0 -124" stroke="#f2e6cc" stroke-width="1.4"/><path d="M0 -30 L-8 -20 M0 -30 L8 -20" stroke="#f2e6cc" stroke-width=".9"/><path d="M0 -50 L-8 -40 M0 -50 L8 -40" stroke="#f2e6cc" stroke-width=".9"/><path d="M0 -70 L-8 -60 M0 -70 L8 -60" stroke="#f2e6cc" stroke-width=".9"/><path d="M0 -90 L-8 -80 M0 -90 L8 -80" stroke="#f2e6cc" stroke-width=".9"/><path d="M0 -110 L-8 -100 M0 -110 L8 -100" stroke="#f2e6cc" stroke-width=".9"/><path d="M0 0 L-2 14 L0 20 L2 14 Z" fill="#f2e6cc"/></g>
+<g transform="translate(90 520) scale(0.9)"><path d="M-24 0 Q-28 -26 -14 -32 L14 -32 Q28 -26 24 0 Z" fill="#2a4a5a"/><rect x="-10" y="-42" width="20" height="10" fill="#2a4a5a"/><ellipse cx="0" cy="-42" rx="10" ry="3" fill="#000"/></g>
+<rect x="0" y="520" width="400" height="80" fill="#8a6a40"/>
+
+
+<rect width="400" height="600" fill="#000" filter="url(#dnkomilxorazmiysherlar)"/>
+<text x="213" y="56" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="11" letter-spacing="5" fill="#7a3a1a">SHEʼRIYAT</text>
+<text x="213" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="64.5" letter-spacing="-1" fill="#2a1a0a"><tspan x="213" y="133.3">Sheʼrlar</tspan></text>
+<text x="213" y="556" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="14" letter-spacing="3" fill="#fbf4e2">KOMIL XORAZMIY</text>
+<text x="213" y="578" text-anchor="middle" font-family="Georgia, serif" font-size="10" letter-spacing="6" fill="#fbf4e2" fill-opacity=".6">ZARLIB</text>
 <rect x="0" y="0" width="26" height="600" fill="url(#spkomilxorazmiysherlar)"/>
 <line x1="26" y1="0" x2="26" y2="600" stroke="#000" stroke-opacity=".25"/>
 </svg>

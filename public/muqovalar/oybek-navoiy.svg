@@ -1,22 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="Navoiy — Oybek">
 <title>Navoiy — Oybek</title>
-<defs><linearGradient id="bgoybeknavoiy" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6b1d5c"/><stop offset="1" stop-color="#250820"/></linearGradient><radialGradient id="gloybeknavoiy" cx=".5" cy=".38" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><linearGradient id="spoybeknavoiy" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient></defs>
-<rect width="400" height="600" fill="url(#bgoybeknavoiy)"/>
-<rect width="400" height="600" fill="url(#gloybeknavoiy)"/>
-<rect x="47" y="33" width="320" height="534" fill="none" stroke="#e4bd5c" stroke-opacity=".75" stroke-width="1.6"/>
-<rect x="55" y="41" width="304" height="518" fill="none" stroke="#e4bd5c" stroke-opacity=".45" stroke-width=".8"/>
-<g transform="translate(61 47) scale(1 1)" fill="none" stroke="#e4bd5c" stroke-width="1.4"><path d="M0 34 C0 14 14 0 34 0"/><path d="M0 22 C0 10 10 0 22 0"/><circle cx="9" cy="9" r="3" fill="#e4bd5c"/></g>
-<g transform="translate(353 47) scale(-1 1)" fill="none" stroke="#e4bd5c" stroke-width="1.4"><path d="M0 34 C0 14 14 0 34 0"/><path d="M0 22 C0 10 10 0 22 0"/><circle cx="9" cy="9" r="3" fill="#e4bd5c"/></g>
-<g transform="translate(61 553) scale(1 -1)" fill="none" stroke="#e4bd5c" stroke-width="1.4"><path d="M0 34 C0 14 14 0 34 0"/><path d="M0 22 C0 10 10 0 22 0"/><circle cx="9" cy="9" r="3" fill="#e4bd5c"/></g>
-<g transform="translate(353 553) scale(-1 -1)" fill="none" stroke="#e4bd5c" stroke-width="1.4"><path d="M0 34 C0 14 14 0 34 0"/><path d="M0 22 C0 10 10 0 22 0"/><circle cx="9" cy="9" r="3" fill="#e4bd5c"/></g>
-<path d="M189 112 l5 6 l-5 6 l-5 -6 Z" fill="#e4bd5c" opacity=".85"/>
-<path d="M207 112 l5 6 l-5 6 l-5 -6 Z" fill="#e4bd5c" opacity=".85"/>
-<path d="M225 112 l5 6 l-5 6 l-5 -6 Z" fill="#e4bd5c" opacity=".85"/>
-<line x1="150" y1="410" x2="264" y2="410" stroke="#e4bd5c" stroke-width="1" opacity=".7"/>
-<text x="207" y="82" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="12" letter-spacing="4" fill="rgba(228,189,92,.8)">TARIXIY ROMAN</text>
-<text x="207" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" fill="#f5e3b0" font-size="46"><tspan x="207" y="300.6">Navoiy</tspan></text>
-<text x="207" text-anchor="middle" font-family="Verdana, Arial, sans-serif" letter-spacing="2" fill="rgba(245,227,176,.85)" font-size="15"><tspan x="207" y="497.1">OYBEK</tspan></text>
-<text x="207" y="548" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="6" fill="rgba(228,189,92,.75)">ZARLIB</text>
+<defs>
+<linearGradient id="spoybeknavoiy" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
+<filter id="dnoybeknavoiy" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .12 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<linearGradient id="oybeknavoiy0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e1a4a"/><stop offset="0.5" stop-color="#2a4a8a"/><stop offset="1" stop-color="#e8a870"/></linearGradient>
+<radialGradient id="oybeknavoiy1"><stop offset="0" stop-color="#ffd8a0" stop-opacity="0.5"/><stop offset="1" stop-color="#ffd8a0" stop-opacity="0"/></radialGradient>
+<linearGradient id="ppoybeknavoiy" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#050a1c" stop-opacity="0"/><stop offset="1" stop-color="#050a1c" stop-opacity=".88"/></linearGradient>
+<linearGradient id="ptoybeknavoiy" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#050a1c" stop-opacity=".7"/><stop offset="1" stop-color="#050a1c" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="400" height="600" fill="url(#oybeknavoiy0)"/>
+<circle cx="213" cy="380" r="200" fill="url(#oybeknavoiy1)"/>
+<g fill="#0a1230"><path d="M82 450 L83.6 250 L96.4 250 L98 450 Z"/><rect x="80.1" y="242" width="19.8" height="8"/><rect x="84.2" y="228" width="11.5" height="14"/><path d="M84.2 228 Q90 210.4 95.8 228 Z"/></g>
+<g fill="#0a1230"><path d="M132 450 L133.6 210 L146.4 210 L148 450 Z"/><rect x="130.1" y="202" width="19.8" height="8"/><rect x="134.2" y="188" width="11.5" height="14"/><path d="M134.2 188 Q140 170.4 145.8 188 Z"/></g>
+<g fill="#0a1230"><path d="M278 450 L279.6 210 L292.4 210 L294 450 Z"/><rect x="276.1" y="202" width="19.8" height="8"/><rect x="280.2" y="188" width="11.5" height="14"/><path d="M280.2 188 Q286 170.4 291.8 188 Z"/></g>
+<g fill="#0a1230"><path d="M328 450 L329.6 250 L342.4 250 L344 450 Z"/><rect x="326.1" y="242" width="19.8" height="8"/><rect x="330.2" y="228" width="11.5" height="14"/><path d="M330.2 228 Q336 210.4 341.8 228 Z"/></g>
+<g fill="#1a3a7a"><rect x="163" y="387" width="100" height="63"/><rect x="177" y="368.8" width="72" height="19.6"/><path d="M177 370.2 Q175 307.2 213 304.4 Q251 307.2 249 370.2 Z"/><rect x="212" y="287.6" width="2" height="18.2"/></g>
+<rect x="0" y="450" width="400" height="150" fill="#0a1230"/>
+<g transform="translate(213 440)"><path d="M-96 9.072 L0 21.168 L96 9.072 L96 83.6 L0 91.6 L-96 83.6 Z" fill="#3a1a0a"/><path d="M0 15.12 Q-45 -3.78 -90 3.78 L-90 75.6 Q-45 69.55199999999999 0 83.6 Z" fill="#f8ecd0"/><path d="M0 15.12 Q45 -3.78 90 3.78 L90 75.6 Q45 69.55199999999999 0 83.6 Z" fill="#f8ecd0"/><path d="M-75.6 22.7 Q-39.6 16.7 -8 28.7 M8 28.7 Q39.6 16.7 75.6 22.7" stroke="#b8986a" stroke-width="1.6" fill="none"/><path d="M-75.6 34 Q-39.6 28 -8 40 M8 40 Q39.6 28 75.6 34" stroke="#b8986a" stroke-width="1.6" fill="none"/><path d="M-75.6 45.4 Q-39.6 39.4 -8 51.4 M8 51.4 Q39.6 39.4 75.6 45.4" stroke="#b8986a" stroke-width="1.6" fill="none"/><path d="M-75.6 56.7 Q-39.6 50.7 -8 62.7 M8 62.7 Q39.6 50.7 75.6 56.7" stroke="#b8986a" stroke-width="1.6" fill="none"/></g>
+<g transform="translate(300 490) scale(0.7) rotate(-35)"><path d="M0 0 C-14 -40 -10 -90 0 -130 C10 -90 14 -40 0 0 Z" fill="#f8ecd0"/><path d="M0 -4 L0 -124" stroke="#6a5a3a" stroke-width="1.4"/><path d="M0 -30 L-8 -20 M0 -30 L8 -20" stroke="#6a5a3a" stroke-width=".9"/><path d="M0 -50 L-8 -40 M0 -50 L8 -40" stroke="#6a5a3a" stroke-width=".9"/><path d="M0 -70 L-8 -60 M0 -70 L8 -60" stroke="#6a5a3a" stroke-width=".9"/><path d="M0 -90 L-8 -80 M0 -90 L8 -80" stroke="#6a5a3a" stroke-width=".9"/><path d="M0 -110 L-8 -100 M0 -110 L8 -100" stroke="#6a5a3a" stroke-width=".9"/><path d="M0 0 L-2 14 L0 20 L2 14 Z" fill="#6a5a3a"/></g>
+<rect x="0" y="470" width="400" height="130" fill="url(#ppoybeknavoiy)"/>
+<rect x="0" y="0" width="400" height="180.2" fill="url(#ptoybeknavoiy)"/>
+<rect width="400" height="600" fill="#000" filter="url(#dnoybeknavoiy)"/>
+<text x="213" y="56" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="11" letter-spacing="5" fill="#c0d0f0">TARIXIY ROMAN</text>
+<text x="213" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="72" letter-spacing="-1" fill="#f8ecd0"><tspan x="213" y="140.2">Navoiy</tspan></text>
+<text x="213" y="556" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="14" letter-spacing="3" fill="#f8ecd0">OYBEK</text>
+<text x="213" y="578" text-anchor="middle" font-family="Georgia, serif" font-size="10" letter-spacing="6" fill="#f8ecd0" fill-opacity=".6">ZARLIB</text>
 <rect x="0" y="0" width="26" height="600" fill="url(#spoybeknavoiy)"/>
 <line x1="26" y1="0" x2="26" y2="600" stroke="#000" stroke-opacity=".25"/>
 </svg>

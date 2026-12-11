@@ -1,24 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="Nur borki, soya bor — O'tkir Hoshimov">
 <title>Nur borki, soya bor — O'tkir Hoshimov</title>
-<defs><linearGradient id="bgnurborkisoyabor" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5c4a1d"/><stop offset="1" stop-color="#211a08"/></linearGradient><radialGradient id="glnurborkisoyabor" cx=".5" cy=".38" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><linearGradient id="spnurborkisoyabor" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient></defs>
-<rect width="400" height="600" fill="url(#bgnurborkisoyabor)"/>
-<rect width="400" height="600" fill="url(#glnurborkisoyabor)"/>
-<rect x="46" y="32" width="322" height="536" fill="none" stroke="#e4bd5c" stroke-opacity=".75" stroke-width="1.6"/>
-<rect x="54" y="40" width="306" height="520" fill="none" stroke="#e4bd5c" stroke-opacity=".45" stroke-width=".8"/>
-<g transform="translate(60 46) scale(1 1)" fill="none" stroke="#e4bd5c" stroke-width="1.3"><path d="M0 26 Q0 0 26 0"/><path d="M6 26 Q6 6 26 6" opacity=".7"/><path d="M12 6 Q14 14 6 12" fill="#e4bd5c"/></g>
-<g transform="translate(354 46) scale(-1 1)" fill="none" stroke="#e4bd5c" stroke-width="1.3"><path d="M0 26 Q0 0 26 0"/><path d="M6 26 Q6 6 26 6" opacity=".7"/><path d="M12 6 Q14 14 6 12" fill="#e4bd5c"/></g>
-<g transform="translate(60 554) scale(1 -1)" fill="none" stroke="#e4bd5c" stroke-width="1.3"><path d="M0 26 Q0 0 26 0"/><path d="M6 26 Q6 6 26 6" opacity=".7"/><path d="M12 6 Q14 14 6 12" fill="#e4bd5c"/></g>
-<g transform="translate(354 554) scale(-1 -1)" fill="none" stroke="#e4bd5c" stroke-width="1.3"><path d="M0 26 Q0 0 26 0"/><path d="M6 26 Q6 6 26 6" opacity=".7"/><path d="M12 6 Q14 14 6 12" fill="#e4bd5c"/></g>
-<path d="M171 112 l5 6 l-5 6 l-5 -6 Z" fill="#e4bd5c" opacity=".85"/>
-<path d="M189 112 l5 6 l-5 6 l-5 -6 Z" fill="#e4bd5c" opacity=".85"/>
-<path d="M207 112 l5 6 l-5 6 l-5 -6 Z" fill="#e4bd5c" opacity=".85"/>
-<path d="M225 112 l5 6 l-5 6 l-5 -6 Z" fill="#e4bd5c" opacity=".85"/>
-<path d="M243 112 l5 6 l-5 6 l-5 -6 Z" fill="#e4bd5c" opacity=".85"/>
-<line x1="150" y1="410" x2="264" y2="410" stroke="#e4bd5c" stroke-width="1" opacity=".7"/>
-<text x="207" y="82" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="12" letter-spacing="4" fill="rgba(228,189,92,.8)">ROMAN</text>
-<text x="207" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" fill="#f5e3b0" font-size="46"><tspan x="207" y="274">Nur borki,</tspan><tspan x="207" y="327.3">soya bor</tspan></text>
-<text x="207" text-anchor="middle" font-family="Verdana, Arial, sans-serif" letter-spacing="2" fill="rgba(245,227,176,.85)" font-size="15"><tspan x="207" y="497.1">OʼTKIR HOSHIMOV</tspan></text>
-<text x="207" y="548" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="6" fill="rgba(228,189,92,.75)">ZARLIB</text>
+<defs>
+<linearGradient id="spnurborkisoyabor" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
+<filter id="dnnurborkisoyabor" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .12 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<linearGradient id="nurborkisoyabor0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14141a"/><stop offset="1" stop-color="#2a2a34"/></linearGradient>
+<radialGradient id="nurborkisoyabor1"><stop offset="0" stop-color="#fff0c0" stop-opacity="0.6"/><stop offset="1" stop-color="#fff0c0" stop-opacity="0"/></radialGradient>
+<linearGradient id="ppnurborkisoyabor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#050508" stop-opacity="0"/><stop offset="1" stop-color="#050508" stop-opacity=".88"/></linearGradient>
+<linearGradient id="ptnurborkisoyabor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#050508" stop-opacity=".7"/><stop offset="1" stop-color="#050508" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="400" height="600" fill="url(#nurborkisoyabor0)"/>
+<path d="M260 0 L400 0 L400 160 L120 600 L20 600 Z" fill="#ffe8b0" opacity=".25"/><path d="M300 0 L400 0 L400 80 L180 600 L110 600 Z" fill="#ffe8b0" opacity=".3"/>
+<circle cx="360" cy="40" r="140" fill="url(#nurborkisoyabor1)"/>
+<rect x="0" y="470" width="400" height="130" fill="#0a0a0e"/>
+<g fill="#f2e6c8" transform="translate(200 470) scale(1.8)"><circle cx="0" cy="-60" r="7"/><path d="M-7 -52 L7 -52 L8 -24 L-8 -24 Z"/><path d="M-7 -25 L-6 0 L-1 0 L0 -22 Z M0 -22 L1 0 L6 0 L7 -25 Z"/><path d="M6 -50 L12 -30 L9 -29 L4 -46 Z M-6 -50 L-12 -30 L-9 -29 L-4 -46 Z"/></g>
+<path d="M190 470 L60 520 L20 520 L180 470 Z" fill="#000" opacity=".7"/>
+<g transform="translate(300 500) scale(0.6) rotate(-35)"><path d="M0 0 C-14 -40 -10 -90 0 -130 C10 -90 14 -40 0 0 Z" fill="#f2e6c8"/><path d="M0 -4 L0 -124" stroke="#6a5a3a" stroke-width="1.4"/><path d="M0 -30 L-8 -20 M0 -30 L8 -20" stroke="#6a5a3a" stroke-width=".9"/><path d="M0 -50 L-8 -40 M0 -50 L8 -40" stroke="#6a5a3a" stroke-width=".9"/><path d="M0 -70 L-8 -60 M0 -70 L8 -60" stroke="#6a5a3a" stroke-width=".9"/><path d="M0 -90 L-8 -80 M0 -90 L8 -80" stroke="#6a5a3a" stroke-width=".9"/><path d="M0 -110 L-8 -100 M0 -110 L8 -100" stroke="#6a5a3a" stroke-width=".9"/><path d="M0 0 L-2 14 L0 20 L2 14 Z" fill="#6a5a3a"/></g>
+<rect x="0" y="470" width="400" height="130" fill="url(#ppnurborkisoyabor)"/>
+<rect x="0" y="0" width="400" height="215.1" fill="url(#ptnurborkisoyabor)"/>
+<rect width="400" height="600" fill="#000" filter="url(#dnnurborkisoyabor)"/>
+<text x="213" y="56" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="11" letter-spacing="5" fill="#c8b88a">ROMAN</text>
+<text x="213" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="51.6" letter-spacing="-1" fill="#fff0c0"><tspan x="213" y="121.5">Nur borki,</tspan><tspan x="213" y="175.1">soya bor</tspan></text>
+<text x="213" y="556" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="14" letter-spacing="3" fill="#fff0c0">OʼTKIR HOSHIMOV</text>
+<text x="213" y="578" text-anchor="middle" font-family="Georgia, serif" font-size="10" letter-spacing="6" fill="#fff0c0" fill-opacity=".6">ZARLIB</text>
 <rect x="0" y="0" width="26" height="600" fill="url(#spnurborkisoyabor)"/>
 <line x1="26" y1="0" x2="26" y2="600" stroke="#000" stroke-opacity=".25"/>
 </svg>

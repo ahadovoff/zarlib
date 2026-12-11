@@ -1,94 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="Maqolalar — Mahmudxo'ja Behbudiy">
 <title>Maqolalar — Mahmudxo'ja Behbudiy</title>
-<defs><linearGradient id="bgbehbudiymaqolalar" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f5d3a"/><stop offset="1" stop-color="#0c2213"/></linearGradient><radialGradient id="glbehbudiymaqolalar" cx=".5" cy=".38" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><linearGradient id="spbehbudiymaqolalar" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient></defs>
-<rect width="400" height="600" fill="url(#bgbehbudiymaqolalar)"/>
-<rect width="400" height="600" fill="url(#glbehbudiymaqolalar)"/>
-<rect x="44" y="46" width="326" height="4" fill="#e4bd5c" opacity=".8"/>
-<rect x="44" y="56" width="326" height="1" fill="#e4bd5c" opacity=".6"/>
-<rect x="44" y="132" width="326" height="1" fill="#e4bd5c" opacity=".6"/>
-<rect x="44" y="152" width="90.9" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="166" width="88.3" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="180" width="93.3" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="194" width="88.8" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="208" width="91.7" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="222" width="95.8" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="236" width="92.7" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="250" width="86.1" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="264" width="89.6" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="278" width="95.4" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="292" width="89.1" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="306" width="64.4" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="320" width="94.2" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="334" width="63.1" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="348" width="88.9" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="362" width="88.6" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="376" width="87.6" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="390" width="49.5" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="404" width="94.6" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="418" width="88.9" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="432" width="35.2" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="446" width="89.3" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="460" width="90.6" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="474" width="94.8" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="488" width="93.4" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="502" width="90.7" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="152" width="89.5" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="166" width="90.6" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="180" width="64.6" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="194" width="95.8" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="208" width="88.2" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="222" width="92.5" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="236" width="87.8" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="250" width="95.2" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="264" width="93.2" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="278" width="94.3" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="292" width="91.4" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="306" width="95.2" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="320" width="31" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="334" width="95.9" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="348" width="91.2" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="362" width="92" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="376" width="93.5" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="390" width="94.5" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="404" width="93.8" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="418" width="91" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="432" width="88.8" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="446" width="36.4" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="460" width="59.5" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="474" width="95.3" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="488" width="93.2" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="502" width="93.8" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="152" width="89.1" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="166" width="91" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="180" width="93.5" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="194" width="91.5" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="208" width="90" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="222" width="93.1" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="236" width="87.1" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="250" width="94.6" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="264" width="88.4" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="278" width="89.8" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="292" width="89.6" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="306" width="26.1" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="320" width="88.7" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="334" width="45.8" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="348" width="91" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="362" width="88.6" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="376" width="87.6" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="390" width="89.7" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="404" width="94" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="418" width="86.4" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="432" width="87.5" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="446" width="87.5" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="460" width="86.1" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="474" width="93" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="488" width="87.3" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="502" width="56.2" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="62" y="214" width="290" height="174" fill="#0c2213" fill-opacity=".92" stroke="#e4bd5c" stroke-width="1.4"/>
-<text x="207" y="100" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="15" letter-spacing="6" fill="rgba(228,189,92,.8)">PUBLITSISTIKA</text>
-<text x="207" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" fill="#f5e3b0" font-size="38"><tspan x="207" y="313.9">Maqolalar</tspan></text>
-<text x="207" text-anchor="middle" font-family="Verdana, Arial, sans-serif" letter-spacing="2" fill="rgba(245,227,176,.85)" font-size="15"><tspan x="207" y="497.1">MAHMUDXOʼJA BEHBUDIY</tspan></text>
-<text x="207" y="548" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="6" fill="rgba(228,189,92,.75)">ZARLIB</text>
+<defs>
+<linearGradient id="spbehbudiymaqolalar" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
+<filter id="dnbehbudiymaqolalar" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .12 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<linearGradient id="behbudiymaqolalar0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6ead0"/><stop offset="1" stop-color="#e8c890"/></linearGradient>
+<radialGradient id="behbudiymaqolalar1"><stop offset="0" stop-color="#f2a24a" stop-opacity="0.45"/><stop offset="1" stop-color="#f2a24a" stop-opacity="0"/></radialGradient>
+
+</defs>
+<rect x="0" y="0" width="400" height="600" fill="url(#behbudiymaqolalar0)"/>
+<circle cx="213" cy="420" r="182" fill="url(#behbudiymaqolalar1)"/>
+<g stroke="#f2a24a" stroke-width="3" stroke-linecap="round"><path d="M300.5 420 L328.5 420"/><path d="M288.8 463.8 L313 477.8"/><path d="M256.8 495.8 L270.8 520"/><path d="M213 507.5 L213 535.5"/><path d="M169.3 495.8 L155.3 520"/><path d="M137.2 463.8 L113 477.8"/><path d="M125.5 420 L97.5 420"/><path d="M137.2 376.3 L113 362.3"/><path d="M169.2 344.2 L155.2 320"/><path d="M213 332.5 L213 304.5"/><path d="M256.8 344.2 L270.8 320"/><path d="M288.8 376.2 L313 362.2"/></g>
+<circle cx="213" cy="420" r="70" fill="#f2a24a"/>
+<g fill="#6a3a1a" opacity="0.75" font-family="Georgia, serif" font-weight="bold" text-anchor="middle"><text x="90" y="280" font-size="67.2" transform="rotate(-10 90 280)">ب</text><text x="330" y="270" font-size="62.4" transform="rotate(8 330 270)">A</text><text x="120" y="380" font-size="52.8" transform="rotate(6 120 380)">Я</text><text x="310" y="380" font-size="57.6" transform="rotate(-6 310 380)">ع</text><text x="200" y="250" font-size="43.2" transform="rotate(0 200 250)">Ö</text><text x="250" y="330" font-size="48" transform="rotate(4 250 330)">ش</text></g>
+<g transform="translate(213 420)"><path d="M-101 9.575999999999999 L0 22.344 L101 9.575999999999999 L101 87.8 L0 95.8 L-101 87.8 Z" fill="#6a2a14"/><path d="M0 15.96 Q-47.5 -3.99 -95 3.99 L-95 79.8 Q-47.5 73.416 0 87.8 Z" fill="#fffaf0"/><path d="M0 15.96 Q47.5 -3.99 95 3.99 L95 79.8 Q47.5 73.416 0 87.8 Z" fill="#fffaf0"/><path d="M-79.8 23.9 Q-41.8 17.9 -8 29.9 M8 29.9 Q41.8 17.9 79.8 23.9" stroke="#c8a87a" stroke-width="1.6" fill="none"/><path d="M-79.8 35.9 Q-41.8 29.9 -8 41.9 M8 41.9 Q41.8 29.9 79.8 35.9" stroke="#c8a87a" stroke-width="1.6" fill="none"/><path d="M-79.8 47.9 Q-41.8 41.9 -8 53.9 M8 53.9 Q41.8 41.9 79.8 47.9" stroke="#c8a87a" stroke-width="1.6" fill="none"/><path d="M-79.8 59.9 Q-41.8 53.9 -8 65.9 M8 65.9 Q41.8 53.9 79.8 59.9" stroke="#c8a87a" stroke-width="1.6" fill="none"/></g>
+<rect x="0" y="520" width="400" height="80" fill="#6a2a14"/>
+
+
+<rect width="400" height="600" fill="#000" filter="url(#dnbehbudiymaqolalar)"/>
+<text x="213" y="56" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="11" letter-spacing="5" fill="#8a4a1a">PUBLITSISTIKA</text>
+<text x="213" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="57.3" letter-spacing="-1" fill="#4a1e08"><tspan x="213" y="126.7">Maqolalar</tspan></text>
+<text x="213" y="556" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="14" letter-spacing="3" fill="#fffaf0">MAHMUDXOʼJA BEHBUDIY</text>
+<text x="213" y="578" text-anchor="middle" font-family="Georgia, serif" font-size="10" letter-spacing="6" fill="#fffaf0" fill-opacity=".6">ZARLIB</text>
 <rect x="0" y="0" width="26" height="600" fill="url(#spbehbudiymaqolalar)"/>
 <line x1="26" y1="0" x2="26" y2="600" stroke="#000" stroke-opacity=".25"/>
 </svg>

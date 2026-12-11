@@ -1,24 +1,42 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="Sarob — Abdulla Qahhor">
 <title>Sarob — Abdulla Qahhor</title>
-<defs><linearGradient id="bgsarob" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a5a14"/><stop offset="1" stop-color="#3a2306"/></linearGradient><radialGradient id="glsarob" cx=".5" cy=".38" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><linearGradient id="spsarob" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient></defs>
-<rect width="400" height="600" fill="url(#bgsarob)"/>
-<rect width="400" height="600" fill="url(#glsarob)"/>
-<rect x="44" y="30" width="326" height="540" fill="none" stroke="#e4bd5c" stroke-opacity=".75" stroke-width="1.6"/>
-<rect x="52" y="38" width="310" height="524" fill="none" stroke="#e4bd5c" stroke-opacity=".45" stroke-width=".8"/>
-<g transform="translate(58 44) scale(1 1)" fill="#e4bd5c"><path d="M0 0 L30 0 L22 4 L4 4 L4 22 L0 30 Z"/><path d="M10 10 L18 10 L10 18 Z" opacity=".8"/></g>
-<g transform="translate(356 44) scale(-1 1)" fill="#e4bd5c"><path d="M0 0 L30 0 L22 4 L4 4 L4 22 L0 30 Z"/><path d="M10 10 L18 10 L10 18 Z" opacity=".8"/></g>
-<g transform="translate(58 556) scale(1 -1)" fill="#e4bd5c"><path d="M0 0 L30 0 L22 4 L4 4 L4 22 L0 30 Z"/><path d="M10 10 L18 10 L10 18 Z" opacity=".8"/></g>
-<g transform="translate(356 556) scale(-1 -1)" fill="#e4bd5c"><path d="M0 0 L30 0 L22 4 L4 4 L4 22 L0 30 Z"/><path d="M10 10 L18 10 L10 18 Z" opacity=".8"/></g>
-<path d="M171 112 l5 6 l-5 6 l-5 -6 Z" fill="#e4bd5c" opacity=".85"/>
-<path d="M189 112 l5 6 l-5 6 l-5 -6 Z" fill="#e4bd5c" opacity=".85"/>
-<path d="M207 112 l5 6 l-5 6 l-5 -6 Z" fill="#e4bd5c" opacity=".85"/>
-<path d="M225 112 l5 6 l-5 6 l-5 -6 Z" fill="#e4bd5c" opacity=".85"/>
-<path d="M243 112 l5 6 l-5 6 l-5 -6 Z" fill="#e4bd5c" opacity=".85"/>
-<line x1="150" y1="410" x2="264" y2="410" stroke="#e4bd5c" stroke-width="1" opacity=".7"/>
-<text x="207" y="82" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="12" letter-spacing="4" fill="rgba(228,189,92,.8)">ROMAN</text>
-<text x="207" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" fill="#f5e3b0" font-size="46"><tspan x="207" y="300.6">Sarob</tspan></text>
-<text x="207" text-anchor="middle" font-family="Verdana, Arial, sans-serif" letter-spacing="2" fill="rgba(245,227,176,.85)" font-size="15"><tspan x="207" y="497.1">ABDULLA QAHHOR</tspan></text>
-<text x="207" y="548" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="6" fill="rgba(228,189,92,.75)">ZARLIB</text>
+<defs>
+<linearGradient id="spsarob" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
+<filter id="dnsarob" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .12 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<linearGradient id="sarob0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fcefcc"/><stop offset="0.5" stop-color="#f5c37c"/><stop offset="1" stop-color="#ec9b5c"/></linearGradient>
+<radialGradient id="sarob1"><stop offset="0" stop-color="#fff7de" stop-opacity="0.45"/><stop offset="1" stop-color="#fff7de" stop-opacity="0"/></radialGradient>
+<filter id="tebranS" x="-10%" y="-30%" width="120%" height="160%"><feTurbulence type="turbulence" baseFrequency=".02 .22" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="8"/></filter>
+
+</defs>
+<rect x="0" y="0" width="400" height="600" fill="url(#sarob0)"/>
+<circle cx="213" cy="250" r="119.60000000000001" fill="url(#sarob1)"/>
+<g fill="none" stroke="#fff4d6" opacity=".55"><circle cx="213" cy="250" r="62.1" stroke-width="1.4"/><circle cx="213" cy="250" r="80.5" stroke-width="1.0499999999999998"/><circle cx="213" cy="250" r="101.2" stroke-width="0.7"/></g>
+<circle cx="213" cy="250" r="46" fill="#fff7de"/>
+<g filter="url(#tebranS)" opacity=".55">
+<rect x="96" y="357.5" width="38.3" height="24.5" fill="#b8673a"/>
+<g fill="#b8673a"><rect x="134.3" y="367.9" width="70" height="14.1"/><rect x="144.1" y="363.8" width="50.4" height="4.4"/><path d="M144.1 364.1 Q142.7 350 169.3 349.3 Q195.9 350 194.5 364.1 Z"/><rect x="168.3" y="345.6" width="2" height="4.1"/></g>
+<g fill="#b8673a"><rect x="208.3" y="362.2" width="45.2" height="19.8"/><rect x="214.6" y="356.5" width="32.5" height="6.1"/><path d="M214.6 357 Q213.7 337.2 230.9 336.3 Q248.1 337.2 247.2 357 Z"/><rect x="229.9" y="331.1" width="2" height="5.7"/></g>
+<rect x="257.5" y="357.1" width="33.2" height="24.9" fill="#b8673a"/>
+<rect x="290.7" y="366.6" width="42" height="15.4" fill="#b8673a"/>
+</g>
+<g filter="url(#tebranS)" opacity=".2" transform="translate(0 764) scale(1 -1)">
+<g fill="#b8673a"><path d="M97 382 L98.4 310.7 L109.6 310.7 L111 382 Z"/><rect x="95.3" y="302.7" width="17.4" height="8"/><rect x="99" y="288.7" width="10.1" height="14"/><path d="M99 288.7 Q104 273.3 109 288.7 Z"/></g>
+<g fill="#b8673a"><rect x="122" y="363.5" width="44.3" height="18.5"/><rect x="128.2" y="358.2" width="31.9" height="5.8"/><path d="M128.2 358.6 Q127.3 340.1 144.1 339.3 Q160.9 340.1 160 358.6 Z"/><rect x="143.1" y="334.3" width="2" height="5.3"/></g>
+<rect x="170.3" y="360.1" width="28.1" height="21.9" fill="#b8673a"/>
+<rect x="198.4" y="367.9" width="36.1" height="14.1" fill="#b8673a"/>
+<g fill="#b8673a"><path d="M235.5 382 L236.9 312.4 L248.1 312.4 L249.5 382 Z"/><rect x="233.8" y="304.4" width="17.4" height="8"/><rect x="237.5" y="290.4" width="10.1" height="14"/><path d="M237.5 290.4 Q242.5 275 247.5 290.4 Z"/></g>
+<rect x="260.5" y="360" width="39.6" height="22" fill="#b8673a"/>
+<rect x="300.1" y="369.3" width="46.9" height="12.7" fill="#b8673a"/>
+</g>
+<path d="M26 392 Q110 372 190 388 Q290 406 400 382 V600 H26 Z" fill="#e2a35e"/><path d="M26 440 Q130 410 240 434 Q330 452 400 428 V600 H26 Z" fill="#c97a3e"/><path d="M26 500 Q150 468 270 492 Q340 506 400 488 V600 H26 Z" fill="#8f4a1e"/>
+<g fill="#2e1204" transform="translate(150 470) scale(1.15)"><circle cx="0" cy="-60" r="7"/><path d="M-7 -52 L7 -52 L8 -24 L-8 -24 Z"/><path d="M-6 -25 L-13 0 L-8 0 L-1 -22 Z M2 -24 L11 -1 L15 -3 L7 -25 Z"/><path d="M6 -50 L12 -30 L9 -29 L4 -46 Z M-6 -50 L-12 -30 L-9 -29 L-4 -46 Z"/></g>
+
+
+<rect width="400" height="600" fill="#000" filter="url(#dnsarob)"/>
+<text x="213" y="56" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="11" letter-spacing="5" fill="#9a4f1c">ROMAN</text>
+<text x="213" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="72" letter-spacing="-1" fill="#5a2a0c"><tspan x="213" y="140.2">Sarob</tspan></text>
+<text x="213" y="556" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="14" letter-spacing="3" fill="#fbe6c0">ABDULLA QAHHOR</text>
+<text x="213" y="578" text-anchor="middle" font-family="Georgia, serif" font-size="10" letter-spacing="6" fill="#fbe6c0" fill-opacity=".6">ZARLIB</text>
 <rect x="0" y="0" width="26" height="600" fill="url(#spsarob)"/>
 <line x1="26" y1="0" x2="26" y2="600" stroke="#000" stroke-opacity=".25"/>
 </svg>

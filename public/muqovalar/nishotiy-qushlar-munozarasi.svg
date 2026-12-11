@@ -1,18 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="Qushlar munozarasi. G'azallar — Muhammadniyoz Nishotiy">
 <title>Qushlar munozarasi. G'azallar — Muhammadniyoz Nishotiy</title>
-<defs><linearGradient id="bgnishotiyqushlarmunozarasi" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d6b5c"/><stop offset="1" stop-color="#082620"/></linearGradient><radialGradient id="glnishotiyqushlarmunozarasi" cx=".5" cy=".38" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><linearGradient id="spnishotiyqushlarmunozarasi" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient></defs>
-<rect width="400" height="600" fill="url(#bgnishotiyqushlarmunozarasi)"/>
-<rect width="400" height="600" fill="url(#glnishotiyqushlarmunozarasi)"/>
-<g fill="#e4bd5c" fill-opacity=".16" stroke="#e4bd5c" stroke-width="1.1"><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(0 207 205)"/><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(18 207 205)"/><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(36 207 205)"/><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(54 207 205)"/><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(72 207 205)"/><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(90 207 205)"/><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(108 207 205)"/><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(126 207 205)"/><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(144 207 205)"/><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(162 207 205)"/><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(180 207 205)"/><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(198 207 205)"/><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(216 207 205)"/><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(234 207 205)"/><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(252 207 205)"/><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(270 207 205)"/><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(288 207 205)"/><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(306 207 205)"/><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(324 207 205)"/><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(342 207 205)"/></g>
-<circle cx="207" cy="205" r="58" fill="#082620" stroke="#e4bd5c" stroke-width="2"/>
-<circle cx="207" cy="205" r="48" fill="none" stroke="#e4bd5c" stroke-opacity=".6"/>
-<polygon points="207,167 213.5,185.1 229.3,174.3 223.9,192.7 243.1,193.3 227.9,205 243.1,216.7 223.9,217.3 229.3,235.7 213.5,224.9 207,243 200.5,224.9 184.7,235.7 190.1,217.3 170.9,216.7 186.1,205 170.9,193.3 190.1,192.7 184.7,174.3 200.5,185.1" fill="#e4bd5c" opacity=".9"/>
-<circle cx="207" cy="205" r="9" fill="#082620"/>
-<rect x="44" y="30" width="326" height="540" rx="6" fill="none" stroke="#e4bd5c" stroke-opacity=".5"/>
-<text x="207" y="82" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="12" letter-spacing="4" fill="rgba(228,189,92,.8)">DOSTON</text>
-<text x="207" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" fill="#f5e3b0" font-size="40"><tspan x="207" y="349.2">Qushlar</tspan><tspan x="207" y="395.6">munozarasi.</tspan><tspan x="207" y="442">Gʼazallar</tspan></text>
-<text x="207" text-anchor="middle" font-family="Verdana, Arial, sans-serif" letter-spacing="2" fill="rgba(245,227,176,.85)" font-size="15"><tspan x="207" y="505.1">MUHAMMADNIYOZ NISHOTIY</tspan></text>
-<text x="207" y="548" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="6" fill="rgba(228,189,92,.75)">ZARLIB</text>
+<defs>
+<linearGradient id="spnishotiyqushlarmunozarasi" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
+<filter id="dnnishotiyqushlarmunozarasi" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .12 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<linearGradient id="nishotiyqushlarmunozarasi0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6eed0"/><stop offset="1" stop-color="#d8e0a0"/></linearGradient>
+<radialGradient id="nishotiyqushlarmunozarasi1"><stop offset="0" stop-color="#fffbe8" stop-opacity="0.7"/><stop offset="1" stop-color="#fffbe8" stop-opacity="0"/></radialGradient>
+
+</defs>
+<rect x="0" y="0" width="400" height="600" fill="url(#nishotiyqushlarmunozarasi0)"/>
+<circle cx="213" cy="300" r="200" fill="url(#nishotiyqushlarmunozarasi1)"/>
+<g transform="translate(0 40)">
+<g fill="none" stroke="#4a3a1a" stroke-linecap="round"><path d="M213 600 C210 480 220 420 213 330" stroke-width="16"/><path d="M213 420 C170 400 120 380 70 380" stroke-width="7"/><path d="M215 380 C260 360 300 330 350 330" stroke-width="7"/><path d="M213 340 C180 300 140 280 110 270" stroke-width="5"/><path d="M213 350 C250 300 280 270 320 250" stroke-width="5"/></g>
+<g fill="#c84a2a" transform="translate(80 374) scale(1 1)"><path d="M-18 -2 Q-6 -20 10 -14 Q18 -24 24 -16 L32 -15 L24 -11 Q22 0 10 4 Q-4 8 -18 -2 Z"/><path d="M-16 -3 L-32 -10 L-30 -2 Z"/><path d="M2 4 L0 10 M8 4 L8 10" stroke="#c84a2a" stroke-width="1.6"/></g>
+<g fill="#2a6a8a" transform="translate(140 386) scale(1 1)"><path d="M-18 -2 Q-6 -20 10 -14 Q18 -24 24 -16 L32 -15 L24 -11 Q22 0 10 4 Q-4 8 -18 -2 Z"/><path d="M-16 -3 L-32 -10 L-30 -2 Z"/><path d="M2 4 L0 10 M8 4 L8 10" stroke="#2a6a8a" stroke-width="1.6"/></g>
+<g fill="#3a8a4a" transform="translate(300 342) scale(-1 1)"><path d="M-18 -2 Q-6 -20 10 -14 Q18 -24 24 -16 L32 -15 L24 -11 Q22 0 10 4 Q-4 8 -18 -2 Z"/><path d="M-16 -3 L-32 -10 L-30 -2 Z"/><path d="M2 4 L0 10 M8 4 L8 10" stroke="#3a8a4a" stroke-width="1.6"/></g>
+<g fill="#d8a020" transform="translate(350 324) scale(-1 1)"><path d="M-18 -2 Q-6 -20 10 -14 Q18 -24 24 -16 L32 -15 L24 -11 Q22 0 10 4 Q-4 8 -18 -2 Z"/><path d="M-16 -3 L-32 -10 L-30 -2 Z"/><path d="M2 4 L0 10 M8 4 L8 10" stroke="#d8a020" stroke-width="1.6"/></g>
+<g fill="#8a2a6a" transform="translate(120 266) scale(1 1)"><path d="M-18 -2 Q-6 -20 10 -14 Q18 -24 24 -16 L32 -15 L24 -11 Q22 0 10 4 Q-4 8 -18 -2 Z"/><path d="M-16 -3 L-32 -10 L-30 -2 Z"/><path d="M2 4 L0 10 M8 4 L8 10" stroke="#8a2a6a" stroke-width="1.6"/></g>
+<g fill="#2a4a8a" transform="translate(300 254) scale(-1 1)"><path d="M-18 -2 Q-6 -20 10 -14 Q18 -24 24 -16 L32 -15 L24 -11 Q22 0 10 4 Q-4 8 -18 -2 Z"/><path d="M-16 -3 L-32 -10 L-30 -2 Z"/><path d="M2 4 L0 10 M8 4 L8 10" stroke="#2a4a8a" stroke-width="1.6"/></g>
+<g fill="#c83a3a" transform="translate(213 326) scale(1 1)"><path d="M-18 -2 Q-6 -20 10 -14 Q18 -24 24 -16 L32 -15 L24 -11 Q22 0 10 4 Q-4 8 -18 -2 Z"/><path d="M-16 -3 L-32 -10 L-30 -2 Z"/><path d="M2 4 L0 10 M8 4 L8 10" stroke="#c83a3a" stroke-width="1.6"/></g>
+</g>
+<rect x="0" y="520" width="400" height="80" fill="#7a8a3a"/>
+
+
+<rect width="400" height="600" fill="#000" filter="url(#dnnishotiyqushlarmunozarasi)"/>
+<text x="213" y="56" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="11" letter-spacing="5" fill="#6a6a2a">DOSTON</text>
+<text x="213" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="46.9" letter-spacing="-1" fill="#3a2a10"><tspan x="213" y="117.1">Qushlar</tspan><tspan x="213" y="165.9">munozarasi.</tspan><tspan x="213" y="214.7">Gʼazallar</tspan></text>
+<text x="213" y="556" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="14" letter-spacing="3" fill="#f6eed0">MUHAMMADNIYOZ NISHOTIY</text>
+<text x="213" y="578" text-anchor="middle" font-family="Georgia, serif" font-size="10" letter-spacing="6" fill="#f6eed0" fill-opacity=".6">ZARLIB</text>
 <rect x="0" y="0" width="26" height="600" fill="url(#spnishotiyqushlarmunozarasi)"/>
 <line x1="26" y1="0" x2="26" y2="600" stroke="#000" stroke-opacity=".25"/>
 </svg>

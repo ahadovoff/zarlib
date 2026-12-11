@@ -1,17 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="O'zbek shoiralari — Uvaysiy, Anbar Otin, Dilshod Otin">
 <title>O'zbek shoiralari — Uvaysiy, Anbar Otin, Dilshod Otin</title>
-<defs><linearGradient id="bgozbekshoiralari" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6b1d5c"/><stop offset="1" stop-color="#250820"/></linearGradient><radialGradient id="glozbekshoiralari" cx=".5" cy=".38" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><pattern id="ptozbekshoiralari" width="59" height="59" patternUnits="userSpaceOnUse" patternTransform="rotate(0)"><polygon points="29.5,4.7 35.4,15.3 47,12 43.7,23.6 54.3,29.5 43.7,35.4 47,47 35.4,43.7 29.5,54.3 23.6,43.7 12,47 15.3,35.4 4.7,29.5 15.3,23.6 12,12 23.6,15.3" fill="none" stroke="#e4bd5c" stroke-width="1"/><path d="M0 0 L7.08 0 M0 0 L0 7.08" stroke="#e4bd5c"/></pattern><linearGradient id="spozbekshoiralari" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient></defs>
-<rect width="400" height="600" fill="url(#bgozbekshoiralari)"/>
-<rect width="400" height="600" fill="url(#glozbekshoiralari)"/>
-<rect x="0" y="0" width="400" height="600" fill="url(#ptozbekshoiralari)" opacity=".16"/>
-<path d="M74 210 Q207 168 340 210 L340 384 Q207 426 74 384 Z" fill="#250820" fill-opacity=".82" stroke="#e4bd5c" stroke-width="1.6"/>
-<path d="M84 218 Q207 180 330 218 L330 376 Q207 414 84 376 Z" fill="none" stroke="#e4bd5c" stroke-opacity=".5" stroke-width=".8"/>
-<polygon points="207,94 213.2,105.1 225.4,101.6 221.9,113.8 233,120 221.9,126.2 225.4,138.4 213.2,134.9 207,146 200.8,134.9 188.6,138.4 192.1,126.2 181,120 192.1,113.8 188.6,101.6 200.8,105.1" fill="none" stroke="#e4bd5c" stroke-width="1.6"/>
-<polygon points="207,108 209.8,113.1 215.5,111.5 213.9,117.2 219,120 213.9,122.8 215.5,128.5 209.8,126.9 207,132 204.2,126.9 198.5,128.5 200.1,122.8 195,120 200.1,117.2 198.5,111.5 204.2,113.1" fill="#e4bd5c" opacity=".85"/>
-<text x="207" y="82" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="12" letter-spacing="4" fill="rgba(228,189,92,.8)">SHEʼRIYAT</text>
-<text x="207" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" fill="#f5e3b0" font-size="42"><tspan x="207" y="286.9">Oʼzbek</tspan><tspan x="207" y="335.6">shoiralari</tspan></text>
-<text x="207" text-anchor="middle" font-family="Verdana, Arial, sans-serif" letter-spacing="2" fill="rgba(245,227,176,.85)" font-size="15"><tspan x="207" y="497.1">UVAYSIY, ANBAR OTIN, DILSHOD OTIN</tspan></text>
-<text x="207" y="548" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="6" fill="rgba(228,189,92,.75)">ZARLIB</text>
+<defs>
+<linearGradient id="spozbekshoiralari" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
+<filter id="dnozbekshoiralari" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .12 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<linearGradient id="ozbekshoiralari0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a1430"/><stop offset="0.5" stop-color="#7a2a50"/><stop offset="1" stop-color="#d86a7a"/></linearGradient>
+<radialGradient id="ozbekshoiralari1"><stop offset="0" stop-color="#ffe8e0" stop-opacity="0.35"/><stop offset="1" stop-color="#ffe8e0" stop-opacity="0"/></radialGradient>
+<linearGradient id="ppozbekshoiralari" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0614" stop-opacity="0"/><stop offset="1" stop-color="#1a0614" stop-opacity=".88"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="400" height="600" fill="url(#ozbekshoiralari0)"/>
+<circle cx="213" cy="150" r="78" fill="url(#ozbekshoiralari1)"/>
+<path d="M213 124 A26 26 0 1 1 213 176 A18.7 26 0 1 0 213 124 Z" fill="#ffe8e0" transform="rotate(-25 213 150)"/>
+<g transform="translate(130 360) scale(1.5)"><path d="M0 0 V70" stroke="#1e3a2a" stroke-width="3"/><path d="M0 50 C-18 36 -22 20 -20 10 C-8 22 -2 36 0 50 Z M0 60 C16 48 22 34 22 22 C10 32 2 44 0 60 Z" fill="#1e3a2a"/><path d="M-14 -24 L-7 -14 L0 -28 L7 -14 L14 -24 L14 -4 C14 6 -14 6 -14 -4 Z" fill="#ffd0d8"/></g>
+<g transform="translate(213 320) scale(1.9)"><path d="M0 0 V70" stroke="#1e3a2a" stroke-width="3"/><path d="M0 50 C-18 36 -22 20 -20 10 C-8 22 -2 36 0 50 Z M0 60 C16 48 22 34 22 22 C10 32 2 44 0 60 Z" fill="#1e3a2a"/><path d="M-14 -24 L-7 -14 L0 -28 L7 -14 L14 -24 L14 -4 C14 6 -14 6 -14 -4 Z" fill="#ff7a8a"/></g>
+<g transform="translate(296 360) scale(1.5)"><path d="M0 0 V70" stroke="#1e3a2a" stroke-width="3"/><path d="M0 50 C-18 36 -22 20 -20 10 C-8 22 -2 36 0 50 Z M0 60 C16 48 22 34 22 22 C10 32 2 44 0 60 Z" fill="#1e3a2a"/><path d="M-14 -24 L-7 -14 L0 -28 L7 -14 L14 -24 L14 -4 C14 6 -14 6 -14 -4 Z" fill="#ffb0c0"/></g>
+<path d="M0 600 L0 480 L0 480 L20 484.2 L40 487.1 L60 488.2 L80 487.6 L100 486.3 L120 485.2 L140 484.8 L160 484.7 L180 484.2 L200 482.4 L220 479.2 L240 475.3 L260 471.8 L280 470 L300 470.3 L320 472.4 L340 475.2 L360 477.7 L380 479.2 L400 480 L400 600 Z" fill="#2a0e22" opacity="1"/>
+<rect x="0" y="354.7" width="400" height="245.3" fill="url(#ppozbekshoiralari)"/>
+
+<rect width="400" height="600" fill="#000" filter="url(#dnozbekshoiralari)"/>
+<text x="213" y="56" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="11" letter-spacing="5" fill="#ffc0c8">SHEʼRIYAT</text>
+<text x="213" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="51.6" letter-spacing="-1" fill="#ffe8e0"><tspan x="213" y="466.3">Oʼzbek</tspan><tspan x="213" y="520">shoiralari</tspan></text>
+<text x="213" y="556" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="11" letter-spacing="1.5" fill="#ffd0d8">UVAYSIY, ANBAR OTIN, DILSHOD OTIN</text>
+<text x="213" y="578" text-anchor="middle" font-family="Georgia, serif" font-size="10" letter-spacing="6" fill="#ffd0d8" fill-opacity=".6">ZARLIB</text>
 <rect x="0" y="0" width="26" height="600" fill="url(#spozbekshoiralari)"/>
 <line x1="26" y1="0" x2="26" y2="600" stroke="#000" stroke-opacity=".25"/>
 </svg>

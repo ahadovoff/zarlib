@@ -1,18 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="Maqsad ul-atvor — Poshshoxoja">
 <title>Maqsad ul-atvor — Poshshoxoja</title>
-<defs><linearGradient id="bgmaqsadulatvor" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f5d3a"/><stop offset="1" stop-color="#0c2213"/></linearGradient><radialGradient id="glmaqsadulatvor" cx=".5" cy=".38" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><linearGradient id="spmaqsadulatvor" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient></defs>
-<rect width="400" height="600" fill="url(#bgmaqsadulatvor)"/>
-<rect width="400" height="600" fill="url(#glmaqsadulatvor)"/>
-<g fill="#e4bd5c" fill-opacity=".16" stroke="#e4bd5c" stroke-width="1.1"><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(0 207 205)"/><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(30 207 205)"/><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(60 207 205)"/><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(90 207 205)"/><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(120 207 205)"/><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(150 207 205)"/><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(180 207 205)"/><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(210 207 205)"/><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(240 207 205)"/><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(270 207 205)"/><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(300 207 205)"/><ellipse cx="207" cy="135" rx="11" ry="30" transform="rotate(330 207 205)"/></g>
-<circle cx="207" cy="205" r="58" fill="#0c2213" stroke="#e4bd5c" stroke-width="2"/>
-<circle cx="207" cy="205" r="48" fill="none" stroke="#e4bd5c" stroke-opacity=".6"/>
-<polygon points="207,167 215,185.7 233.9,178.1 226.3,197 245,205 226.3,213 233.9,231.9 215,224.3 207,243 199,224.3 180.1,231.9 187.7,213 169,205 187.7,197 180.1,178.1 199,185.7" fill="#e4bd5c" opacity=".9"/>
-<circle cx="207" cy="205" r="9" fill="#0c2213"/>
-<rect x="44" y="30" width="326" height="540" rx="6" fill="none" stroke="#e4bd5c" stroke-opacity=".5"/>
-<text x="207" y="82" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="12" letter-spacing="4" fill="rgba(228,189,92,.8)">DOSTON</text>
-<text x="207" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" fill="#f5e3b0" font-size="40"><tspan x="207" y="372.4">Maqsad</tspan><tspan x="207" y="418.8">ul-atvor</tspan></text>
-<text x="207" text-anchor="middle" font-family="Verdana, Arial, sans-serif" letter-spacing="2" fill="rgba(245,227,176,.85)" font-size="15"><tspan x="207" y="505.1">POSHSHOXOJA</tspan></text>
-<text x="207" y="548" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="6" fill="rgba(228,189,92,.75)">ZARLIB</text>
+<defs>
+<linearGradient id="spmaqsadulatvor" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
+<filter id="dnmaqsadulatvor" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .12 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<linearGradient id="maqsadulatvor0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0eee8"/><stop offset="0.5" stop-color="#a8cfc0"/><stop offset="1" stop-color="#4a8a7a"/></linearGradient>
+<radialGradient id="maqsadulatvor1"><stop offset="0" stop-color="#fff8e0" stop-opacity="0.6"/><stop offset="1" stop-color="#fff8e0" stop-opacity="0"/></radialGradient>
+<linearGradient id="ppmaqsadulatvor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a201c" stop-opacity="0"/><stop offset="1" stop-color="#0a201c" stop-opacity=".88"/></linearGradient>
+<linearGradient id="ptmaqsadulatvor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a201c" stop-opacity=".7"/><stop offset="1" stop-color="#0a201c" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="400" height="600" fill="url(#maqsadulatvor0)"/>
+<g><rect x="168" y="220" width="90" height="110" fill="#2a5a50"/><path d="M190.5 330 V269.5 Q213 225.5 235.5 269.5 V330 Z" fill="#fff8e0"/></g>
+<circle cx="213" cy="280" r="80" fill="url(#maqsadulatvor1)"/>
+<g fill="#3a6a60"><rect x="167" y="330" width="92" height="18" opacity="0.6"/><rect x="153" y="348" width="120" height="18" opacity="0.65"/><rect x="139" y="366" width="148" height="18" opacity="0.7"/><rect x="125" y="384" width="176" height="18" opacity="0.75"/><rect x="111" y="402" width="204" height="18" opacity="0.8"/><rect x="97" y="420" width="232" height="18" opacity="0.85"/><rect x="83" y="438" width="260" height="18" opacity="0.9"/><rect x="69" y="456" width="288" height="18" opacity="0.95"/></g>
+<g fill="#0e2a24" transform="translate(213 470) scale(1)"><circle cx="0" cy="-60" r="7"/><path d="M-7 -52 L7 -52 L8 -24 L-8 -24 Z"/><path d="M-6 -25 L-13 0 L-8 0 L-1 -22 Z M2 -24 L11 -1 L15 -3 L7 -25 Z"/><path d="M6 -50 L12 -30 L9 -29 L4 -46 Z M-6 -50 L-12 -30 L-9 -29 L-4 -46 Z"/></g>
+<path d="M226 470 L232 404" stroke="#0e2a24" stroke-width="2.5"/>
+<rect x="0" y="470" width="400" height="130" fill="url(#ppmaqsadulatvor)"/>
+<rect x="0" y="0" width="400" height="223.8" fill="url(#ptmaqsadulatvor)"/>
+<rect width="400" height="600" fill="#000" filter="url(#dnmaqsadulatvor)"/>
+<text x="213" y="56" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="11" letter-spacing="5" fill="#2a5a50">DOSTON</text>
+<text x="213" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="56" letter-spacing="-1" fill="#0e2a24"><tspan x="213" y="125.5">Maqsad</tspan><tspan x="213" y="183.8">ul-atvor</tspan></text>
+<text x="213" y="556" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="14" letter-spacing="3" fill="#e0eee8">POSHSHOXOJA</text>
+<text x="213" y="578" text-anchor="middle" font-family="Georgia, serif" font-size="10" letter-spacing="6" fill="#e0eee8" fill-opacity=".6">ZARLIB</text>
 <rect x="0" y="0" width="26" height="600" fill="url(#spmaqsadulatvor)"/>
 <line x1="26" y1="0" x2="26" y2="600" stroke="#000" stroke-opacity=".25"/>
 </svg>

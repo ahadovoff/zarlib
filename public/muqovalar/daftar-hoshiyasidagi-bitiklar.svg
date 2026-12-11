@@ -1,94 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="Daftar hoshiyasidagi bitiklar — O'tkir Hoshimov">
 <title>Daftar hoshiyasidagi bitiklar — O'tkir Hoshimov</title>
-<defs><linearGradient id="bgdaftarhoshiyasidagibitiklar" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6b5a3a"/><stop offset="1" stop-color="#262012"/></linearGradient><radialGradient id="gldaftarhoshiyasidagibitiklar" cx=".5" cy=".38" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><linearGradient id="spdaftarhoshiyasidagibitiklar" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient></defs>
-<rect width="400" height="600" fill="url(#bgdaftarhoshiyasidagibitiklar)"/>
-<rect width="400" height="600" fill="url(#gldaftarhoshiyasidagibitiklar)"/>
-<rect x="44" y="46" width="326" height="4" fill="#e4bd5c" opacity=".8"/>
-<rect x="44" y="56" width="326" height="1" fill="#e4bd5c" opacity=".6"/>
-<rect x="44" y="132" width="326" height="1" fill="#e4bd5c" opacity=".6"/>
-<rect x="44" y="152" width="91.6" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="166" width="88.2" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="180" width="93.8" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="194" width="94.4" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="208" width="93.8" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="222" width="55.3" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="236" width="86.8" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="250" width="87.7" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="264" width="62.7" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="278" width="87.8" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="292" width="89.9" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="306" width="90.8" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="320" width="92.6" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="334" width="62.7" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="348" width="88.3" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="362" width="95" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="376" width="90.2" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="390" width="88.3" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="404" width="91.8" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="418" width="57.2" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="432" width="87" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="446" width="91.5" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="460" width="90.9" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="474" width="95.5" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="488" width="91.9" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="44" y="502" width="89.9" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="152" width="88.6" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="166" width="89.2" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="180" width="88.5" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="194" width="92.1" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="208" width="93.9" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="222" width="86.9" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="236" width="50.7" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="250" width="40.3" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="264" width="88.7" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="278" width="91.3" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="292" width="91.1" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="306" width="92.7" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="320" width="31.2" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="334" width="95.1" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="348" width="95.2" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="362" width="91.3" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="376" width="94.8" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="390" width="95.5" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="404" width="29.9" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="418" width="95.6" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="432" width="86.4" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="446" width="87.6" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="460" width="93.7" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="474" width="58.1" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="488" width="43.4" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="159" y="502" width="94.1" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="152" width="86.1" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="166" width="95.9" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="180" width="92.5" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="194" width="95" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="208" width="89.8" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="222" width="95.3" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="236" width="89.8" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="250" width="88.7" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="264" width="91.3" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="278" width="93.1" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="292" width="59.9" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="306" width="31.6" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="320" width="36.3" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="334" width="61.2" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="348" width="87.9" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="362" width="95.2" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="376" width="91.8" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="390" width="86" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="404" width="56.4" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="418" width="87.5" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="432" width="87.9" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="446" width="95" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="460" width="88" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="474" width="91.7" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="488" width="87.2" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="274" y="502" width="89.3" height="4" rx="1" fill="#f5e3b0" opacity=".10"/>
-<rect x="62" y="214" width="290" height="174" fill="#262012" fill-opacity=".92" stroke="#e4bd5c" stroke-width="1.4"/>
-<text x="207" y="100" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="15" letter-spacing="6" fill="rgba(228,189,92,.8)">ESSE</text>
-<text x="207" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" fill="#f5e3b0" font-size="34"><tspan x="207" y="273.1">Daftar</tspan><tspan x="207" y="312.6">hoshiyasidagi</tspan><tspan x="207" y="352">bitiklar</tspan></text>
-<text x="207" text-anchor="middle" font-family="Verdana, Arial, sans-serif" letter-spacing="2" fill="rgba(245,227,176,.85)" font-size="15"><tspan x="207" y="497.1">OʼTKIR HOSHIMOV</tspan></text>
-<text x="207" y="548" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="6" fill="rgba(228,189,92,.75)">ZARLIB</text>
+<defs>
+<linearGradient id="spdaftarhoshiyasidagibitiklar" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
+<filter id="dndaftarhoshiyasidagibitiklar" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .12 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<linearGradient id="daftarhoshiyasidagibitiklar0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf6e8"/><stop offset="1" stop-color="#f2e8cc"/></linearGradient>
+
+</defs>
+<rect x="0" y="0" width="400" height="600" fill="url(#daftarhoshiyasidagibitiklar0)"/>
+<g stroke="#a8c8e0" stroke-width="1.2"><path d="M26 200 H400"/><path d="M26 216 H400"/><path d="M26 232 H400"/><path d="M26 248 H400"/><path d="M26 264 H400"/><path d="M26 280 H400"/><path d="M26 296 H400"/><path d="M26 312 H400"/><path d="M26 328 H400"/><path d="M26 344 H400"/><path d="M26 360 H400"/><path d="M26 376 H400"/><path d="M26 392 H400"/><path d="M26 408 H400"/><path d="M26 424 H400"/><path d="M26 440 H400"/><path d="M26 456 H400"/><path d="M26 472 H400"/><path d="M26 488 H400"/><path d="M26 504 H400"/><path d="M26 520 H400"/><path d="M26 536 H400"/><path d="M26 552 H400"/><path d="M26 568 H400"/></g><path d="M90 0 V600" stroke="#e86a6a" stroke-width="2"/>
+<g fill="none" stroke="#2a4a7a" stroke-width="2" stroke-linecap="round" opacity=".85"><path d="M52 260 q10 -14 20 0 t20 0"/><circle cx="60" cy="330" r="10"/><path d="M50 400 l10 -16 l10 16 Z"/><path d="M52 460 q8 8 16 0 q8 -8 16 0"/></g>
+<g fill="#2a4a7a" opacity=".55"><rect x="110" y="238" width="170" height="4" rx="2"/><rect x="110" y="270" width="207" height="4" rx="2"/><rect x="110" y="302" width="244" height="4" rx="2"/><rect x="110" y="334" width="201" height="4" rx="2"/><rect x="110" y="366" width="238" height="4" rx="2"/><rect x="110" y="398" width="195" height="4" rx="2"/></g>
+<g transform="translate(320 470) scale(1.1) rotate(-35)"><path d="M0 0 C-14 -40 -10 -90 0 -130 C10 -90 14 -40 0 0 Z" fill="#2a4a7a"/><path d="M0 -4 L0 -124" stroke="#a8c8e0" stroke-width="1.4"/><path d="M0 -30 L-8 -20 M0 -30 L8 -20" stroke="#a8c8e0" stroke-width=".9"/><path d="M0 -50 L-8 -40 M0 -50 L8 -40" stroke="#a8c8e0" stroke-width=".9"/><path d="M0 -70 L-8 -60 M0 -70 L8 -60" stroke="#a8c8e0" stroke-width=".9"/><path d="M0 -90 L-8 -80 M0 -90 L8 -80" stroke="#a8c8e0" stroke-width=".9"/><path d="M0 -110 L-8 -100 M0 -110 L8 -100" stroke="#a8c8e0" stroke-width=".9"/><path d="M0 0 L-2 14 L0 20 L2 14 Z" fill="#a8c8e0"/></g>
+<rect x="0" y="520" width="400" height="80" fill="#2a3a5a"/>
+
+
+<rect width="400" height="600" fill="#000" filter="url(#dndaftarhoshiyasidagibitiklar)"/>
+<text x="213" y="56" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="11" letter-spacing="5" fill="#e86a6a">ESSE</text>
+<text x="213" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="39.7" letter-spacing="-1" fill="#1a2a4a"><tspan x="213" y="110.5">Daftar</tspan><tspan x="213" y="151.8">hoshiyasidagi</tspan><tspan x="213" y="193.1">bitiklar</tspan></text>
+<text x="213" y="556" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="14" letter-spacing="3" fill="#fbf6e8">OʼTKIR HOSHIMOV</text>
+<text x="213" y="578" text-anchor="middle" font-family="Georgia, serif" font-size="10" letter-spacing="6" fill="#fbf6e8" fill-opacity=".6">ZARLIB</text>
 <rect x="0" y="0" width="26" height="600" fill="url(#spdaftarhoshiyasidagibitiklar)"/>
 <line x1="26" y1="0" x2="26" y2="600" stroke="#000" stroke-opacity=".25"/>
 </svg>
