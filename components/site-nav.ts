@@ -1,3 +1,5 @@
+import { yolTozala } from "@/lib/til"
+
 export type NavItem = {
   label: string
   href: string
@@ -13,7 +15,8 @@ export const NAV_ITEMS: NavItem[] = [
 ]
 
 /** pathname null — manzil hali noma'lum (statik qobiq): hech bir band faol emas */
-export function isActive(pathname: string | null, href: string) {
-  if (pathname === null) return false
+export function isActive(yol: string | null, href: string) {
+  if (yol === null) return false
+  const pathname = yolTozala(yol)
   return href === "/" ? pathname === "/" : pathname === href || pathname.startsWith(`${href}/`)
 }

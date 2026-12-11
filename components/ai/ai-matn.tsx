@@ -4,6 +4,8 @@ import Link from "next/link"
 import { Fragment } from "react"
 
 import { BookCover } from "@/components/book-cover"
+import { useTil } from "@/components/til-provider"
+import { matnTil } from "@/lib/til"
 import type { BookSummary } from "@/lib/kitob-utils"
 import { cn } from "@/lib/utils"
 
@@ -77,6 +79,8 @@ function guruhla(qatorlar: string[]): Guruh[] {
 }
 
 function Qator({ text, kitoblar }: { text: string; kitoblar?: Map<string, BookSummary> }) {
+  // AI lotin yozuvida javob beradi — kirill tanlangan bo'lsa shu yerda o'giriladi ([[id]] belgilariga tegilmaydi)
+  const til = useTil()
   // [[id]] va **qalin** bo'yicha bo'lamiz
   const qismlar = text.split(/(\[\[[a-z0-9-]+\]\]|\*\*[^*]+\*\*)/g)
   return (
@@ -96,14 +100,16 @@ function Qator({ text, kitoblar }: { text: string; kitoblar?: Map<string, BookSu
             </strong>
           )
         }
-        return <Fragment key={i}>{q}</Fragment>
+        return <Fragment key={i}>{matnTil(til, q)}</Fragment>
       })}
     </>
   )
 }
 
 /** Javob ichidagi kichik kitob kartochkasi (/kitob/{id} ga havola) */
-export function KitobChip({ book }: { book: BookSummary }) {
+export function KitobChip({ book: asl }: { book: BookSummary }) {
+  const til = useTil()
+  const book = til === "kr" ? { ...asl, nomi: matnTil(til, asl.nomi), muallif: matnTil(til, asl.muallif) } : asl
   return (
     <Link
       href={`/kitob/${book.id}`}

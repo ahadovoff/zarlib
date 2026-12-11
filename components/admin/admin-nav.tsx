@@ -2,6 +2,7 @@
 
 import Link from "next/link"
 import { usePathname } from "next/navigation"
+import { yolTozala } from "@/lib/til"
 import { BookCopy, LayoutDashboard, Users } from "lucide-react"
 
 import { cn } from "@/lib/utils"
@@ -13,7 +14,7 @@ const ITEMS = [
 ]
 
 export function AdminNavActive() {
-  return <AdminNav pathname={usePathname()} />
+  return <AdminNav pathname={yolTozala(usePathname())} />
 }
 
 export function AdminNav({ pathname }: { pathname: string | null }) {

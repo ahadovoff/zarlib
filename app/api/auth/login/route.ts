@@ -12,6 +12,7 @@ import {
   recordLoginFail,
 } from "@/lib/auth"
 import { sendLoginCode } from "@/lib/mail"
+import { tCookie } from "@/lib/til/cookie"
 
 /**
  * POST /api/auth/login — 1-qadam: pochta va parolni tekshiradi.
@@ -40,7 +41,7 @@ export async function POST(request: Request) {
 
   const { pendingToken, code } = await issueLoginCode(user.id)
   try {
-    await sendLoginCode(user.email, user.name, code)
+    await sendLoginCode(user.email, user.name, code, await tCookie())
   } catch (err) {
     console.error("[zarlib] Kod yuborilmadi:", err)
     return Response.json({ error: "Kodni pochtaga yuborib bo'lmadi." }, { status: 502 })

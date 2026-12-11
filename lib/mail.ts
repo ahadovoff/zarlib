@@ -103,37 +103,49 @@ async function send(mail: Mail) {
   console.info(`[zarlib] Resend: "${mail.kind}" xati qabul qilindi → ${maskEmail(mail.to)}, id=${data?.id}, ${Date.now() - started} ms`)
 }
 
+/** Xat matni tanlangan tilda (t — lib/til tarjimoni; berilmasa o'zbekcha lotin) */
+type Tarjimon = (matn: string, oz?: Record<string, string | number>) => string
+const ozbekcha: Tarjimon = (m, oz) => (oz ? m.replace(/\{(\w+)\}/g, (b, k: string) => (k in oz ? String(oz[k]) : b)) : m)
+
 /** Kirish uchun 6 xonali tasdiqlash kodi */
-export async function sendLoginCode(to: string, name: string, code: string) {
+export async function sendLoginCode(to: string, name: string, code: string, t: Tarjimon = ozbekcha) {
   const minutes = CODE_TTL_MS / 60_000
+  const salom = t("Salom, {ism}!", { ism: name })
+  const sarlavha = t("ZARLIB ga kirish kodingiz:")
+  const muddat = t("Kod {n} daqiqa amal qiladi.", { n: minutes })
+  const ogoh = t("Agar siz kirmoqchi bo'lmagan bo'lsangiz, bu xatni e'tiborsiz qoldiring va parolingizni almashtiring.")
   await send({
     kind: "kirish kodi",
     to,
-    subject: `ZARLIB: kirish kodi ${code}`,
+    subject: `ZARLIB: ${t("kirish kodi")} ${code}`,
     devHint: `Kod: ${code}`,
-    text: `Salom, ${name}!\n\nZARLIB ga kirish kodingiz: ${code}\nKod ${minutes} daqiqa amal qiladi.\n\nAgar siz kirmoqchi bo'lmagan bo'lsangiz, bu xatni e'tiborsiz qoldiring va parolingizni almashtiring.`,
-    html: wrap(`<p style="margin:0 0 16px">Salom, ${escapeHtml(name)}!</p>
-  <p style="margin:0 0 8px">ZARLIB ga kirish kodingiz:</p>
+    text: `${salom}\n\n${sarlavha} ${code}\n${muddat}\n\n${ogoh}`,
+    html: wrap(`<p style="margin:0 0 16px">${escapeHtml(salom)}</p>
+  <p style="margin:0 0 8px">${escapeHtml(sarlavha)}</p>
   ${kodBloki(code)}
-  <p style="margin:0 0 16px;color:#9aa5bd">Kod ${minutes} daqiqa amal qiladi.</p>
-  <p style="margin:0;color:#9aa5bd;font-size:13px">Agar siz kirmoqchi bo'lmagan bo'lsangiz, bu xatni e'tiborsiz qoldiring va parolingizni almashtiring.</p>`),
+  <p style="margin:0 0 16px;color:#9aa5bd">${escapeHtml(muddat)}</p>
+  <p style="margin:0;color:#9aa5bd;font-size:13px">${escapeHtml(ogoh)}</p>`),
   })
 }
 
 /** Parolni tiklash uchun 6 xonali kod */
-export async function sendResetCode(to: string, name: string, code: string) {
+export async function sendResetCode(to: string, name: string, code: string, t: Tarjimon = ozbekcha) {
   const minutes = CODE_TTL_MS / 60_000
+  const salom = t("Salom, {ism}!", { ism: name })
+  const sarlavha = t("ZARLIB da parolingizni tiklash kodi:")
+  const muddat = t("Kod {n} daqiqa amal qiladi.", { n: minutes })
+  const ogoh = t("Agar parolni tiklashni siz so'ramagan bo'lsangiz, bu xatni e'tiborsiz qoldiring — parolingiz o'zgarmaydi.")
   await send({
     kind: "parolni tiklash kodi",
     to,
-    subject: `ZARLIB: parolni tiklash kodi ${code}`,
+    subject: `ZARLIB: ${t("parolni tiklash kodi")} ${code}`,
     devHint: `Kod: ${code}`,
-    text: `Salom, ${name}!\n\nZARLIB da parolingizni tiklash kodi: ${code}\nKod ${minutes} daqiqa amal qiladi.\n\nAgar parolni tiklashni siz so'ramagan bo'lsangiz, bu xatni e'tiborsiz qoldiring — parolingiz o'zgarmaydi.`,
-    html: wrap(`<p style="margin:0 0 16px">Salom, ${escapeHtml(name)}!</p>
-  <p style="margin:0 0 8px">ZARLIB da parolingizni tiklash kodi:</p>
+    text: `${salom}\n\n${sarlavha} ${code}\n${muddat}\n\n${ogoh}`,
+    html: wrap(`<p style="margin:0 0 16px">${escapeHtml(salom)}</p>
+  <p style="margin:0 0 8px">${escapeHtml(sarlavha)}</p>
   ${kodBloki(code)}
-  <p style="margin:0 0 16px;color:#9aa5bd">Kod ${minutes} daqiqa amal qiladi.</p>
-  <p style="margin:0;color:#9aa5bd;font-size:13px">Agar parolni tiklashni siz so'ramagan bo'lsangiz, bu xatni e'tiborsiz qoldiring — parolingiz o'zgarmaydi.</p>`),
+  <p style="margin:0 0 16px;color:#9aa5bd">${escapeHtml(muddat)}</p>
+  <p style="margin:0;color:#9aa5bd;font-size:13px">${escapeHtml(ogoh)}</p>`),
   })
 }
 

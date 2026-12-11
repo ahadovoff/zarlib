@@ -1,6 +1,6 @@
 import { aiOqimJavobi } from "@/lib/ai"
 import { bolaklarMatni, kitobSavolTizimi, savolKonteksti, type SavolTuri } from "@/lib/ai-kontekst"
-import { aiFoydalanuvchi, jsonTana, xato } from "@/lib/ai-route"
+import { aiFoydalanuvchi, jsonTana, tilKorsatmasi, xato } from "@/lib/ai-route"
 import { AI_MATN_MAX, AI_XATO_BELGI } from "@/lib/ai-shared"
 import { bajar, qator } from "@/lib/db"
 import { getBook } from "@/lib/kitoblar"
@@ -45,7 +45,9 @@ export async function POST(request: Request, ctx: RouteContext<"/api/ai/kitob/[i
     savol = TAYYOR[turi]
   }
 
-  if (turi === "mazmun") {
+  // Keshda o'zbekcha javob saqlanadi — rus tilida har gal yangidan yoziladi
+  const rus = body?.til === "ru"
+  if (turi === "mazmun" && !rus) {
     const k = await keshdan(book.id)
     if (k) {
       return new Response(k.javob, {
@@ -66,14 +68,14 @@ export async function POST(request: Request, ctx: RouteContext<"/api/ai/kitob/[i
   return aiOqimJavobi({
     userId: g.user.id,
     tur: turi === "mazmun" ? "mazmun" : "kitob",
-    system: kitobSavolTizimi(book, turi, bolaklarMatni(bolaklar)),
+    system: kitobSavolTizimi(book, turi, bolaklarMatni(bolaklar)) + tilKorsatmasi(body),
     messages: [{ role: "user", content: savol }],
     maxTokens: turi === "mazmun" ? 900 : 700,
     signal: request.signal,
     headers: { "X-Kitob-Boblar": JSON.stringify(boblar) },
     // "Qisqacha mazmuni" bir marta yaratiladi — keyingi so'rovlar bazadan (pul sarflanmaydi)
     onDone:
-      turi === "mazmun"
+      turi === "mazmun" && !rus
         ? async (text) => {
             if (!text.trim() || text.includes(AI_XATO_BELGI) || /topilmadi/i.test(text)) return
             await bajar(

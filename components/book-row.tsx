@@ -1,7 +1,10 @@
+"use client"
+
 import Link from "next/link"
 import { ArrowRight } from "lucide-react"
 
 import { BookCard } from "@/components/book-card"
+import { useT } from "@/components/til-provider"
 import type { BookSummary } from "@/lib/kitob-utils"
 
 /** Sarlavhali, gorizontal aylantiriladigan kitoblar qatori */
@@ -16,6 +19,7 @@ export function BookRow({
   books: BookSummary[]
   href?: string
 }) {
+  const t = useT()
   if (books.length === 0) return null
   return (
     <section className="flex flex-col gap-4">
@@ -29,7 +33,7 @@ export function BookRow({
             href={href}
             className="inline-flex shrink-0 items-center gap-1 text-sm font-medium text-zar hover:underline"
           >
-            Barchasi <ArrowRight className="size-4" />
+            {t("Barchasi")} <ArrowRight className="size-4" />
           </Link>
         )}
       </div>

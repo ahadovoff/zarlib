@@ -1,5 +1,6 @@
 "use client"
 
+import { useT } from "@/components/til-provider"
 import { useEffect, useState } from "react"
 import { PartyPopper, TreePine, X } from "lucide-react"
 
@@ -32,6 +33,7 @@ function yopilganmi(h: NonNullable<Holat>): boolean {
 
 export function YangiYilTabrik() {
   const [holat, setHolat] = useState<Holat>(null)
+  const t = useT()
 
   useEffect(() => {
     // Har soniya: vaqtni va "yopilgan"ligini qayta o'qiymiz (setState faqat taymer ichida)
@@ -67,16 +69,16 @@ export function YangiYilTabrik() {
       <>
         <TreePine className="size-4 shrink-0 text-emerald-400" />
         <span>
-          <span className="font-heading font-semibold text-zar">{holat.yil}</span>-yilgacha{" "}
+          {t("{yil}-yilgacha", { yil: holat.yil })}{" "}
           <span className="tabular-nums">
-            {kun > 0 && <b className="font-semibold">{kun} kun </b>}
+            {kun > 0 && <b className="font-semibold">{t("{n} kun", { n: kun })} </b>}
             <b className="font-semibold">
               {ikki(soat)}:{ikki(daq)}:{ikki(son)}
             </b>
           </span>{" "}
-          qoldi
+          {t("qoldi")}
         </span>
-        <span className="hidden text-muted-foreground sm:inline">· Yangi yilni yangi kitob bilan kutib oling!</span>
+        <span className="hidden text-muted-foreground sm:inline">· {t("Yangi yilni yangi kitob bilan kutib oling!")}</span>
       </>
     )
   } else {
@@ -84,8 +86,8 @@ export function YangiYilTabrik() {
       <>
         <PartyPopper className="size-4 shrink-0 text-zar" />
         <span>
-          <b className="font-heading font-semibold text-zar">Yangi yil muborak!</b>{" "}
-          <span className="text-muted-foreground">{holat.yil}-yil kitobga boy bo&apos;lsin.</span>
+          <b className="font-heading font-semibold text-zar">{t("Yangi yil muborak!")}</b>{" "}
+          <span className="text-muted-foreground">{t("{yil}-yil kitobga boy bo'lsin.", { yil: holat.yil })}</span>
         </span>
       </>
     )
@@ -98,7 +100,7 @@ export function YangiYilTabrik() {
         <button
           type="button"
           onClick={yop}
-          aria-label="Tabrikni yopish"
+          aria-label={t("Tabrikni yopish")}
           className="ml-1 grid size-6 shrink-0 place-items-center rounded-full text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
         >
           <X className="size-3.5" />

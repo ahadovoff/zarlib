@@ -1,6 +1,6 @@
 import { aiOqimJavobi } from "@/lib/ai"
 import { katalogMatni, yordamchiTizimi } from "@/lib/ai-kontekst"
-import { aiFoydalanuvchi, jsonTana, xato } from "@/lib/ai-route"
+import { aiFoydalanuvchi, jsonTana, tilKorsatmasi, xato } from "@/lib/ai-route"
 import { AI_MATN_MAX, AI_TARIX_MAX, type AiXabar } from "@/lib/ai-shared"
 import { getAllBooks } from "@/lib/kitoblar"
 import { getSavedList } from "@/lib/library"
@@ -48,7 +48,7 @@ export async function POST(request: Request) {
       ism: g.user.name,
       oqilgan: royxat("oqildi"),
       oqilmoqda: royxat("oqilmoqda"),
-    }),
+    }) + tilKorsatmasi(body),
     messages,
     maxTokens: 700,
     signal: request.signal,

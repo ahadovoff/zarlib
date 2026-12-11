@@ -1,6 +1,6 @@
 import { aiOqimJavobi } from "@/lib/ai"
 import { tushuntirTizimi } from "@/lib/ai-kontekst"
-import { aiFoydalanuvchi, jsonTana, xato } from "@/lib/ai-route"
+import { aiFoydalanuvchi, jsonTana, tilKorsatmasi, xato } from "@/lib/ai-route"
 import { AI_MATN_MAX } from "@/lib/ai-shared"
 import { getBook } from "@/lib/kitoblar"
 
@@ -28,7 +28,7 @@ export async function POST(request: Request) {
   return aiOqimJavobi({
     userId: g.user.id,
     tur: "tushuntir",
-    system: tushuntirTizimi(book),
+    system: tushuntirTizimi(book) + tilKorsatmasi(body),
     messages: [
       {
         role: "user",

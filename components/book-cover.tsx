@@ -1,5 +1,8 @@
+"use client"
+
 import Image from "next/image"
 
+import { useT } from "@/components/til-provider"
 import type { BookSummary } from "@/lib/kitob-utils"
 import { cn } from "@/lib/utils"
 
@@ -20,6 +23,8 @@ export function BookCover({
   priority?: boolean
   sizes?: string
 }) {
+  const t = useT()
+  const alt = t("{nomi} muqovasi", { nomi: book.nomi })
   const base = cn(
     "relative aspect-[2/3] w-full overflow-hidden rounded-md bg-muted shadow-lg shadow-black/25 ring-1 ring-black/10 dark:ring-white/5",
     className
@@ -31,7 +36,7 @@ export function BookCover({
         <span aria-hidden="true" className="qor-muqova" />
         <Image
           src={book.muqova}
-          alt={`${book.nomi} muqovasi`}
+          alt={alt}
           fill
           sizes={sizes}
           preload={priority}
@@ -49,7 +54,7 @@ export function BookCover({
       className={cn(base, "@container flex flex-col justify-between p-[9%] text-[#f5e3b0]")}
       style={{ backgroundImage: `radial-gradient(circle at 50% 35%, rgb(255 255 255 / 0.1), transparent 65%), linear-gradient(135deg, ${c1}, ${c2})` }}
       role="img"
-      aria-label={`${book.nomi} muqovasi`}
+      aria-label={alt}
     >
       <span aria-hidden="true" className="qor-muqova" />
       {/* Umurtqa soyasi */}

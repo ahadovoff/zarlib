@@ -2,6 +2,7 @@ import { cookies } from "next/headers"
 
 import { CODE_TTL_MS, cookieOptions, isSameOrigin, PENDING_COOKIE, reissueLoginCode } from "@/lib/auth"
 import { sendLoginCode } from "@/lib/mail"
+import { tCookie } from "@/lib/til/cookie"
 
 /** POST /api/auth/resend — shu kirish urinishi uchun yangi kod yuboradi (eski kod bekor bo'ladi). 60 soniyada bir marta. */
 export async function POST(request: Request) {
@@ -23,7 +24,7 @@ export async function POST(request: Request) {
   }
 
   try {
-    await sendLoginCode(result.user.email, result.user.name, result.code)
+    await sendLoginCode(result.user.email, result.user.name, result.code, await tCookie())
   } catch (err) {
     console.error("[zarlib] Kod qayta yuborilmadi:", err)
     return Response.json({ error: "Kodni pochtaga yuborib bo'lmadi." }, { status: 502 })

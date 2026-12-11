@@ -5,6 +5,7 @@ import { Suspense, useSyncExternalStore } from "react"
 import { BookOpen, BookOpenCheck } from "lucide-react"
 
 import { useSession } from "@/components/session-provider"
+import { useT } from "@/components/til-provider"
 import { buttonVariants } from "@/components/ui/button"
 import { isProgress, newest, PROGRESS_KEY, type Progress } from "@/lib/progress-shared"
 
@@ -37,30 +38,32 @@ function localProgress(raw: string, bookId: string): Progress | null {
 
 function Inner({ bookId }: { bookId: string }) {
   const { progress } = useSession()
+  const t = useT()
   const raw = useSyncExternalStore(subscribe, getRaw, getServerRaw)
   const best = newest(localProgress(raw, bookId), progress[bookId])
 
   if (!best) {
     return (
       <Link href={`/oqish/${bookId}`} className={buttonVariants({ size: "lg", className: CLS })}>
-        <BookOpen /> O&apos;qish
+        <BookOpen /> {t("O'qish")}
       </Link>
     )
   }
   return (
     <Link href={`/oqish/${bookId}?bob=${best.bob}`} className={buttonVariants({ size: "lg", className: CLS })}>
-      <BookOpenCheck /> Davom ettirish ({best.bob}-bob, {Math.round(best.umumiy)}%)
+      <BookOpenCheck /> {t("Davom ettirish ({bob}-bob, {n}%)", { bob: best.bob, n: Math.round(best.umumiy) })}
     </Link>
   )
 }
 
 /** Kitob sahifasidagi asosiy tugma: "O'qish" yoki "Davom ettirish (3-bob, 45%)" */
 export function ReadButton({ bookId }: { bookId: string }) {
+  const t = useT()
   return (
     <Suspense
       fallback={
         <Link href={`/oqish/${bookId}`} className={buttonVariants({ size: "lg", className: CLS })}>
-          <BookOpen /> O&apos;qish
+          <BookOpen /> {t("O'qish")}
         </Link>
       }
     >

@@ -7,6 +7,7 @@ import { BookmarkCheck, BookmarkPlus, ChevronDown, Loader2, Trash2 } from "lucid
 
 import { saveBookStatus } from "@/app/actions/library"
 import { useSession } from "@/components/session-provider"
+import { useT } from "@/components/til-provider"
 import { Button, buttonVariants } from "@/components/ui/button"
 import {
   DropdownMenu,
@@ -25,6 +26,7 @@ const BTN = "h-11 px-5 text-base"
 
 function LibraryButtonInner({ bookId }: { bookId: string }) {
   const { user, saved, setLocalStatus } = useSession()
+  const t = useT()
   const router = useRouter()
   const [pending, startTransition] = useTransition()
   const [error, setError] = useState("")
@@ -33,7 +35,7 @@ function LibraryButtonInner({ bookId }: { bookId: string }) {
   if (!user) {
     return (
       <Link href={loginHref} className={buttonVariants({ variant: "outline", size: "lg", className: BTN })}>
-        <BookmarkPlus /> Kutubxonamga qo&apos;shish
+        <BookmarkPlus /> {t("Kutubxonamga qo'shish")}
       </Link>
     )
   }
@@ -46,7 +48,7 @@ function LibraryButtonInner({ bookId }: { bookId: string }) {
       const res = await saveBookStatus(bookId, status)
       if (res.ok) setLocalStatus(bookId, res.status)
       else if (res.error === "login") router.push(loginHref)
-      else setError("Saqlab bo'lmadi. Qayta urinib ko'ring.")
+      else setError(t("Saqlab bo'lmadi. Qayta urinib ko'ring."))
     })
   }
 
@@ -58,12 +60,12 @@ function LibraryButtonInner({ bookId }: { bookId: string }) {
           render={<Button variant={current ? "secondary" : "outline"} size="lg" className={BTN} />}
         >
           {pending ? <Loader2 className="animate-spin" /> : current ? <BookmarkCheck className="text-zar" /> : <BookmarkPlus />}
-          {current ? STATUS_LABEL[current] : "Kutubxonamga qo'shish"}
+          {current ? t(STATUS_LABEL[current]) : t("Kutubxonamga qo'shish")}
           <ChevronDown className="opacity-60" />
         </DropdownMenuTrigger>
         <DropdownMenuContent align="start" className="w-56">
           <DropdownMenuGroup>
-            <DropdownMenuLabel>Holatni tanlang</DropdownMenuLabel>
+            <DropdownMenuLabel>{t("Holatni tanlang")}</DropdownMenuLabel>
             <DropdownMenuRadioGroup
               value={current ?? ""}
               onValueChange={(value) => {
@@ -72,7 +74,7 @@ function LibraryButtonInner({ bookId }: { bookId: string }) {
             >
               {SAVED_STATUSES.map((s) => (
                 <DropdownMenuRadioItem key={s} value={s} className="py-2">
-                  {STATUS_LABEL[s]}
+                  {t(STATUS_LABEL[s])}
                 </DropdownMenuRadioItem>
               ))}
             </DropdownMenuRadioGroup>
@@ -81,7 +83,7 @@ function LibraryButtonInner({ bookId }: { bookId: string }) {
             <>
               <DropdownMenuSeparator />
               <DropdownMenuItem variant="destructive" className="py-2" onClick={() => change(null)}>
-                <Trash2 /> Kutubxonadan olib tashlash
+                <Trash2 /> {t("Kutubxonadan olib tashlash")}
               </DropdownMenuItem>
             </>
           )}
@@ -98,11 +100,12 @@ function LibraryButtonInner({ bookId }: { bookId: string }) {
 
 /** "Kutubxonamga qo'shish" — holat tanlash menyusi. Kirmagan bo'lsa — kirish sahifasiga. */
 export function LibraryButton({ bookId }: { bookId: string }) {
+  const t = useT()
   return (
     <Suspense
       fallback={
         <Button variant="outline" size="lg" className={BTN} disabled>
-          <BookmarkPlus /> Kutubxonamga qo&apos;shish
+          <BookmarkPlus /> {t("Kutubxonamga qo'shish")}
         </Button>
       }
     >

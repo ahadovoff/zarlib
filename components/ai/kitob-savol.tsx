@@ -6,6 +6,7 @@ import { ArrowUp, BookOpenText, LogIn, Sparkles, Square } from "lucide-react"
 
 import { AiMatn } from "@/components/ai/ai-matn"
 import { useSession } from "@/components/session-provider"
+import { useT, useTil } from "@/components/til-provider"
 import { Button, buttonVariants } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { aiOqim } from "@/lib/ai-client"
@@ -45,6 +46,8 @@ function ajrat(text: string): { matn: string; boblar: number[] | null } {
  */
 export function KitobSavol({ bookId, boblar }: { bookId: string; boblar: string[] }) {
   const { user, ai } = useSession()
+  const t = useT()
+  const til = useTil()
   const [savol, setSavol] = useState("")
   const [javob, setJavob] = useState<Javob | null>(null)
   const [xato, setXato] = useState("")
@@ -60,7 +63,7 @@ export function KitobSavol({ bookId, boblar }: { bookId: string; boblar: string[
     const q = matn.trim()
     if (turi === "erkin") {
       if (!q) return
-      if (q.length > AI_MATN_MAX) return setXato(`Savol ${AI_MATN_MAX} belgidan oshmasin.`)
+      if (q.length > AI_MATN_MAX) return setXato(t("Savol {n} belgidan oshmasin.", { n: AI_MATN_MAX }))
     }
     setXato("")
     setBand(true)
@@ -69,8 +72,8 @@ export function KitobSavol({ bookId, boblar }: { bookId: string; boblar: string[
     abort.current = ctrl
     const res = await aiOqim(
       `/api/ai/kitob/${encodeURIComponent(bookId)}`,
-      { turi, savol: turi === "erkin" ? q : undefined },
-      (t) => setJavob((j) => (j ? { ...j, text: t } : j)),
+      { turi, savol: turi === "erkin" ? q : undefined, til },
+      (m) => setJavob((j) => (j ? { ...j, text: m } : j)),
       ctrl.signal
     )
     abort.current = null
@@ -88,13 +91,13 @@ export function KitobSavol({ bookId, boblar }: { bookId: string; boblar: string[
       )
       if (turi === "erkin") setSavol("")
     } else {
-      if (res.reason !== "toxtatildi") setXato(res.error)
+      if (res.reason !== "toxtatildi") setXato(t(res.error))
       setJavob((j) => (j && res.text.trim() ? { ...j, text: res.text, tugadi: true } : null))
     }
   }
 
   const { matn } = javob ? ajrat(javob.text) : { matn: "" }
-  const topilmadi = /topilmadi/i.test(matn) && matn.length < 200
+  const topilmadi = /topilmadi|топилмади|не найден/i.test(matn) && matn.length < 200
   // Model bob ko'rsatmagan bo'lsa (va "topilmadi" demagan bo'lsa) — modelga berilgan boblar
   const manba = javob?.tugadi && !topilmadi ? (javob.boblar ?? javob.berilgan) : []
 
@@ -102,30 +105,30 @@ export function KitobSavol({ bookId, boblar }: { bookId: string; boblar: string[
     <section aria-labelledby="kitob-savol" className="flex flex-col gap-4 rounded-2xl border bg-card/60 p-4 sm:p-5">
       <div className="flex flex-col gap-1">
         <h2 id="kitob-savol" className="flex items-center gap-2 font-heading text-xl font-semibold">
-          <Sparkles className="size-5 text-zar" /> Kitob haqida so&apos;rang
+          <Sparkles className="size-5 text-zar" /> {t("Kitob haqida so'rang")}
         </h2>
-        <p className="text-sm text-muted-foreground">Javoblar kitob matniga tayanadi. Matnda yo&apos;q narsani yordamchi o&apos;ylab topmaydi.</p>
+        <p className="text-sm text-muted-foreground">{t("Javoblar kitob matniga tayanadi. Matnda yo'q narsani yordamchi o'ylab topmaydi.")}</p>
       </div>
 
       {!user ? (
         <div className="flex flex-wrap items-center gap-3 rounded-xl border border-dashed p-3 text-sm">
-          <span className="flex-1">Yordamchidan foydalanish uchun kiring.</span>
+          <span className="flex-1">{t("Yordamchidan foydalanish uchun kiring.")}</span>
           <Link href={`/kirish?keyin=${encodeURIComponent(`/kitob/${bookId}`)}`} className={buttonVariants({ size: "sm", className: "h-9 px-3" })}>
-            <LogIn /> Kirish
+            <LogIn /> {t("Kirish")}
           </Link>
         </div>
       ) : (
         <>
           <div className="flex flex-wrap gap-2">
-            {TAYYOR.map((t) => (
+            {TAYYOR.map((x) => (
               <button
-                key={t.turi}
+                key={x.turi}
                 type="button"
                 disabled={band}
-                onClick={() => void so_ra(t.turi, "", t.label)}
+                onClick={() => void so_ra(x.turi, "", t(x.label))}
                 className="rounded-full border bg-background/60 px-3 py-1.5 text-sm transition-colors hover:border-zar/60 hover:text-zar disabled:pointer-events-none disabled:opacity-50"
               >
-                {t.label}
+                {t(x.label)}
               </button>
             ))}
           </div>
@@ -140,17 +143,17 @@ export function KitobSavol({ bookId, boblar }: { bookId: string; boblar: string[
               value={savol}
               onChange={(e) => setSavol(e.target.value)}
               maxLength={AI_MATN_MAX}
-              placeholder="Masalan: Kumush kimning qizi?"
-              aria-label="Kitob haqida savol"
+              placeholder={t("Masalan: Kumush kimning qizi?")}
+              aria-label={t("Kitob haqida savol")}
               disabled={band}
               className="h-11 rounded-xl text-[15px]"
             />
             {band ? (
-              <Button type="button" variant="secondary" className="size-11 rounded-xl" onClick={() => abort.current?.abort()} aria-label="To'xtatish">
+              <Button type="button" variant="secondary" className="size-11 rounded-xl" onClick={() => abort.current?.abort()} aria-label={t("To'xtatish")}>
                 <Square className="fill-current" />
               </Button>
             ) : (
-              <Button type="submit" className="size-11 rounded-xl" disabled={!savol.trim()} aria-label="So'rash">
+              <Button type="submit" className="size-11 rounded-xl" disabled={!savol.trim()} aria-label={t("So'rash")}>
                 <ArrowUp />
               </Button>
             )}
@@ -164,7 +167,7 @@ export function KitobSavol({ bookId, boblar }: { bookId: string; boblar: string[
           {matn ? (
             <AiMatn text={matn} />
           ) : (
-            <span className="inline-flex gap-1 py-1" aria-label="Javob yozilmoqda">
+            <span className="inline-flex gap-1 py-1" aria-label={t("Javob yozilmoqda")}>
               <span className="size-1.5 animate-bounce rounded-full bg-muted-foreground [animation-delay:-0.3s]" />
               <span className="size-1.5 animate-bounce rounded-full bg-muted-foreground [animation-delay:-0.15s]" />
               <span className="size-1.5 animate-bounce rounded-full bg-muted-foreground" />
@@ -173,7 +176,7 @@ export function KitobSavol({ bookId, boblar }: { bookId: string; boblar: string[
           {manba.length > 0 && (
             <div className="flex flex-wrap items-center gap-1.5 border-t pt-3 text-sm">
               <span className="inline-flex items-center gap-1 text-muted-foreground">
-                <BookOpenText className="size-4" /> Tayangan boblar:
+                <BookOpenText className="size-4" /> {t("Tayangan boblar:")}
               </span>
               {manba
                 .filter((n) => n <= boblar.length)
@@ -184,12 +187,12 @@ export function KitobSavol({ bookId, boblar }: { bookId: string; boblar: string[
                     title={boblar[n - 1]}
                     className="max-w-56 truncate rounded-md border px-2 py-0.5 text-zar hover:border-zar/60 hover:bg-accent"
                   >
-                    {n}-bob{boblar[n - 1] ? `: ${boblar[n - 1]}` : ""}
+                    {t("{n}-bob", { n })}{boblar[n - 1] ? `: ${boblar[n - 1]}` : ""}
                   </Link>
                 ))}
             </div>
           )}
-          {javob.tugadi && javob.keshdan && <p className="text-xs text-muted-foreground">Saqlangan javob — limitingizdan sarflanmadi.</p>}
+          {javob.tugadi && javob.keshdan && <p className="text-xs text-muted-foreground">{t("Saqlangan javob — limitingizdan sarflanmadi.")}</p>}
         </div>
       )}
       {xato && (

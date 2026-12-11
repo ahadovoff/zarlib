@@ -2,10 +2,12 @@
 
 import Link from "next/link"
 import { usePathname } from "next/navigation"
+import { yolTozala } from "@/lib/til"
 import { useState } from "react"
 import { Library, Loader2, LogIn, LogOut, ShieldCheck } from "lucide-react"
 
 import { useSession } from "@/components/session-provider"
+import { useT } from "@/components/til-provider"
 import { buttonVariants } from "@/components/ui/button"
 import {
   DropdownMenu,
@@ -46,20 +48,21 @@ async function logout() {
 }
 
 function useLoginHref() {
-  const pathname = usePathname()
+  const pathname = yolTozala(usePathname())
   return pathname && pathname !== "/" ? `/kirish?keyin=${encodeURIComponent(pathname)}` : "/kirish"
 }
 
 /** Kompyuter menyusi uchun: "Kirish" tugmasi yoki avatar + menyu */
 export function DesktopUserMenu() {
   const { user } = useSession()
+  const t = useT()
   const loginHref = useLoginHref()
   const [leaving, setLeaving] = useState(false)
 
   if (!user) {
     return (
       <Link href={loginHref} className={buttonVariants({ size: "sm", className: "ml-1 h-8 px-3" })}>
-        <LogIn /> Kirish
+        <LogIn /> {t("Kirish")}
       </Link>
     )
   }
@@ -67,7 +70,7 @@ export function DesktopUserMenu() {
   return (
     <DropdownMenu>
       <DropdownMenuTrigger
-        aria-label={`Hisob menyusi: ${user.name}`}
+        aria-label={t("Hisob menyusi: {ism}", { ism: user.name })}
         className="ml-1 rounded-full outline-none focus-visible:ring-3 focus-visible:ring-ring/50"
       >
         <UserAvatar name={user.name} />
@@ -81,11 +84,11 @@ export function DesktopUserMenu() {
         </DropdownMenuGroup>
         <DropdownMenuSeparator />
         <DropdownMenuItem render={<Link href="/mening-kutubxonam" />}>
-          <Library /> Mening kutubxonam
+          <Library /> {t("Mening kutubxonam")}
         </DropdownMenuItem>
         {user.isAdmin && (
           <DropdownMenuItem render={<Link href="/admin" />}>
-            <ShieldCheck /> Admin panel
+            <ShieldCheck /> {t("Admin panel")}
           </DropdownMenuItem>
         )}
         <DropdownMenuItem
@@ -97,7 +100,7 @@ export function DesktopUserMenu() {
             void logout()
           }}
         >
-          {leaving ? <Loader2 className="animate-spin" /> : <LogOut />} Chiqish
+          {leaving ? <Loader2 className="animate-spin" /> : <LogOut />} {t("Chiqish")}
         </DropdownMenuItem>
       </DropdownMenuContent>
     </DropdownMenu>
@@ -107,13 +110,14 @@ export function DesktopUserMenu() {
 /** Telefon menyusi (Sheet) uchun */
 export function MobileUserSection() {
   const { user } = useSession()
+  const t = useT()
   const loginHref = useLoginHref()
   const [leaving, setLeaving] = useState(false)
 
   if (!user) {
     return (
       <SheetClose nativeButton={false} render={<Link href={loginHref} className={buttonVariants({ size: "lg", className: "h-11 w-full" })} />}>
-        <LogIn /> Kirish
+        <LogIn /> {t("Kirish")}
       </SheetClose>
     )
   }
@@ -135,7 +139,7 @@ export function MobileUserSection() {
           />
         }
       >
-        <Library /> Mening kutubxonam
+        <Library /> {t("Mening kutubxonam")}
       </SheetClose>
       {user.isAdmin && (
         <SheetClose
@@ -147,7 +151,7 @@ export function MobileUserSection() {
             />
           }
         >
-          <ShieldCheck /> Admin panel
+          <ShieldCheck /> {t("Admin panel")}
         </SheetClose>
       )}
       <button
@@ -159,7 +163,7 @@ export function MobileUserSection() {
         }}
         className="flex items-center gap-2 rounded-lg px-3 py-3 text-left text-base font-medium text-destructive hover:bg-destructive/10 disabled:opacity-60 [&_svg]:size-4"
       >
-        {leaving ? <Loader2 className="animate-spin" /> : <LogOut />} Chiqish
+        {leaving ? <Loader2 className="animate-spin" /> : <LogOut />} {t("Chiqish")}
       </button>
     </div>
   )

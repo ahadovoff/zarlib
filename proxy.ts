@@ -1,6 +1,7 @@
 import { NextResponse, type NextRequest } from "next/server"
 
 import { isAdminSession, kitobHolati, sessiyaAmalda } from "@/lib/proxy-db"
+import { STANDART_TIL, TIL_COOKIE, TILLAR, tilmi, tarjima, type Til } from "@/lib/til"
 
 /** Mavjud bo'lmagan ichki manzil — Next.js uni app/not-found.tsx bilan, 404 status bilan ko'rsatadi */
 const NOT_FOUND_PATH = "/_topilmadi"
@@ -10,7 +11,25 @@ const SESSION_COOKIE = "kutubxona_session"
 const OCHIQ_SAHIFALAR = ["/kirish", "/royxatdan-otish", "/parolni-tiklash"]
 const OCHIQ_API = "/api/auth/"
 
-const notFound = (request: NextRequest) => NextResponse.rewrite(new URL(NOT_FOUND_PATH, request.url))
+/** Tanlangan til (cookie), bo'lmasa standart — o'zbek lotin */
+const tilOl = (request: NextRequest): Til => {
+  const v = request.cookies.get(TIL_COOKIE)?.value
+  return tilmi(v) ? v : STANDART_TIL
+}
+
+const notFound = (request: NextRequest) =>
+  NextResponse.rewrite(new URL(`/${tilOl(request)}${NOT_FOUND_PATH}`, request.url))
+
+/**
+ * Sahifa so'rovini tanlangan tildagi sahifaga ichkaridan yo'naltiradi: /katalog → /ru/katalog.
+ * Brauzer manzili o'zgarmaydi; API'lar ([til] dan tashqarida) shundayligicha o'tadi.
+ */
+function sahifa(request: NextRequest) {
+  const { pathname, search } = request.nextUrl
+  if (pathname.startsWith("/api/")) return NextResponse.next()
+  const url = new URL(`/${tilOl(request)}${pathname === "/" ? "" : pathname}${search}`, request.url)
+  return NextResponse.rewrite(url)
+}
 
 const ochiqmi = (pathname: string) =>
   pathname.startsWith(OCHIQ_API) || OCHIQ_SAHIFALAR.some((p) => pathname === p || pathname.startsWith(`${p}/`))
@@ -19,7 +38,7 @@ const ochiqmi = (pathname: string) =>
 function kirishgaYubor(request: NextRequest) {
   const { pathname, search } = request.nextUrl
   if (pathname.startsWith("/api/") || request.headers.has("next-action")) {
-    return NextResponse.json({ error: "login", message: "Avval saytga kiring." }, { status: 401 })
+    return NextResponse.json({ error: "login", message: tarjima(tilOl(request), "Avval saytga kiring.") }, { status: 401 })
   }
   const url = new URL("/kirish", request.url)
   // Bosh sahifadan kelganda keyin= qo'yilmaydi: kirgach "Mening kutubxonam" ochiladi
@@ -40,11 +59,20 @@ export async function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl
   const token = request.cookies.get(SESSION_COOKIE)?.value
 
-  if (pathname === "/admin" || pathname.startsWith("/admin/")) {
-    return (await isAdminSession(token)) ? NextResponse.next() : notFound(request)
+  // Til bilan berilgan havola (/ru/katalog) — tilni eslab qolib, oddiy manzilga qaytaramiz
+  const tilli = pathname.match(/^\/(uz|kr|ru)(\/.*)?$/)
+  if (tilli && (TILLAR as readonly string[]).includes(tilli[1])) {
+    const url = new URL((tilli[2] || "/") + request.nextUrl.search, request.url)
+    const res = NextResponse.redirect(url)
+    res.cookies.set(TIL_COOKIE, tilli[1], { path: "/", maxAge: 31536000, sameSite: "lax" })
+    return res
   }
 
-  if (ochiqmi(pathname)) return NextResponse.next()
+  if (pathname === "/admin" || pathname.startsWith("/admin/")) {
+    return (await isAdminSession(token)) ? sahifa(request) : notFound(request)
+  }
+
+  if (ochiqmi(pathname)) return sahifa(request)
 
   const amalda = await sessiyaAmalda(token)
   // Bazani o'qib bo'lmasa — cookie bor bo'lsa o'tkazamiz (sahifa/API o'zi qayta tekshiradi)
@@ -60,12 +88,12 @@ export async function proxy(request: NextRequest) {
       return notFound(request) // buzilgan %-kodlash
     }
     const holat = await kitobHolati(kitobId)
-    if (holat === undefined) return NextResponse.next() // bazani o'qib bo'lmadi — sahifa o'zi hal qiladi
+    if (holat === undefined) return sahifa(request) // bazani o'qib bo'lmadi — sahifa o'zi hal qiladi
     const bor = turi === "kitob" ? holat !== null : holat === "matn"
-    return bor ? NextResponse.next() : notFound(request)
+    return bor ? sahifa(request) : notFound(request)
   }
 
-  return NextResponse.next()
+  return sahifa(request)
 }
 
 export const config = {

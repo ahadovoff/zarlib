@@ -1,7 +1,10 @@
+"use client"
+
 import Link from "next/link"
 
 import { BookCover } from "@/components/book-cover"
 import { SavedMark } from "@/components/saved-mark"
+import { useT } from "@/components/til-provider"
 import { Badge } from "@/components/ui/badge"
 import { type BookSummary, yilMatni } from "@/lib/kitob-utils"
 import { cn } from "@/lib/utils"
@@ -18,6 +21,7 @@ export function BookCard({
   /** O'qilgan foiz (0..100) — berilsa muqova ostida progress chizig'i ko'rsatiladi */
   progress?: number
 }) {
+  const t = useT()
   return (
     <Link
       href={`/kitob/${book.id}`}
@@ -31,7 +35,7 @@ export function BookCard({
         <SavedMark bookId={book.id} />
       </div>
       {progress !== undefined && (
-        <div className="flex items-center gap-2 px-0.5" title={`${Math.round(progress)}% o'qildi`}>
+        <div className="flex items-center gap-2 px-0.5" title={t("{n}% o'qildi", { n: Math.round(progress) })}>
           <div className="h-1 flex-1 overflow-hidden rounded-full bg-muted">
             <div className="h-full rounded-full bg-primary" style={{ width: `${Math.min(100, Math.max(0, progress))}%` }} />
           </div>
@@ -46,7 +50,7 @@ export function BookCard({
         {showMeta && (
           <div className="mt-1 flex flex-wrap items-center gap-1.5">
             <Badge variant="secondary">{book.janr}</Badge>
-            <span className="text-xs text-muted-foreground">{yilMatni(book.yil)}</span>
+            <span className="text-xs text-muted-foreground">{yilMatni(book.yil, t)}</span>
           </div>
         )}
       </div>

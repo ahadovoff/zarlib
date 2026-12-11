@@ -6,6 +6,7 @@ import { ArrowUp, LogIn, RotateCcw, Sparkles, Square } from "lucide-react"
 
 import { AiMatn } from "@/components/ai/ai-matn"
 import { useSession } from "@/components/session-provider"
+import { useT, useTil } from "@/components/til-provider"
 import { Button, buttonVariants } from "@/components/ui/button"
 import { Textarea } from "@/components/ui/textarea"
 import { aiOqim } from "@/lib/ai-client"
@@ -85,12 +86,13 @@ function katalog() {
  */
 export function YordamchiSuhbat({ ixcham = false, keyin }: { ixcham?: boolean; keyin?: string }) {
   const { user, ai } = useSession()
+  const t = useT()
 
   if (!ai) {
     return (
       <div className="flex flex-1 flex-col items-center justify-center gap-2 p-6 text-center text-muted-foreground">
         <Sparkles className="size-8 text-zar" />
-        <p>Yordamchi hozircha ishlamayapti.</p>
+        <p>{t("Yordamchi hozircha ishlamayapti.")}</p>
       </div>
     )
   }
@@ -99,6 +101,7 @@ export function YordamchiSuhbat({ ixcham = false, keyin }: { ixcham?: boolean; k
 }
 
 export function KirishKerak({ keyin, className }: { keyin?: string; className?: string }) {
+  const t = useT()
   const href = keyin ? `/kirish?keyin=${encodeURIComponent(keyin)}` : "/kirish"
   return (
     <div className={cn("flex flex-1 flex-col items-center justify-center gap-4 p-6 text-center", className)}>
@@ -106,11 +109,11 @@ export function KirishKerak({ keyin, className }: { keyin?: string; className?: 
         <Sparkles className="size-6" />
       </span>
       <div className="flex flex-col gap-1">
-        <p className="font-heading text-lg font-semibold">Yordamchidan foydalanish uchun kiring</p>
-        <p className="text-sm text-muted-foreground">Sun&apos;iy intellekt yordamchisi faqat ro&apos;yxatdan o&apos;tgan kitobxonlar uchun.</p>
+        <p className="font-heading text-lg font-semibold">{t("Yordamchidan foydalanish uchun kiring")}</p>
+        <p className="text-sm text-muted-foreground">{t("Sun'iy intellekt yordamchisi faqat ro'yxatdan o'tgan kitobxonlar uchun.")}</p>
       </div>
       <Link href={href} className={buttonVariants({ className: "h-10 px-4" })}>
-        <LogIn /> Kirish
+        <LogIn /> {t("Kirish")}
       </Link>
     </div>
   )
@@ -118,6 +121,8 @@ export function KirishKerak({ keyin, className }: { keyin?: string; className?: 
 
 function Suhbat({ ixcham, ism }: { ixcham: boolean; ism: string }) {
   const xabarlar = useSyncExternalStore(obuna, oqi, () => BOSH)
+  const t = useT()
+  const til = useTil()
   const [matn, setMatn] = useState("")
   const [oqimda, setOqimda] = useState<string | null>(null) // hozir kelayotgan javob
   const [xato, setXato] = useState("")
@@ -143,7 +148,7 @@ function Suhbat({ ixcham, ism }: { ixcham: boolean; ism: string }) {
   async function yubor(savol: string) {
     const q = savol.trim()
     if (!q || oqimda !== null) return
-    if (q.length > AI_MATN_MAX) return setXato(`Xabar ${AI_MATN_MAX} belgidan oshmasin.`)
+    if (q.length > AI_MATN_MAX) return setXato(t("Xabar {n} belgidan oshmasin.", { n: AI_MATN_MAX }))
     setXato("")
     setMatn("")
     const yangi: Xabar[] = [...xabarlar.filter((m) => !m.xato), { role: "user", content: q }]
@@ -154,8 +159,8 @@ function Suhbat({ ixcham, ism }: { ixcham: boolean; ism: string }) {
     abort.current = ctrl
     const res = await aiOqim(
       "/api/ai/yordamchi",
-      { messages: yangi.slice(-AI_TARIX_MAX).map(({ role, content }) => ({ role, content })) },
-      (t) => setOqimda(t),
+      { messages: yangi.slice(-AI_TARIX_MAX).map(({ role, content }) => ({ role, content })), til },
+      (m) => setOqimda(m),
       ctrl.signal
     )
     abort.current = null
@@ -166,7 +171,7 @@ function Suhbat({ ixcham, ism }: { ixcham: boolean; ism: string }) {
     } else {
       // Qisman kelgan javobni saqlaymiz, xabarni pastda ko'rsatamiz
       if (res.text.trim()) yoz([...yangi, { role: "assistant", content: res.text.trim() }])
-      if (res.reason !== "toxtatildi") setXato(res.error)
+      if (res.reason !== "toxtatildi") setXato(t(res.error))
       if (!res.text.trim() && res.reason !== "toxtatildi") {
         // Javob umuman kelmadi — savolni maydonga qaytaramiz, qayta yuborish oson bo'lsin
         yoz(yangi.slice(0, -1))
@@ -189,9 +194,9 @@ function Suhbat({ ixcham, ism }: { ixcham: boolean; ism: string }) {
   return (
     <div className={cn("flex min-h-0 flex-1 flex-col", !ixcham && "rounded-2xl border bg-card/60")}>
       <div className="flex items-center justify-between gap-2 border-b px-4 py-2.5">
-        <p className="text-xs text-muted-foreground">Faqat ZARLIB katalogidagi kitoblar tavsiya qilinadi</p>
+        <p className="text-xs text-muted-foreground">{t("Faqat ZARLIB katalogidagi kitoblar tavsiya qilinadi")}</p>
         <Button variant="ghost" size="sm" onClick={yangiSuhbat} disabled={bosh} className="shrink-0">
-          <RotateCcw /> Yangi suhbat
+          <RotateCcw /> {t("Yangi suhbat")}
         </Button>
       </div>
 
@@ -199,20 +204,20 @@ function Suhbat({ ixcham, ism }: { ixcham: boolean; ism: string }) {
         {bosh ? (
           <div className="flex flex-col gap-4 py-2">
             <div className="flex flex-col gap-1">
-              <p className="font-heading text-xl font-semibold">Assalomu alaykum, {ism.split(" ")[0]}!</p>
+              <p className="font-heading text-xl font-semibold">{t("Assalomu alaykum, {ism}!", { ism: ism.split(" ")[0] })}</p>
               <p className="text-sm text-muted-foreground">
-                Men ZARLIB kutubxonachisiman. Kayfiyatingiz yoki qiziqishingizni yozing — katalogimizdan kitob topib beraman.
+                {t("Men ZARLIB kutubxonachisiman. Kayfiyatingiz yoki qiziqishingizni yozing — katalogimizdan kitob topib beraman.")}
               </p>
             </div>
             <div className="flex flex-wrap gap-2">
-              {TAKLIFLAR.map((t) => (
+              {TAKLIFLAR.map((x) => t(x)).map((x) => (
                 <button
-                  key={t}
+                  key={x}
                   type="button"
-                  onClick={() => void yubor(t)}
+                  onClick={() => void yubor(x)}
                   className="rounded-full border bg-background/60 px-3 py-1.5 text-left text-sm transition-colors hover:border-zar/60 hover:text-zar"
                 >
-                  {t}
+                  {x}
                 </button>
               ))}
             </div>
@@ -255,16 +260,16 @@ function Suhbat({ ixcham, ism }: { ixcham: boolean; ism: string }) {
             }}
             rows={1}
             maxLength={AI_MATN_MAX}
-            placeholder="Savolingizni yozing…"
-            aria-label="Yordamchiga savol"
+            placeholder={t("Savolingizni yozing…")}
+            aria-label={t("Yordamchiga savol")}
             className="max-h-40 min-h-11 resize-none rounded-xl text-[15px]"
           />
           {oqimda !== null ? (
-            <Button type="button" size="icon-lg" variant="secondary" className="size-11 rounded-xl" onClick={() => abort.current?.abort()} aria-label="To'xtatish">
+            <Button type="button" size="icon-lg" variant="secondary" className="size-11 rounded-xl" onClick={() => abort.current?.abort()} aria-label={t("To'xtatish")}>
               <Square className="fill-current" />
             </Button>
           ) : (
-            <Button type="submit" size="icon-lg" className="size-11 rounded-xl" disabled={!matn.trim()} aria-label="Yuborish">
+            <Button type="submit" size="icon-lg" className="size-11 rounded-xl" disabled={!matn.trim()} aria-label={t("Yuborish")}>
               <ArrowUp />
             </Button>
           )}
@@ -288,6 +293,7 @@ function XabarKopik({
   kitoblar?: Map<string, BookSummary>
   yozilmoqda?: boolean
 }) {
+  const t = useT()
   if (xabar.role === "user") {
     return (
       <div className="ml-auto max-w-[85%] rounded-2xl rounded-br-md bg-primary px-3.5 py-2 text-[15px] whitespace-pre-wrap text-primary-foreground">
@@ -304,7 +310,7 @@ function XabarKopik({
         {xabar.content ? (
           <AiMatn text={xabar.content} kitoblar={kitoblar} />
         ) : (
-          <span className="inline-flex gap-1 py-2" aria-label="Javob yozilmoqda">
+          <span className="inline-flex gap-1 py-2" aria-label={t("Javob yozilmoqda")}>
             <span className="size-1.5 animate-bounce rounded-full bg-muted-foreground [animation-delay:-0.3s]" />
             <span className="size-1.5 animate-bounce rounded-full bg-muted-foreground [animation-delay:-0.15s]" />
             <span className="size-1.5 animate-bounce rounded-full bg-muted-foreground" />

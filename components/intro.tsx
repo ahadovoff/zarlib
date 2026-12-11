@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react"
 
 import { LogoMark } from "@/components/logo"
+import { useT } from "@/components/til-provider"
 
 /**
  * Kirish ekrani (bosh sahifa va /kirish da): 1) video, 2) yakuniy ekran — logo, yozuvlar va "Davom etish".
@@ -22,6 +23,7 @@ export function Intro() {
   const skipRef = useRef<HTMLButtonElement>(null)
   const davomRef = useRef<HTMLButtonElement>(null)
   const [yoq, setYoq] = useState(false)
+  const t = useT()
 
   useEffect(() => {
     const root = document.documentElement
@@ -168,25 +170,25 @@ export function Intro() {
   if (yoq) return null
 
   return (
-    <div ref={boxRef} className="zarlib-intro" role="dialog" aria-modal="true" aria-label="ZARLIB kirish ekrani">
+    <div ref={boxRef} className="zarlib-intro" role="dialog" aria-modal="true" aria-label={t("ZARLIB kirish ekrani")}>
       <canvas ref={canvasRef} className="intro-fon" aria-hidden="true" />
       <video ref={videoRef} aria-hidden="true" tabIndex={-1} muted playsInline preload="auto" />
 
       <button ref={skipRef} type="button" className="intro-skip">
-        O&apos;tkazib yuborish <span aria-hidden="true">→</span>
+        {t("O'tkazib yuborish")} <span aria-hidden="true">→</span>
       </button>
 
       <div className="intro-yakun">
         <div className="intro-logo">
           <LogoMark className="size-24 text-[#f5efe3] sm:size-28" />
         </div>
-        <p className="intro-kicker">O&apos;zbek adabiyoti onlayn kutubxonasi</p>
+        <p className="intro-kicker">{t("O'zbek adabiyoti onlayn kutubxonasi")}</p>
         <h2 className="intro-sarlavha">
-          Zar kabi qimmatli <span>kitoblar</span>
+          {t("Zar kabi qimmatli")} <span>{t("kitoblar")}</span>
         </h2>
-        <p className="intro-matn">Bepul o&apos;qing, saqlang va kashf eting.</p>
+        <p className="intro-matn">{t("Bepul o'qing, saqlang va kashf eting.")}</p>
         <button ref={davomRef} type="button" className="intro-davom">
-          Davom etish <span aria-hidden="true">→</span>
+          {t("Davom etish")} <span aria-hidden="true">→</span>
         </button>
         <p className="intro-versiya" aria-hidden="true">
           zarlib

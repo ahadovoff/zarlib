@@ -25,8 +25,47 @@ export function toSummary(b: Book): BookSummary {
   }
 }
 
-const uz = new Intl.Collator("uz", { sensitivity: "base" })
-export const compareUz = (a: string, b: string) => uz.compare(a, b)
+/*
+ * O'zbek alifbosi tartibida saralash. Intl.Collator("uz") serverda (Node) va brauzerda turlicha
+ * ishlaydi (Sh, Ch, tutuq belgisi) — tartib farq qilsa sahifa "hydration" xatosi beradi. Shuning uchun
+ * alifbo tartibi shu yerda qo'lda yozilgan va hamma joyda bir xil.
+ *   lotin:  a b d e f g h i j k l m n o p q r s t u v x y z oʻ gʻ sh ch
+ *   kirill: а б в г д е ё ж з и й к л м н о п р с т у ф х ц ч ш ъ ь э ю я ў қ ғ ҳ (rus harflari ham)
+ */
+const LOTIN = ["a", "b", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "x", "y", "z", "o'", "g'", "sh", "ch", "c", "w"]
+const KIRILL = "абвгдеёжзийклмнопрстуфхцчшщъыьэюяўқғҳ".split("")
+const RANG = new Map<string, number>([...LOTIN.map((h, i) => [h, 100 + i] as const), ...KIRILL.map((h, i) => [h, 200 + i] as const)])
+
+function harflar(s: string): number[] {
+  const t = s.toLocaleLowerCase("uz").replace(/[ʻʼ‘’`´]/g, "'")
+  const out: number[] = []
+  for (let i = 0; i < t.length; i++) {
+    const c = t[i]
+    const ikki = t.slice(i, i + 2)
+    if ((ikki === "o'" || ikki === "g'" || ikki === "sh" || ikki === "ch") && RANG.has(ikki)) {
+      out.push(RANG.get(ikki)!)
+      i++
+    } else if (c === "'") {
+      continue // tutuq belgisi tartibga ta'sir qilmaydi
+    } else if (RANG.has(c)) {
+      out.push(RANG.get(c)!)
+    } else if (/\s/.test(c)) {
+      out.push(1) // bo'sh joy — eng oldin ("Ikki eshik" < "Ikkinchi")
+    } else if (/[0-9]/.test(c)) {
+      out.push(10 + Number(c))
+    } else {
+      out.push(1000 + c.charCodeAt(0)) // tinish belgilari va boshqalar
+    }
+  }
+  return out
+}
+
+export function compareUz(a: string, b: string): number {
+  const x = harflar(a)
+  const y = harflar(b)
+  for (let i = 0; i < Math.min(x.length, y.length); i++) if (x[i] !== y[i]) return x[i] - y[i]
+  return x.length - y.length || (a < b ? -1 : a > b ? 1 : 0)
+}
 
 /**
  * Qidiruv uchun matnni bir xil ko'rinishga keltiradi:
@@ -63,6 +102,8 @@ function romanToInt(s: string): number {
   return total
 }
 
-export function yilMatni(yil: Book["yil"]): string {
-  return typeof yil === "number" ? `${yil}-yil` : yil
+/** t berilsa — tanlangan tilda ("1926-yil" / "1926-йил" / "1926 г.") */
+export function yilMatni(yil: Book["yil"], t?: (m: string, o?: Record<string, string | number>) => string): string {
+  if (typeof yil !== "number") return yil
+  return t ? t("{yil}-yil", { yil }) : `${yil}-yil`
 }

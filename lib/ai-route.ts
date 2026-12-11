@@ -32,3 +32,13 @@ export async function jsonTana(request: Request, maxBytes = 64 * 1024): Promise<
 }
 
 export const xato = (error: string, status = 400) => Response.json({ error }, { status })
+
+/**
+ * Javob tili: brauzer { til: "uz" | "kr" | "ru" } yuboradi. Kirill uchun model lotinda yozadi —
+ * brauzer o'zi kirillga o'giradi. Rus tili uchun tizim ko'rsatmasiga qo'shimcha qator qo'shiladi.
+ */
+export function tilKorsatmasi(body: Record<string, unknown> | null): string {
+  return body?.til === "ru"
+    ? "\n\nMUHIM: Foydalanuvchi saytni rus tilida ishlatyapti. Javobni RUS TILIDA yoz (kitob nomlari, muallif ismlari va asardan iqtiboslar o'zbekcha qolsin). Kitob belgilari ([[id]]) va boblar belgisi o'zgarmasin."
+    : ""
+}

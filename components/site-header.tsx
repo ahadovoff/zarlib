@@ -10,6 +10,8 @@ import { isActive, NAV_ITEMS } from "@/components/site-nav"
 import { Girlyanda } from "@/components/qish/girlyanda"
 import { QorTugma } from "@/components/qish/qor-tugma"
 import { ThemeToggle } from "@/components/theme-toggle"
+import { useT } from "@/components/til-provider"
+import { TilTanlash } from "@/components/til-tanlash"
 import { DesktopUserMenu, MobileUserSection } from "@/components/user-menu"
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
@@ -43,15 +45,16 @@ function SiteHeaderActive() {
 }
 
 function SiteHeaderView({ pathname }: { pathname: string | null }) {
+  const t = useT()
   return (
     <header className="qor-shapka sticky top-0 z-40 border-b bg-background/80 backdrop-blur-md supports-backdrop-filter:bg-background/65">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
-        <Link href="/" aria-label="ZARLIB — bosh sahifa" className="rounded-md outline-none focus-visible:ring-3 focus-visible:ring-ring/50">
+        <Link href="/" aria-label={`ZARLIB — ${t("bosh sahifa")}`} className="rounded-md outline-none focus-visible:ring-3 focus-visible:ring-ring/50">
           <Logo />
         </Link>
 
         {/* Kompyuter menyusi */}
-        <nav aria-label="Asosiy menyu" className="hidden items-center gap-1 md:flex">
+        <nav aria-label={t("Asosiy menyu")} className="hidden items-center gap-1 md:flex">
           {NAV_ITEMS.map((item) =>
             item.tezOrada ? (
               <span
@@ -59,8 +62,8 @@ function SiteHeaderView({ pathname }: { pathname: string | null }) {
                 aria-disabled="true"
                 className="inline-flex cursor-not-allowed items-center gap-1.5 px-3 py-2 text-sm text-muted-foreground/70"
               >
-                {item.label}
-                <Badge variant="outline" className="h-4 px-1.5 text-[10px]">tez orada</Badge>
+                {t(item.label)}
+                <Badge variant="outline" className="h-4 px-1.5 text-[10px]">{t("tez orada")}</Badge>
               </span>
             ) : (
               <Link
@@ -72,10 +75,11 @@ function SiteHeaderView({ pathname }: { pathname: string | null }) {
                   isActive(pathname, item.href) && "text-zar hover:text-zar"
                 )}
               >
-                {item.label}
+                {t(item.label)}
               </Link>
             )
           )}
+          <TilTanlash />
           <QorTugma />
           <ThemeToggle />
           <Suspense fallback={<span className="ml-1 size-8 rounded-full bg-muted" />}>
@@ -85,10 +89,11 @@ function SiteHeaderView({ pathname }: { pathname: string | null }) {
 
         {/* Telefon menyusi */}
         <div className="flex items-center gap-1 md:hidden">
+          <TilTanlash className="px-1.5" />
           <QorTugma />
           <ThemeToggle />
           <Sheet>
-            <SheetTrigger render={<Button variant="ghost" size="icon" aria-label="Menyuni ochish" />}>
+            <SheetTrigger render={<Button variant="ghost" size="icon" aria-label={t("Menyuni ochish")} />}>
               <Menu />
             </SheetTrigger>
             <SheetContent side="right" className="w-72">
@@ -96,10 +101,10 @@ function SiteHeaderView({ pathname }: { pathname: string | null }) {
                 <SheetTitle>
                   <Logo />
                 </SheetTitle>
-                <SheetDescription>Zar kabi qimmatli kitoblar, bir joyda</SheetDescription>
+                <SheetDescription>{t("Zar kabi qimmatli kitoblar, bir joyda")}</SheetDescription>
               </SheetHeader>
               <Separator />
-              <nav aria-label="Asosiy menyu" className="flex flex-col gap-1 px-3">
+              <nav aria-label={t("Asosiy menyu")} className="flex flex-col gap-1 px-3">
                 {NAV_ITEMS.map((item) =>
                   item.tezOrada ? (
                     <span
@@ -107,8 +112,8 @@ function SiteHeaderView({ pathname }: { pathname: string | null }) {
                       aria-disabled="true"
                       className="flex items-center justify-between rounded-lg px-3 py-3 text-base text-muted-foreground/70"
                     >
-                      {item.label}
-                      <Badge variant="outline">tez orada</Badge>
+                      {t(item.label)}
+                      <Badge variant="outline">{t("tez orada")}</Badge>
                     </span>
                   ) : (
                     <SheetClose
@@ -125,7 +130,7 @@ function SiteHeaderView({ pathname }: { pathname: string | null }) {
                         />
                       }
                     >
-                      {item.label}
+                      {t(item.label)}
                     </SheetClose>
                   )
                 )}

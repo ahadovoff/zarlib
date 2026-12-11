@@ -1,9 +1,12 @@
 import Link from "next/link"
 
 import { Logo } from "@/components/logo"
+import { TilTanlash } from "@/components/til-tanlash"
+import { tOl } from "@/lib/til/server"
 
 /** Kirish va ro'yxatdan o'tish sahifalari uchun umumiy fon: to'q ko'k + tilla nur (ZARLIB uslubi). */
-export function AuthShell({ children }: { children: React.ReactNode }) {
+export async function AuthShell({ children }: { children: React.ReactNode }) {
+  const t = await tOl()
   return (
     <main className="relative isolate flex min-h-dvh flex-1 flex-col overflow-hidden bg-background">
       {/* Shisha (glass) karta ortida rang bo'lishi uchun yumshoq tilla va ko'k nurlar */}
@@ -14,9 +17,10 @@ export function AuthShell({ children }: { children: React.ReactNode }) {
       </div>
 
       <header className="mx-auto flex w-full max-w-6xl items-center justify-between px-4 py-4 sm:px-6">
-        <Link href="/" aria-label="ZARLIB — bosh sahifa" className="rounded-md outline-none focus-visible:ring-3 focus-visible:ring-ring/50">
+        <Link href="/" aria-label={`ZARLIB — ${t("bosh sahifa")}`} className="rounded-md outline-none focus-visible:ring-3 focus-visible:ring-ring/50">
           <Logo />
         </Link>
+        <TilTanlash />
       </header>
 
       <div className="flex flex-1 items-center justify-center px-4 pt-4 pb-14 sm:px-6">{children}</div>
@@ -24,7 +28,3 @@ export function AuthShell({ children }: { children: React.ReactNode }) {
   )
 }
 
-/** Karta ichidagi logo (SplitField va ro'yxatdan o'tish kartasi uchun) */
-export function BrandLogo() {
-  return <Logo />
-}
