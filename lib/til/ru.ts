@@ -37,6 +37,7 @@ export const RU: Record<string, string> = {
   "Admin panel": "Админ-панель",
   "Hisob menyusi: {ism}": "Меню аккаунта: {ism}",
   Barchasi: "Все",
+  Batafsil: "Подробнее",
   Orqaga: "Назад",
   Topilmadi: "Ничего не найдено",
 

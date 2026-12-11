@@ -48,19 +48,19 @@ function SiteHeaderView({ pathname }: { pathname: string | null }) {
   const t = useT()
   return (
     <header className="qor-shapka sticky top-0 z-40 border-b bg-background/80 backdrop-blur-md supports-backdrop-filter:bg-background/65">
-      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
+      <div className="mx-auto flex h-[4.5rem] max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
         <Link href="/" aria-label={`ZARLIB — ${t("bosh sahifa")}`} className="rounded-md outline-none focus-visible:ring-3 focus-visible:ring-ring/50">
           <Logo />
         </Link>
 
-        {/* Kompyuter menyusi */}
-        <nav aria-label={t("Asosiy menyu")} className="hidden items-center gap-1 md:flex">
+        {/* Kompyuter menyusi: "pill" uslubidagi bo'limlar, o'ngda sozlamalar */}
+        <nav aria-label={t("Asosiy menyu")} className="hidden items-center gap-1 rounded-full bg-muted p-1 lg:flex">
           {NAV_ITEMS.map((item) =>
             item.tezOrada ? (
               <span
                 key={item.href}
                 aria-disabled="true"
-                className="inline-flex cursor-not-allowed items-center gap-1.5 px-3 py-2 text-sm text-muted-foreground/70"
+                className="inline-flex cursor-not-allowed items-center gap-1.5 rounded-full px-4 py-2 text-sm text-muted-foreground/70"
               >
                 {t(item.label)}
                 <Badge variant="outline" className="h-4 px-1.5 text-[10px]">{t("tez orada")}</Badge>
@@ -71,24 +71,26 @@ function SiteHeaderView({ pathname }: { pathname: string | null }) {
                 href={item.href}
                 aria-current={isActive(pathname, item.href) ? "page" : undefined}
                 className={cn(
-                  "rounded-md px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground",
-                  isActive(pathname, item.href) && "text-zar hover:text-zar"
+                  "rounded-full px-4 py-2 text-sm font-medium text-muted-foreground transition-colors outline-none hover:text-foreground focus-visible:ring-3 focus-visible:ring-ring/50",
+                  isActive(pathname, item.href) && "bg-foreground text-background hover:text-background"
                 )}
               >
                 {t(item.label)}
               </Link>
             )
           )}
+        </nav>
+        <div className="hidden items-center gap-1 lg:flex">
           <TilTanlash />
           <QorTugma />
           <ThemeToggle />
           <Suspense fallback={<span className="ml-1 size-8 rounded-full bg-muted" />}>
             <DesktopUserMenu />
           </Suspense>
-        </nav>
+        </div>
 
         {/* Telefon menyusi */}
-        <div className="flex items-center gap-1 md:hidden">
+        <div className="flex items-center gap-1 lg:hidden">
           <TilTanlash className="px-1.5" />
           <QorTugma />
           <ThemeToggle />
@@ -125,7 +127,7 @@ function SiteHeaderView({ pathname }: { pathname: string | null }) {
                           aria-current={isActive(pathname, item.href) ? "page" : undefined}
                           className={cn(
                             "rounded-lg px-3 py-3 text-base font-medium transition-colors hover:bg-muted",
-                            isActive(pathname, item.href) && "bg-muted text-zar"
+                            isActive(pathname, item.href) && "bg-foreground text-background hover:bg-foreground"
                           )}
                         />
                       }

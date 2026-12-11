@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next"
-import { Inter, Playfair_Display } from "next/font/google"
+import { Inter, Manrope } from "next/font/google"
 import "../globals.css"
 import { TilProvider } from "@/components/til-provider"
 import { INTRO_HEAD_SCRIPT } from "@/lib/intro-skript"
@@ -13,9 +13,10 @@ const inter = Inter({
   subsets: ["latin", "latin-ext", "cyrillic", "cyrillic-ext"],
 })
 
-const playfair = Playfair_Display({
-  variable: "--font-playfair",
-  subsets: ["latin", "latin-ext", "cyrillic"],
+// Sarlavhalar: Manrope (kirill harflari ham bor)
+const manrope = Manrope({
+  variable: "--font-sarlavha",
+  subsets: ["latin", "latin-ext", "cyrillic", "cyrillic-ext"],
 })
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -38,15 +39,15 @@ export function generateStaticParams() {
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#faf7f0" },
-    { media: "(prefers-color-scheme: dark)", color: "#070f1f" },
+    { media: "(prefers-color-scheme: light)", color: "#fafaf8" },
+    { media: "(prefers-color-scheme: dark)", color: "#0f0f0e" },
   ],
 }
 
 // Sahifa chizilishidan oldin mavzuni qo'yadi (miltillash bo'lmasligi uchun).
-// Standart — qorong'i; foydalanuvchi tanlovi localStorage da saqlanadi.
+// Standart — yorug'; foydalanuvchi tanlovi localStorage da saqlanadi.
 // Qor yog'ishi o'chirilgan bo'lsa (zarlib-qor=off) — html.qor-yoq ham shu yerda qo'yiladi.
-const themeScript = `(function(){try{if(localStorage.getItem("zarlib-qor")==="off")document.documentElement.classList.add("qor-yoq");var t=localStorage.getItem("zarlib-mavzu");document.documentElement.classList.toggle("dark",t!=="light")}catch(e){document.documentElement.classList.add("dark")}})()`
+const themeScript = `(function(){try{if(localStorage.getItem("zarlib-qor")==="off")document.documentElement.classList.add("qor-yoq");var t=localStorage.getItem("zarlib-mavzu");document.documentElement.classList.toggle("dark",t==="dark")}catch(e){}})()`
 
 export default async function RootLayout({ children }: LayoutProps<"/[til]">) {
   const til = await tilOl()
@@ -54,7 +55,7 @@ export default async function RootLayout({ children }: LayoutProps<"/[til]">) {
     <html
       lang={HTML_LANG[til]}
       suppressHydrationWarning
-      className={`${inter.variable} ${playfair.variable} dark h-full antialiased`}
+      className={`${inter.variable} ${manrope.variable} h-full antialiased`}
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
