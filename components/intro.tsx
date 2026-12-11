@@ -72,7 +72,13 @@ export function Intro() {
       clearTimeout(maxTimer)
       box.classList.remove("playing")
       box.classList.add("yakun")
-      setTimeout(videoniToxtat, 900) // so'nish tugagach video resursini bo'shatamiz
+      // Faqat to'xtatamiz: video.load() bilan resursni bo'shatish asosiy oqimni bir lahza band qiladi
+      // (telefonda yozuvlar chiqayotganda qotish bo'lardi) — to'liq tozalash qatlam yopilganda
+      try {
+        video.pause()
+      } catch {
+        /* */
+      }
       setTimeout(() => {
         if (bosqich === "yakun") davom.focus({ preventScroll: true })
       }, kamHarakat ? 0 : 750)
@@ -209,6 +215,7 @@ function zarrachalar(canvas: HTMLCanvasElement, kamHarakat: boolean) {
   let raf = 0
   let oxirgi = 0
   let zlar: Z[] = []
+  let dpr = 1
 
   const yangi = (uchuvchi: boolean, boshidan: boolean): Z => ({
     x: uchuvchi ? w / 2 + (Math.random() - 0.5) * Math.min(w, 260) : Math.random() * w,
@@ -224,7 +231,8 @@ function zarrachalar(canvas: HTMLCanvasElement, kamHarakat: boolean) {
   })
 
   const olcham = () => {
-    const dpr = Math.min(window.devicePixelRatio || 1, 2)
+    // Zarrachalar baribir mayda — telefonda oddiy aniqlik yetadi (iPhone'da 3x canvas juda og'ir)
+    dpr = window.innerWidth < 640 ? 1 : Math.min(window.devicePixelRatio || 1, 1.5)
     w = canvas.clientWidth
     h = canvas.clientHeight
     canvas.width = Math.round(w * dpr)
@@ -246,19 +254,23 @@ function zarrachalar(canvas: HTMLCanvasElement, kamHarakat: boolean) {
       // Yuqoriga ko'tarilgan sari xiralashadi; ba'zilari sekin miltillaydi
       const balandlik = z.uchuvchi ? Math.max(0, Math.min(1, z.y / (h * 0.5))) : 1
       const miltillash = 0.65 + 0.35 * Math.sin(vaqt / 900 + z.faza)
-      ctx.save()
-      ctx.translate(z.x, z.y)
-      ctx.rotate(z.burchak)
+      const cos = Math.cos(z.burchak) * dpr
+      const sin = Math.sin(z.burchak) * dpr
+      ctx.setTransform(cos, sin, -sin, cos, z.x * dpr, z.y * dpr)
       ctx.globalAlpha = z.a * miltillash * balandlik
       ctx.fillStyle = z.uchuvchi ? "#e3c98d" : "#d4a24c"
       ctx.fillRect(-z.s / 2, -z.s / 2, z.s, z.s)
-      ctx.restore()
     }
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0)
+    ctx.globalAlpha = 1
   }
 
+  // Sekin suzish uchun ~30 kadr/s yetadi — telefonda protsessor ikki baravar kam band bo'ladi
+  const kadrOraligi = 1000 / 30
   const kadr = (vaqt: number) => {
     raf = requestAnimationFrame(kadr)
-    const dt = Math.min(0.05, (vaqt - (oxirgi || vaqt)) / 1000)
+    if (oxirgi && vaqt - oxirgi < kadrOraligi - 2) return
+    const dt = Math.min(0.08, (vaqt - (oxirgi || vaqt)) / 1000)
     oxirgi = vaqt
     chiz(dt, vaqt)
   }

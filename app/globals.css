@@ -268,7 +268,7 @@ html.intro-on .zarlib-intro,
   transition: opacity 0.6s ease;
 }
 .zarlib-intro.playing video { opacity: 1; }
-.zarlib-intro.yakun video { opacity: 0; transition-duration: 0.8s; }
+.zarlib-intro.yakun video { opacity: 0; visibility: hidden; transition: opacity 0.8s ease, visibility 0s 0.8s; }
 .zarlib-intro .intro-fon { position: absolute; inset: 0; width: 100%; height: 100%; }
 .zarlib-intro .intro-skip {
   position: absolute;
@@ -336,7 +336,7 @@ html.intro-on .zarlib-intro,
   visibility: hidden;
 }
 .zarlib-intro.yakun .intro-yakun { visibility: visible; }
-.zarlib-intro .intro-yakun > * { opacity: 0; transform: translateY(18px); }
+.zarlib-intro .intro-yakun > * { opacity: 0; transform: translate3d(0, 18px, 0); will-change: opacity, transform; }
 .zarlib-intro.yakun .intro-yakun > * { animation: zarlibIntroChiq 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
 .zarlib-intro.yakun .intro-yakun > :nth-child(1) { animation-delay: 0.15s; }
 .zarlib-intro.yakun .intro-yakun > :nth-child(2) { animation-delay: 0.27s; }
@@ -344,13 +344,20 @@ html.intro-on .zarlib-intro,
 .zarlib-intro.yakun .intro-yakun > :nth-child(4) { animation-delay: 0.51s; }
 .zarlib-intro.yakun .intro-yakun > :nth-child(5) { animation-delay: 0.63s; }
 .zarlib-intro.yakun .intro-yakun > :nth-child(6) { animation-delay: 0.9s; }
-@keyframes zarlibIntroChiq { to { opacity: 1; transform: none; } }
-.zarlib-intro .intro-logo {
-  margin-bottom: 26px;
-  filter: drop-shadow(0 0 22px rgb(212 162 76 / 0.45)) drop-shadow(0 0 60px rgb(212 162 76 / 0.2));
+@keyframes zarlibIntroChiq { to { opacity: 1; transform: translate3d(0, 0, 0); } }
+.zarlib-intro .intro-logo { position: relative; margin-bottom: 26px; }
+.zarlib-intro .intro-logo::before {
+  content: "";
+  position: absolute;
+  inset: -55%;
+  z-index: -1;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgb(212 162 76 / 0.34), rgb(212 162 76 / 0.1) 55%, transparent);
+  pointer-events: none;
 }
-.zarlib-intro.yakun .intro-logo svg { animation: zarlibIntroNafas 4.5s ease-in-out 1s infinite; }
-@keyframes zarlibIntroNafas { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.03); } }
+.zarlib-intro .intro-logo svg { will-change: transform; }
+.zarlib-intro.yakun .intro-logo svg { animation: zarlibIntroNafas 4.5s ease-in-out 1.6s infinite; }
+@keyframes zarlibIntroNafas { 0%, 100% { transform: scale3d(1, 1, 1); } 50% { transform: scale3d(1.03, 1.03, 1); } }
 .zarlib-intro .intro-kicker {
   margin-bottom: 14px;
   font: 600 0.72rem/1.4 var(--font-inter), system-ui, sans-serif;
@@ -390,13 +397,17 @@ html.intro-on .zarlib-intro,
   font: 600 1.05rem/1 var(--font-inter), system-ui, sans-serif;
   box-shadow: 0 0 28px rgb(212 162 76 / 0.35), 0 10px 30px -10px rgb(0 0 0 / 0.6);
   cursor: pointer;
-  transition: transform 0.25s, box-shadow 0.25s, background 0.25s;
+  transition: transform 0.25s, background 0.25s;
   -webkit-tap-highlight-color: transparent;
 }
-.zarlib-intro .intro-davom:hover { transform: scale(1.04); background: #fff; box-shadow: 0 0 40px rgb(212 162 76 / 0.55), 0 12px 34px -10px rgb(0 0 0 / 0.6); }
+@media (hover: hover) {
+  .zarlib-intro .intro-davom:hover { transform: scale(1.04); background: #fff; }
+}
 .zarlib-intro .intro-davom:focus-visible { outline: 2px solid #e3c98d; outline-offset: 4px; }
 .zarlib-intro .intro-davom span { transition: transform 0.25s; }
-.zarlib-intro .intro-davom:hover span { transform: translateX(4px); }
+@media (hover: hover) {
+  .zarlib-intro .intro-davom:hover span { transform: translateX(4px); }
+}
 .zarlib-intro .intro-versiya {
   position: absolute;
   bottom: calc(18px + env(safe-area-inset-bottom, 0px));
