@@ -10,6 +10,7 @@ export type NavItem = {
 export const NAV_ITEMS: NavItem[] = [
   { label: "Bosh sahifa", href: "/" },
   { label: "Katalog", href: "/katalog" },
+  { label: "Javon", href: "/javon" },
   { label: "Mualliflar", href: "/mualliflar", tezOrada: true },
   { label: "Biz haqimizda", href: "/haqimizda" },
 ]

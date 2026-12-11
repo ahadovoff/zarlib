@@ -748,3 +748,92 @@ html.qor-yoq .qor-tugma svg { opacity: 0.45; }
   .chop-manba { break-before: page; }
   a { color: inherit; text-decoration: none; }
 }
+
+/* ---------- Egri 3D javon (components/javon/egri-javon.tsx) ---------- */
+/* Orqa fondagi ulkan harflar: nuqtali (halftone) bo'yoq bilan */
+.javon-harf {
+  position: absolute;
+  z-index: 1;
+  pointer-events: none;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font: 800 min(17vh, 11vw)/1 var(--font-sarlavha), sans-serif;
+  letter-spacing: -0.04em;
+  color: transparent;
+  background:
+    radial-gradient(circle at 50% 50%, rgb(17 17 17 / 0.42) 0 36%, transparent 40%) 0 0 / 3px 3px,
+    linear-gradient(rgb(240 180 76 / 0.22), rgb(240 180 76 / 0.22));
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+.dark .javon-harf {
+  background:
+    radial-gradient(circle at 50% 50%, rgb(242 241 236 / 0.32) 0 36%, transparent 40%) 0 0 / 3px 3px,
+    linear-gradient(rgb(240 180 76 / 0.16), rgb(240 180 76 / 0.16));
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+@media (max-width: 767px) {
+  .javon-harf { font-size: 22vw; opacity: 0.8; }
+}
+
+/* Maxsus kursor: faqat sichqoncha bilan, javon ichida */
+.javon-kursor { display: none; }
+@media (pointer: fine) {
+  .javon { cursor: none; }
+  .javon button, .javon a, .javon [data-chizgich] { cursor: none; }
+  .javon-kursor {
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    width: 0;
+    height: 0;
+    pointer-events: none;
+  }
+  .javon:not(:hover) .javon-kursor { opacity: 0; }
+}
+.javon-kursor-halqa {
+  position: absolute;
+  left: -29px;
+  top: -29px;
+  width: 58px;
+  height: 58px;
+  border: 1.5px solid var(--foreground);
+  border-radius: 50%;
+  transform: scale(1);
+  transition: transform 0.5s cubic-bezier(.2,.8,.2,1), background-color 0.4s, border-color 0.4s;
+}
+.javon-kursor-nuqta {
+  position: absolute;
+  left: -3px;
+  top: -3px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--foreground);
+  transition: transform 0.4s;
+}
+.javon-kursor-yozuv {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform: translate(-50%, -50%) scale(0.6);
+  opacity: 0;
+  color: var(--primary-foreground);
+  font: 600 10px/1 var(--font-inter), sans-serif;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: transform 0.45s cubic-bezier(.2,.8,.2,1), opacity 0.3s;
+}
+.javon-kursor[data-holat="ochish"] .javon-kursor-halqa { transform: scale(1.75); background: var(--primary); border-color: var(--primary); }
+.javon-kursor[data-holat="ochish"] .javon-kursor-nuqta { transform: scale(0); }
+.javon-kursor[data-holat="ochish"] .javon-kursor-yozuv { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+.javon-kursor[data-holat="umurtqa"] .javon-kursor-halqa { transform: scale(0.72); }
+.javon-kursor.tugma .javon-kursor-halqa { transform: scale(0.55); }
+.javon-kursor.tugma .javon-kursor-nuqta { transform: scale(0); }
+@media (prefers-reduced-motion: reduce) {
+  .javon-kursor * { transition: none !important; }
+}
