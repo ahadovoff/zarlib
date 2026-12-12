@@ -3,7 +3,7 @@
 import Link from "next/link"
 import { usePathname } from "next/navigation"
 import { yolTozala } from "@/lib/til"
-import { BookCopy, LayoutDashboard, Users } from "lucide-react"
+import { BookCopy, LayoutDashboard, MessageSquare, Users } from "lucide-react"
 
 import { cn } from "@/lib/utils"
 
@@ -11,6 +11,7 @@ const ITEMS = [
   { href: "/admin", label: "Boshqaruv", icon: LayoutDashboard, exact: true },
   { href: "/admin/kitoblar", label: "Kitoblar", icon: BookCopy },
   { href: "/admin/foydalanuvchilar", label: "Foydalanuvchilar", icon: Users },
+  { href: "/admin/sharhlar", label: "Sharhlar", icon: MessageSquare },
 ]
 
 export function AdminNavActive() {

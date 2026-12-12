@@ -480,4 +480,7 @@ export const RU: Record<string, string> = {
   "Qurilmangizda o'zbekcha ovoz yo'q — yaqin tildagi ovoz ishlatilmoqda.": "На устройстве нет узбекского голоса — используется голос близкого языка.",
   "Bu brauzer ovozli o'qishni qo'llamaydi.": "Этот браузер не поддерживает чтение вслух.",
   "“{q}” ni kitoblar matnidan qidirish": "Искать «{q}» в текстах книг",
+  "Parolni ko'rsatish": "Показать пароль",
+  "Parolni yashirish": "Скрыть пароль",
+  "Hisobingiz bloklangan. Savollar bo'lsa, sayt ma'muriyatiga yozing.": "Ваш аккаунт заблокирован. По вопросам напишите администрации сайта.",
 }

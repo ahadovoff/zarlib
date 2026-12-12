@@ -87,10 +87,7 @@ export async function createUser(name: string, email: string, password: string):
 let dummyHash: Promise<string> | undefined
 
 export async function checkPassword(email: string, password: string): Promise<User | null> {
-  const row = await qator<User & { password_hash: string }>(
-    "SELECT id, name, email, password_hash FROM users WHERE email = ?",
-    [email]
-  )
+  const row = await qator<User & { password_hash: string }>("SELECT id, name, email, password_hash FROM users WHERE email = ?", [email])
   if (!row) {
     dummyHash ??= hash("kutubxona-dummy-password", BCRYPT_ROUNDS)
     await compare(password, await dummyHash)
@@ -180,11 +177,7 @@ export async function createSession(userId: number) {
   const token = newToken()
   const now = Date.now()
   await bajar("DELETE FROM sessions WHERE expires_at < ?", [now])
-  await bajar("INSERT INTO sessions (token_hash, user_id, expires_at) VALUES (?, ?, ?)", [
-    sha256(token),
-    userId,
-    now + SESSION_TTL_MS,
-  ])
+  await bajar("INSERT INTO sessions (token_hash, user_id, expires_at) VALUES (?, ?, ?)", [sha256(token), userId, now + SESSION_TTL_MS])
   await bajar("UPDATE users SET last_login_at = ? WHERE id = ?", [now, userId])
   return token
 }
@@ -192,10 +185,24 @@ export async function createSession(userId: number) {
 export async function getSessionUser(token: string | undefined): Promise<User | null> {
   if (!token) return null
   const row = await qator<User>(
-    "SELECT u.id, u.name, u.email FROM sessions s JOIN users u ON u.id = s.user_id WHERE s.token_hash = ? AND s.expires_at > ?",
+    "SELECT u.id, u.name, u.email FROM sessions s JOIN users u ON u.id = s.user_id WHERE s.token_hash = ? AND s.expires_at > ? AND u.blocked_at IS NULL",
     [sha256(token), Date.now()]
   )
   return row ?? null
+}
+
+/** Admin bloklagan foydalanuvchimi */
+export async function isBlocked(userId: number): Promise<boolean> {
+  return Boolean(await qator("SELECT 1 AS bor FROM users WHERE id = ? AND blocked_at IS NOT NULL", [userId]))
+}
+
+/** Bloklash yoki blokdan chiqarish. Bloklanganda barcha sessiyalari va kirish kodlari o'chiriladi. */
+export async function setBlocked(userId: number, blocked: boolean) {
+  await bajar("UPDATE users SET blocked_at = ? WHERE id = ?", [blocked ? Date.now() : null, userId])
+  if (blocked) {
+    await bajar("DELETE FROM sessions WHERE user_id = ?", [userId])
+    await bajar("DELETE FROM login_codes WHERE user_id = ?", [userId])
+  }
 }
 
 export async function deleteSession(token: string | undefined) {

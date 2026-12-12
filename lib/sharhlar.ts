@@ -21,7 +21,7 @@ export async function getSharhlar(bookId: string, limit = 50): Promise<Sharh[]> 
   const rows = await qatorlar<Qator>(
     `SELECT s.user_id, u.name, s.baho, s.matn, s.updated_at
        FROM sharhlar s JOIN users u ON u.id = s.user_id
-      WHERE s.book_id = ?
+      WHERE s.book_id = ? AND u.blocked_at IS NULL
       ORDER BY (s.matn IS NULL OR s.matn = '') ASC, s.updated_at DESC
       LIMIT ?`,
     [bookId, limit]
@@ -41,9 +41,10 @@ function ismQisqa(name: string): string {
 }
 
 export async function getSharhStat(bookId: string): Promise<SharhStat> {
-  const rows = await qatorlar<{ baho: number; n: number }>("SELECT baho, COUNT(*) AS n FROM sharhlar WHERE book_id = ? GROUP BY baho", [
-    bookId,
-  ])
+  const rows = await qatorlar<{ baho: number; n: number }>(
+    "SELECT s.baho, COUNT(*) AS n FROM sharhlar s JOIN users u ON u.id = s.user_id WHERE s.book_id = ? AND u.blocked_at IS NULL GROUP BY s.baho",
+    [bookId]
+  )
   const taqsimot = [0, 0, 0, 0, 0]
   for (const r of rows) taqsimot[Number(r.baho) - 1] = Number(r.n)
   const soni = taqsimot.reduce((a, b) => a + b, 0)
@@ -81,4 +82,45 @@ export function sharhMatniniTozala(matn: unknown): string | null {
     .replace(/\n{3,}/g, "\n\n")
     .trim()
   return t ? t.slice(0, SHARH_MAX) : null
+}
+
+export type AdminSharh = {
+  userId: number
+  ism: string
+  email: string
+  bloklangan: boolean
+  bookId: string
+  baho: number
+  matn: string | null
+  sana: number
+}
+
+/** Admin uchun: barcha kitoblardagi baho va sharhlar (eng yangisi birinchi) */
+export async function barchaSharhlar(limit = 500): Promise<AdminSharh[]> {
+  const rows = await qatorlar<{
+    user_id: number
+    name: string
+    email: string
+    blocked_at: number | null
+    book_id: string
+    baho: number
+    matn: string | null
+    updated_at: number
+  }>(
+    `SELECT s.user_id, u.name, u.email, u.blocked_at, s.book_id, s.baho, s.matn, s.updated_at
+       FROM sharhlar s JOIN users u ON u.id = s.user_id
+      ORDER BY s.updated_at DESC
+      LIMIT ?`,
+    [limit]
+  )
+  return rows.map((r) => ({
+    userId: Number(r.user_id),
+    ism: String(r.name),
+    email: String(r.email),
+    bloklangan: r.blocked_at !== null,
+    bookId: String(r.book_id),
+    baho: Number(r.baho),
+    matn: r.matn ? String(r.matn) : null,
+    sana: Number(r.updated_at),
+  }))
 }

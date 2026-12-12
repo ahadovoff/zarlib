@@ -20,7 +20,7 @@ export async function boshqaruvStatistikasi() {
 
   // "O'qilayotgan": o'qish oynasida joyi saqlangan yoki "O'qilmoqda" deb belgilagan foydalanuvchilar
   const top = await qatorlar<{ id: string; nomi: string; muallif: string; muqova: string | null; rang: string | null; oquvchilar: number }>(
-      `SELECT k.id, k.nomi, k.muallif, k.muqova, k.rang, COUNT(*) AS oquvchilar
+    `SELECT k.id, k.nomi, k.muallif, k.muqova, k.rang, COUNT(*) AS oquvchilar
          FROM (SELECT user_id, book_id FROM reading_progress
                UNION
                SELECT user_id, book_id FROM saved_books WHERE status = 'oqilmoqda') o
@@ -28,7 +28,7 @@ export async function boshqaruvStatistikasi() {
         GROUP BY k.id
         ORDER BY oquvchilar DESC, k.nomi
         LIMIT 5`
-    )
+  )
 
   return {
     kitoblar: { jami: kitob.jami, matn: kitob.matn ?? 0, mavjud: kitob.mavjud ?? 0 },
@@ -57,15 +57,20 @@ export type AdminFoydalanuvchi = {
   email: string
   createdAt: number
   lastLoginAt: number | null
+  blockedAt: number | null
   saqlagan: number
+  oqilgan: number
+  sharhlar: number
 }
 
 export async function foydalanuvchilar(): Promise<AdminFoydalanuvchi[]> {
   // Faqat kerakli ustunlar — password_hash va login_codes bu yerda yo'q
   return qatorlar<AdminFoydalanuvchi>(
-      `SELECT u.id, u.name, u.email, u.created_at AS createdAt, u.last_login_at AS lastLoginAt,
-              (SELECT COUNT(*) FROM saved_books s WHERE s.user_id = u.id) AS saqlagan
+    `SELECT u.id, u.name, u.email, u.created_at AS createdAt, u.last_login_at AS lastLoginAt, u.blocked_at AS blockedAt,
+              (SELECT COUNT(*) FROM saved_books s WHERE s.user_id = u.id) AS saqlagan,
+              (SELECT COUNT(*) FROM saved_books s WHERE s.user_id = u.id AND s.status = 'oqildi') AS oqilgan,
+              (SELECT COUNT(*) FROM sharhlar h WHERE h.user_id = u.id) AS sharhlar
          FROM users u
         ORDER BY u.created_at DESC`
-    )
+  )
 }

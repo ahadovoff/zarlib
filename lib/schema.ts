@@ -134,7 +134,10 @@ CREATE TABLE IF NOT EXISTS rate_limits (
 ]
 
 /** Eski bazalar uchun qo'shimcha ustunlar: [jadval, ustun, ta'rif] */
-export const QOSHIMCHA_USTUNLAR: [string, string, string][] = [["users", "last_login_at", "INTEGER"]]
+export const QOSHIMCHA_USTUNLAR: [string, string, string][] = [
+  ["users", "last_login_at", "INTEGER"],
+  ["users", "blocked_at", "INTEGER"], // admin bloklagan payt; NULL — bloklanmagan
+]
 
 /** Sxemani yaratadi/tekshiradi (takror ishga tushsa xavfsiz) */
 export async function sxemaniTayyorla(c: Client) {

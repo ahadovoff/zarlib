@@ -11,6 +11,7 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card"
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
+import { ParolInput } from "@/components/ui/parol-input"
 import { checkNewPassword, isValidEmail, type PasswordErrors } from "@/lib/register-rules"
 
 type Step = "email" | "code" | "password" | "done"
@@ -177,9 +178,8 @@ export function ResetForm() {
         <CardDescription className="text-[15px] text-foreground/75">
           {step === "code" ? (
             <>
-              {t("Agar")}{" "}
-              <span className="font-medium break-all text-foreground">{email}</span>
-              {" "}{t("ro'yxatda bo'lsa, unga 6 xonali kod yubordik. Kod 10 daqiqa amal qiladi.")}
+              {t("Agar")} <span className="font-medium break-all text-foreground">{email}</span>{" "}
+              {t("ro'yxatda bo'lsa, unga 6 xonali kod yubordik. Kod 10 daqiqa amal qiladi.")}
             </>
           ) : (
             t(heading.description)
@@ -302,10 +302,9 @@ export function ResetForm() {
               return (
                 <div key={f.name} className="grid gap-1.5">
                   <Label htmlFor={`reset-${f.name}`}>{t(f.label)}</Label>
-                  <Input
+                  <ParolInput
                     id={`reset-${f.name}`}
                     name={f.name}
-                    type="password"
                     autoComplete="new-password"
                     autoFocus={i === 0}
                     disabled={pending}
@@ -340,9 +339,7 @@ export function ResetForm() {
 
         {step === "done" && (
           <div className="grid gap-4">
-            <p className="text-[13px] leading-5 text-muted-foreground">
-              {t("Xavfsizlik uchun barcha qurilmalardagi kirishlar yopildi.")}
-            </p>
+            <p className="text-[13px] leading-5 text-muted-foreground">{t("Xavfsizlik uchun barcha qurilmalardagi kirishlar yopildi.")}</p>
             <Link
               href={`/kirish?email=${encodeURIComponent(doneEmail)}`}
               className="inline-flex h-12 items-center justify-center rounded-xl bg-primary text-[15px] font-semibold text-primary-foreground transition-colors hover:bg-primary/90"

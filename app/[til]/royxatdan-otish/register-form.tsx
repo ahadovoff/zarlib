@@ -11,6 +11,7 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card"
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
+import { ParolInput } from "@/components/ui/parol-input"
 import { checkRegisterAll, type RegisterErrors, type RegisterField } from "@/lib/register-rules"
 
 const FIELDS: { name: RegisterField; label: string; type: string; autoComplete: string; hint?: string }[] = [
@@ -92,7 +93,8 @@ export function RegisterForm() {
             return (
               <div key={f.name} className="grid gap-1.5">
                 <Label htmlFor={`register-${f.name}`}>{t(f.label)}</Label>
-                <Input
+                <MaydonInput
+                  parol={f.type === "password"}
                   id={`register-${f.name}`}
                   name={f.name}
                   type={f.type}
@@ -143,4 +145,9 @@ export function RegisterForm() {
       </CardFooter>
     </Card>
   )
+}
+
+/** Oddiy maydon yoki ko'z tugmali parol maydoni */
+function MaydonInput({ parol, type, ...props }: React.ComponentProps<typeof Input> & { parol: boolean }) {
+  return parol ? <ParolInput {...props} /> : <Input type={type} {...props} />
 }
