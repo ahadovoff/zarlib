@@ -113,6 +113,24 @@ CREATE TABLE IF NOT EXISTS rate_limits (
       since      INTEGER NOT NULL,              -- oyna boshlangan payt (ms)
       last       INTEGER NOT NULL               -- oxirgi urinish (ms)
     )`,
+  `-- Kitobga baho (1..5) va ixtiyoriy sharh. Har foydalanuvchi har kitobga bitta yozuv qoldiradi.
+    CREATE TABLE IF NOT EXISTS sharhlar (
+      user_id    INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+      book_id    TEXT    NOT NULL,
+      baho       INTEGER NOT NULL CHECK (baho BETWEEN 1 AND 5),
+      matn       TEXT,                          -- bo'sh bo'lishi mumkin (faqat baho)
+      created_at INTEGER NOT NULL,
+      updated_at INTEGER NOT NULL,
+      PRIMARY KEY (user_id, book_id)
+    )`,
+  `CREATE INDEX IF NOT EXISTS sharhlar_kitob ON sharhlar(book_id, updated_at)`,
+  `-- Yillik o'qish maqsadi: "bu yil nechta kitob o'qiyman"
+    CREATE TABLE IF NOT EXISTS oqish_maqsad (
+      user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+      yil     INTEGER NOT NULL,
+      maqsad  INTEGER NOT NULL CHECK (maqsad BETWEEN 1 AND 500),
+      PRIMARY KEY (user_id, yil)
+    )`,
 ]
 
 /** Eski bazalar uchun qo'shimcha ustunlar: [jadval, ustun, ta'rif] */

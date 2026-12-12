@@ -837,3 +837,11 @@ html.qor-yoq .qor-tugma svg { opacity: 0.45; }
 @media (prefers-reduced-motion: reduce) {
   .javon-kursor * { transition: none !important; }
 }
+
+/* Ovozli o'qish: hozir o'qilayotgan xatboshi */
+.oqish-matn .ovoz-joriy {
+  background: var(--r-accent-soft);
+  border-radius: 0.35rem;
+  box-shadow: 0 0 0 0.35em var(--r-accent-soft);
+  transition: background-color 0.3s;
+}

@@ -20,6 +20,7 @@ import { BookCover } from "@/components/book-cover"
 import { BookRow } from "@/components/book-row"
 import { LibraryButton } from "@/components/library-button"
 import { ReadButton } from "@/components/read-button"
+import { Sharhlar } from "@/components/sharhlar"
 import { YuklabOlish } from "@/components/yuklab-olish"
 import { Badge } from "@/components/ui/badge"
 import { Separator } from "@/components/ui/separator"
@@ -214,6 +215,8 @@ async function KitobContent({ params }: { params: PageProps<"/[til]/kitob/[id]">
           </div>
         </div>
       </article>
+
+      <Sharhlar bookId={book.id} />
 
       <BookRow
         title={t("Shu muallifning boshqa kitoblari")}

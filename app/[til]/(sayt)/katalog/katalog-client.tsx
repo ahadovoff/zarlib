@@ -1,8 +1,9 @@
 "use client"
 
 import { useEffect, useMemo, useState } from "react"
+import Link from "next/link"
 import { useSearchParams } from "next/navigation"
-import { SearchX, Search, X } from "lucide-react"
+import { SearchX, Search, TextSearch, X } from "lucide-react"
 
 import { BookCard } from "@/components/book-card"
 import { useT, useTil } from "@/components/til-provider"
@@ -169,8 +170,13 @@ export function KatalogClient({
         </div>
 
         <div className="flex min-h-8 items-center justify-between gap-2 text-sm text-muted-foreground">
-          <p aria-live="polite">
+          <p aria-live="polite" className="flex flex-wrap items-center gap-x-3 gap-y-1">
             {t("{n} ta kitob topildi", { n: natija.length })}
+            {query.trim().length >= 3 && (
+              <Link href={`/qidiruv?q=${encodeURIComponent(query.trim())}`} className="inline-flex items-center gap-1 text-zar hover:underline">
+                <TextSearch className="size-3.5" /> {t("“{q}” ni kitoblar matnidan qidirish", { q: query.trim() })}
+              </Link>
+            )}
           </p>
           {filtrBor && (
             <Button variant="ghost" size="sm" onClick={tozalash}>

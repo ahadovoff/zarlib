@@ -9,12 +9,14 @@ import { buttonVariants } from "@/components/ui/button"
 import { Skeleton } from "@/components/ui/skeleton"
 import { getAllBooks, toSummary, type BookSummary } from "@/lib/kitoblar-til"
 import { getSavedList } from "@/lib/library"
+import { buYilOqilgan, getMaqsad, joriyYil } from "@/lib/maqsad"
 import { getProgressMap } from "@/lib/progress"
 import { SAVED_STATUSES, STATUS_LABEL, type SavedStatus } from "@/lib/library-shared"
 import { getCurrentUser } from "@/lib/session"
 import { tOl } from "@/lib/til/server"
 
 import { LibraryTabs } from "./library-tabs"
+import { MaqsadKarta } from "./maqsad-karta"
 
 export async function generateMetadata(): Promise<Metadata> {
   return { title: (await tOl())("Mening kutubxonam"), robots: { index: false } }
@@ -36,7 +38,13 @@ async function Library() {
   if (!user) redirect("/kirish?keyin=/mening-kutubxonam")
   const t = await tOl()
 
-  const [rows, progress] = await Promise.all([getSavedList(user.id), getProgressMap(user.id)])
+  const { yil, boshi } = joriyYil()
+  const [rows, progress, maqsad, oqilganBuYil] = await Promise.all([
+    getSavedList(user.id),
+    getProgressMap(user.id),
+    getMaqsad(user.id, yil),
+    buYilOqilgan(user.id, boshi),
+  ])
   const byStatus: Record<SavedStatus, BookSummary[]> = { oqilmoqda: [], oqildi: [], rejada: [] }
   const byId = new Map((await getAllBooks()).map((b) => [b.id, b]))
   for (const row of rows) {
@@ -57,6 +65,8 @@ async function Library() {
         <Stat icon={<BookCheck />} label={t("O'qilgan")} value={byStatus.oqildi.length} />
         <Stat icon={<BookOpen />} label={t("O'qilmoqda")} value={byStatus.oqilmoqda.length} />
       </dl>
+
+      <MaqsadKarta yil={yil} oqilgan={oqilganBuYil} boshlangich={maqsad} />
 
       {jami === 0 ? (
         <EmptyState />

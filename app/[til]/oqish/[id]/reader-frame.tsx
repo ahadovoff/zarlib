@@ -31,6 +31,7 @@ import {
   type Tema,
 } from "@/lib/reader-settings"
 
+import { OvozliOqish } from "./ovozli-oqish"
 import { ReaderProvider, useReader } from "./reader-context"
 
 type FrameProps = {
@@ -114,6 +115,7 @@ function Frame({ book, mundarija, children }: FrameProps) {
               {bob > 0 && ` · ${t("{n}-bob", { n: `${bob}/${jami}` })}`}
             </p>
           </div>
+          <OvozliOqish bookId={book.id} />
           <TopButton label={t("Mundarija")} onClick={() => setTocOpen(true)}>
             <List className="size-5" />
           </TopButton>

@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import Link from "next/link"
 import { Suspense } from "react"
 
 import { Skeleton } from "@/components/ui/skeleton"
@@ -25,7 +26,10 @@ export default async function KatalogPage() {
       <header className="flex flex-col gap-2">
         <h1 className="font-heading text-3xl font-bold sm:text-4xl">{t("Katalog")}</h1>
         <p className="text-muted-foreground">
-          {t("Kutubxonadagi barcha {n} ta asar — nomi yoki muallifi bo'yicha qidiring.", { n: books.length })}
+          {t("Kutubxonadagi barcha {n} ta asar — nomi yoki muallifi bo'yicha qidiring.", { n: books.length })}{" "}
+          <Link href="/qidiruv" className="text-zar hover:underline">
+            {t("Kitoblar matnidan qidirish")} →
+          </Link>
         </p>
       </header>
 
