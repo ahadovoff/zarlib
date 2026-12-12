@@ -6,6 +6,7 @@ import { Suspense } from "react"
 import { Menu } from "lucide-react"
 
 import { Logo } from "@/components/logo"
+import { MurojaatMenu } from "@/components/murojaat-menu"
 import { isActive, NAV_ITEMS } from "@/components/site-nav"
 import { Girlyanda } from "@/components/qish/girlyanda"
 import { QorTugma } from "@/components/qish/qor-tugma"
@@ -84,6 +85,7 @@ function SiteHeaderView({ pathname }: { pathname: string | null }) {
           <TilTanlash />
           <QorTugma />
           <ThemeToggle />
+          <MurojaatMenu />
           <Suspense fallback={<span className="ml-1 size-8 rounded-full bg-muted" />}>
             <DesktopUserMenu />
           </Suspense>
@@ -94,6 +96,7 @@ function SiteHeaderView({ pathname }: { pathname: string | null }) {
           <TilTanlash className="px-1.5" />
           <QorTugma />
           <ThemeToggle />
+          <MurojaatMenu />
           <Sheet>
             <SheetTrigger render={<Button variant="ghost" size="icon" aria-label={t("Menyuni ochish")} />}>
               <Menu />
