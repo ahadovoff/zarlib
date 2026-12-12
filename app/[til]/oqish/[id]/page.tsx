@@ -75,6 +75,9 @@ async function Chapter({
   const jami = info.boblar.length
   const parsed = Number.parseInt(raw ?? "", 10)
   const raqam = Number.isInteger(parsed) ? Math.min(jami, Math.max(1, parsed)) : 1
+  // ?blok= — xatcho'p yoki iqtibosdan kelinganda shu xatboshiga aylantiriladi
+  const blokRaw = Number.parseInt((Array.isArray(sp.blok) ? sp.blok[0] : sp.blok) ?? "", 10)
+  const blok = Number.isInteger(blokRaw) && blokRaw >= 0 ? blokRaw : undefined
   const asl = await getBob(book.id, raqam)
   if (!asl) notFound()
   const til = await tilOl()
@@ -96,7 +99,7 @@ async function Chapter({
 
   return (
     <>
-      <ChapterTracker bookId={book.id} bob={raqam} jami={jami} ulushlar={info.ulushlar} explicit={raw !== undefined} />
+      <ChapterTracker bookId={book.id} bob={raqam} jami={jami} ulushlar={info.ulushlar} explicit={raw !== undefined} blok={blok} />
       {/* AI: matndan parcha belgilansa "Tushuntir" tugmasi (kalit bo'lmasa ko'rinmaydi) */}
       <Tushuntir bookId={book.id} bob={raqam} />
 
@@ -111,7 +114,7 @@ async function Chapter({
           />
 
           {bob.bloklar.map((b, i) => (
-            <p key={i} className={`blok-${b.t}`} dangerouslySetInnerHTML={{ __html: b.html }} />
+            <p key={i} data-blok={i} className={`blok-${b.t}`} dangerouslySetInnerHTML={{ __html: b.html }} />
           ))}
 
           {bob.izohlar.length > 0 && (

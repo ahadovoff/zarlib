@@ -5,6 +5,7 @@ import { Suspense } from "react"
 import { BookCheck, BookMarked, BookOpen, LibraryBig } from "lucide-react"
 
 import { BookCard } from "@/components/book-card"
+import { SizUchun } from "@/components/siz-uchun"
 import { buttonVariants } from "@/components/ui/button"
 import { Skeleton } from "@/components/ui/skeleton"
 import { getAllBooks, toSummary, type BookSummary } from "@/lib/kitoblar-til"
@@ -15,6 +16,7 @@ import { SAVED_STATUSES, STATUS_LABEL, type SavedStatus } from "@/lib/library-sh
 import { getCurrentUser } from "@/lib/session"
 import { tOl } from "@/lib/til/server"
 
+import { MeningBelgilarim } from "./belgilarim"
 import { LibraryTabs } from "./library-tabs"
 import { MaqsadKarta } from "./maqsad-karta"
 
@@ -93,6 +95,14 @@ async function Library() {
           }))}
         />
       )}
+
+      <Suspense fallback={null}>
+        <MeningBelgilarim userId={user.id} />
+      </Suspense>
+
+      <Suspense fallback={null}>
+        <SizUchun />
+      </Suspense>
     </>
   )
 }

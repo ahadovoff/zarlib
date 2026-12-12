@@ -1,7 +1,6 @@
 // AI uchun kontekst (faqat serverda): katalog ro'yxati, tizim ko'rsatmalari va kitob matnidan
 // savolga mos bo'laklarni tanlash (oddiy kalit so'z qidiruvi).
 
-
 import type { Book } from "@/lib/kitob-turlari"
 import { yilMatni } from "@/lib/kitob-utils"
 import { getFullMatn, matnVersiyasi } from "@/lib/matn"
@@ -19,17 +18,14 @@ export function katalogMatni(books: Book[]): string {
     .join("\n")
 }
 
-export function yordamchiTizimi(o: {
-  katalog: string
-  ism?: string
-  oqilgan: string[]
-  oqilmoqda: string[]
-}): string {
+export function yordamchiTizimi(o: { katalog: string; ism?: string; oqilgan: string[]; oqilmoqda: string[] }): string {
   const shaxsiy: string[] = []
   if (o.ism) shaxsiy.push(`Foydalanuvchining ismi: ${o.ism}.`)
   if (o.oqilgan.length) shaxsiy.push(`Foydalanuvchi allaqachon O'QIGAN kitoblar (ularni qayta tavsiya qilma): ${o.oqilgan.join(", ")}.`)
   if (o.oqilmoqda.length)
-    shaxsiy.push(`Foydalanuvchi hozir O'QIYOTGAN kitoblar (yangi tavsiya sifatida taklif qilma, lekin ular haqida gaplashish mumkin): ${o.oqilmoqda.join(", ")}.`)
+    shaxsiy.push(
+      `Foydalanuvchi hozir O'QIYOTGAN kitoblar (yangi tavsiya sifatida taklif qilma, lekin ular haqida gaplashish mumkin): ${o.oqilmoqda.join(", ")}.`
+    )
 
   return `Sen — ZARLIB kutubxonachisisan. ZARLIB — o'zbek adabiyoti onlayn kutubxonasi. Vazifang — foydalanuvchiga kitob tanlashda yordam berish.
 
@@ -76,7 +72,9 @@ export async function kitobBolaklari(id: string): Promise<{ bolaklar: Bolak[]; j
       joriy = ""
     }
     for (const blok of bob.bloklar) {
-      const t = htmlToText(blok.x).replace(/[ \t]+/g, " ").trim()
+      const t = htmlToText(blok.x)
+        .replace(/[ \t]+/g, " ")
+        .trim()
       if (!t) continue
       // Juda uzun xatboshini gaplar bo'yicha bo'lamiz
       const qismlar = t.length > BOLAK_HAJMI ? (t.match(/[^.!?…]+[.!?…]*\s*/g) ?? [t]) : [t]
@@ -192,8 +190,7 @@ export function kitobMalumoti(b: Book): string {
 const SAVOL_KORSATMASI: Record<SavolTuri, string> = {
   mazmun:
     "Asarning qisqacha mazmunini yoz (6–10 gap). Parchalar butun kitobdan teng oraliqda olingan — ular asosida umumiy syujetni tikla, lekin parchalarda yo'q voqealarni qo'shma.",
-  qahramonlar:
-    "Asardagi asosiy qahramonlarni sanab ber (ro'yxat, har biriga bir-ikki gap). Faqat parchalarda uchragan qahramonlarni yoz.",
+  qahramonlar: "Asardagi asosiy qahramonlarni sanab ber (ro'yxat, har biriga bir-ikki gap). Faqat parchalarda uchragan qahramonlarni yoz.",
   "nima-haqida": "Asar nima haqida ekanini, asosiy mavzusi va g'oyasini 4–6 gapda tushuntir.",
   muallif:
     "Muallif haqida gapir. Faqat KITOB MA'LUMOTI va matn parchalaridagi ma'lumotlarga tayan; ularda yo'q faktlarni (sanalar, asarlar) qo'shma.",
@@ -242,4 +239,77 @@ Natijani FAQAT JSON obyekt sifatida qaytar, boshqa hech narsa yozma:
 - "tavsif": 2–3 xatboshi (xatboshilar orasida bo'sh qator — "\\n\\n"), 600–1500 belgi: asar mavzusi, asosiy qahramonlar yoki g'oyasi, muallif va davr haqida qisqa (faqat berilgan ma'lumot asosida).
 - O'zbek tilida, lotin yozuvida (oʻ, gʻ o'rniga o' va g' ishlatsa ham bo'ladi). Xolis, kitobxonni qiziqtiradigan uslubda; oxirini (yakunini) oshkor qilma.
 - Matnda yo'q faktlarni o'ylab topma. HTML yoki markdown ishlatma.`
+}
+
+/* ---------- O'qish oynasida: bob bo'yicha suhbat ---------- */
+
+export type BobTuri = "mazmun" | "qahramonlar" | "voqealar" | "sozlar" | "erkin"
+
+/** Bob shundan qisqa bo'lsa, butunligicha beriladi */
+const BOB_BUTUN = 24_000
+const BOB_BUDJET = 20_000
+
+/**
+ * Bob matnidan kontekst. Qisqa bob — butunligicha; tahlil savollari — bob bo'ylab teng oraliqda;
+ * erkin savol — kalit so'zlar bo'yicha (bobning boshi bilan birga).
+ */
+export async function bobKonteksti(
+  id: string,
+  bob: number,
+  savol: string,
+  turi: BobTuri
+): Promise<{ matn: string; toliq: boolean } | null> {
+  const ind = await kitobBolaklari(id)
+  if (!ind) return null
+  const bobniki = ind.bolaklar.filter((b) => b.bob === bob)
+  if (bobniki.length === 0) return null
+  const jami = bobniki.reduce((n, b) => n + b.matn.length, 0)
+  const qosh = (bl: Bolak[]) => bl.map((b) => b.matn).join("\n\n")
+  if (jami <= BOB_BUTUN) return { matn: qosh(bobniki), toliq: true }
+  if (turi !== "erkin") return { matn: qosh(tengOraliqda(bobniki, BOB_BUDJET)), toliq: false }
+  const mos = moslarini(bobniki, savol, BOB_BUDJET - 3000)
+  const tanlangan = [...new Set([bobniki[0], ...(mos.length ? mos : tengOraliqda(bobniki, BOB_BUDJET - 3000))])].sort(
+    (a, b) => a.tartib - b.tartib
+  )
+  return { matn: qosh(tanlangan), toliq: false }
+}
+
+const BOB_VAZIFA: Record<BobTuri, string> = {
+  mazmun: "Shu bobning qisqacha mazmunini yoz: 5–8 gapda, voqealar tartibida.",
+  qahramonlar:
+    "Shu bobda ishtirok etgan qahramonlarni tahlil qil. Har biri uchun: kim ekani, xarakteri (matndagi xatti-harakati va gaplariga tayanib), bu bobdagi o'rni. Qahramonlar o'rtasidagi munosabatni ham qisqa ayt. Ro'yxat ko'rinishida yoz.",
+  voqealar:
+    "Shu bobdagi asosiy voqealarni ketma-ket tahlil qil: nima sodir bo'ldi, sababi va oqibati, nega muhim. Oxirida bu bobning asar syujetidagi o'rnini 1–2 gapda ayt.",
+  sozlar:
+    "Shu bobdan o'quvchiga qiyin bo'lishi mumkin bo'lgan 6–12 ta eski, arabcha-forscha, sheva yoki murakkab so'z va iborani tanla. Har biri uchun: **so'z** — qisqa ma'nosi (bilsang, kelib chiqishi) va matndagi ma'nosi. Faqat matnda haqiqatan uchragan so'zlarni ol.",
+  erkin: "Foydalanuvchining savoliga javob ber.",
+}
+
+export function bobSuhbatTizimi(o: {
+  book: Book
+  bob: number
+  sarlavha: string
+  jami: number
+  matn: string
+  toliq: boolean
+  turi: BobTuri
+}): string {
+  const { book } = o
+  const asl = book.matnTili === "ru" ? "rus" : book.matnTili === "en" ? "ingliz" : null
+  return `Sen — ZARLIB kutubxonasining adabiy suhbatdoshisan. Foydalanuvchi "${book.nomi}" (${book.muallif}, ${yilMatni(book.yil)}) asarini o'qiyapti va hozir ${o.bob}-bob ("${o.sarlavha}", jami ${o.jami} bob) ustida sen bilan suhbatlashyapti.
+
+QOIDALAR:
+1. Javobni avvalo quyidagi BOB MATNIga asosla. Asar haqidagi umumiy bilimingdan ham foydalanishing mumkin, lekin matnda yo'q narsani "matnda shunday deyilgan" deb ko'rsatma va o'ylab topma. Ishonching komil bo'lmasa, ochiq ayt.
+2. Foydalanuvchi so'ramaguncha keyingi boblardagi voqealarni va asar yakunini oshkor qilma.
+3. Matndan qisqa iqtibos keltirsang, «...» ichida yoz.${asl ? `\n4. Bob matni asl ${asl} tilida. Iqtiboslarni asl tilda keltirib, ma'nosini javob tilida tushuntir.` : ""}
+${asl ? "5" : "4"}. Odatda o'zbek tilida, lotin yozuvida yoz (foydalanuvchi boshqa tilda yozsa — o'sha tilda). Aniq va tushunarli yoz: jadval ishlatma; kerak bo'lsa ro'yxat ("- ") va **qalin**.
+${asl ? "6" : "5"}. Savol asar yoki adabiyotga aloqasiz bo'lsa, bir gapda javob berib, suhbatni shu bobga qaytar.
+
+VAZIFA: ${BOB_VAZIFA[o.turi]}
+
+KITOB MA'LUMOTI:
+${kitobMalumoti(book)}
+
+BOB MATNI${o.toliq ? "" : " (bob uzun — tanlangan parchalar)"}:
+${o.matn}`
 }

@@ -133,6 +133,18 @@ CREATE TABLE IF NOT EXISTS rate_limits (
     )`,
   `-- Kod bilan qo'shilgan kitoblar (lib/jahon-kitoblar.ts): bir marta qo'shiladi, admin o'chirsa qaytmaydi
     CREATE TABLE IF NOT EXISTS kitob_urug (id TEXT PRIMARY KEY)`,
+  `-- Xatcho'plar va iqtiboslar: o'qish oynasida belgilangan joy (bob + xatboshi) yoki saqlangan parcha
+    CREATE TABLE IF NOT EXISTS belgilar (
+      id         INTEGER PRIMARY KEY,
+      user_id    INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+      book_id    TEXT    NOT NULL,
+      tur        TEXT    NOT NULL CHECK (tur IN ('xatchop', 'iqtibos')),
+      bob        INTEGER NOT NULL CHECK (bob >= 1),
+      blok       INTEGER NOT NULL DEFAULT 0,    -- bob ichidagi xatboshi tartibi (0 dan)
+      matn       TEXT    NOT NULL,              -- iqtibos matni yoki xatcho'p joyidagi parcha
+      created_at INTEGER NOT NULL
+    )`,
+  `CREATE INDEX IF NOT EXISTS belgilar_user_kitob ON belgilar(user_id, book_id, created_at)`,
 ]
 
 /** Eski bazalar uchun qo'shimcha ustunlar: [jadval, ustun, ta'rif] */

@@ -31,6 +31,8 @@ import {
   type Tema,
 } from "@/lib/reader-settings"
 
+import { BelgilarPanel } from "./belgilar-panel"
+import { BobSuhbat } from "./bob-suhbat"
 import { OvozliOqish } from "./ovozli-oqish"
 import { ReaderProvider, useReader } from "./reader-context"
 
@@ -104,7 +106,7 @@ function Frame({ book, mundarija, children }: FrameProps) {
           <Link
             href={`/kitob/${book.id}`}
             aria-label={t("Kitob sahifasiga qaytish")}
-            className="flex size-11 shrink-0 items-center justify-center rounded-lg text-[var(--r-muted)] hover:bg-[var(--r-accent-soft)] hover:text-[var(--r-text)]"
+            className="flex size-10 shrink-0 items-center justify-center rounded-lg sm:size-11 text-[var(--r-muted)] hover:bg-[var(--r-accent-soft)] hover:text-[var(--r-text)]"
           >
             <ChevronLeft className="size-5" />
           </Link>
@@ -115,7 +117,9 @@ function Frame({ book, mundarija, children }: FrameProps) {
               {bob > 0 && ` · ${t("{n}-bob", { n: `${bob}/${jami}` })}`}
             </p>
           </div>
+          <BobSuhbat bookId={book.id} mundarija={mundarija} />
           <OvozliOqish bookId={book.id} matnTili={book.matnTili} />
+          <BelgilarPanel bookId={book.id} />
           <TopButton label={t("Mundarija")} onClick={() => setTocOpen(true)}>
             <List className="size-5" />
           </TopButton>
@@ -166,13 +170,24 @@ function Frame({ book, mundarija, children }: FrameProps) {
               <Download className="size-3.5" /> {t("Yuklab olish")}
             </p>
             <div className="grid grid-cols-3 gap-2">
-              <a href={`/api/kitob/${book.id}/epub`} download className="flex h-10 items-center justify-center rounded-lg border text-sm font-medium hover:bg-muted">
+              <a
+                href={`/api/kitob/${book.id}/epub`}
+                download
+                className="flex h-10 items-center justify-center rounded-lg border text-sm font-medium hover:bg-muted"
+              >
                 EPUB
               </a>
-              <Link href={`/chop/${book.id}`} className="flex h-10 items-center justify-center rounded-lg border text-sm font-medium hover:bg-muted">
+              <Link
+                href={`/chop/${book.id}`}
+                className="flex h-10 items-center justify-center rounded-lg border text-sm font-medium hover:bg-muted"
+              >
                 PDF
               </Link>
-              <a href={`/api/kitob/${book.id}/txt`} download className="flex h-10 items-center justify-center rounded-lg border text-sm font-medium hover:bg-muted">
+              <a
+                href={`/api/kitob/${book.id}/txt`}
+                download
+                className="flex h-10 items-center justify-center rounded-lg border text-sm font-medium hover:bg-muted"
+              >
                 TXT
               </a>
             </div>
@@ -237,12 +252,7 @@ function Frame({ book, mundarija, children }: FrameProps) {
             </Field>
 
             <Field label={t("Shrift turi")}>
-              <Segment<Shrift>
-                value={settings.font}
-                options={SHRIFT_LABEL}
-                onChange={(font) => updateSettings({ font })}
-                fontPreview
-              />
+              <Segment<Shrift> value={settings.font} options={SHRIFT_LABEL} onChange={(font) => updateSettings({ font })} fontPreview />
             </Field>
 
             <Field label={t("Qatorlar orasi")}>
@@ -255,8 +265,8 @@ function Frame({ book, mundarija, children }: FrameProps) {
 
             <Separator />
             <p className="text-xs leading-relaxed text-muted-foreground">
-              {t("Klaviatura:")} <kbd className="rounded border px-1">←</kbd> / <kbd className="rounded border px-1">→</kbd> — {t("bob almashtirish")},{" "}
-              <kbd className="rounded border px-1">Esc</kbd> — {t("panellarni yopish.")}
+              {t("Klaviatura:")} <kbd className="rounded border px-1">←</kbd> / <kbd className="rounded border px-1">→</kbd> —{" "}
+              {t("bob almashtirish")}, <kbd className="rounded border px-1">Esc</kbd> — {t("panellarni yopish.")}
             </p>
           </div>
         </SheetContent>
@@ -272,7 +282,7 @@ function TopButton({ label, onClick, children }: { label: string; onClick: () =>
       onClick={onClick}
       aria-label={label}
       title={label}
-      className="flex size-11 shrink-0 items-center justify-center rounded-lg text-[var(--r-muted)] transition-colors hover:bg-[var(--r-accent-soft)] hover:text-[var(--r-text)] focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:outline-none"
+      className="flex size-10 shrink-0 items-center justify-center rounded-lg sm:size-11 text-[var(--r-muted)] transition-colors hover:bg-[var(--r-accent-soft)] hover:text-[var(--r-text)] focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:outline-none"
     >
       {children}
     </button>
@@ -318,7 +328,9 @@ function Segment<T extends string>({
               "flex min-h-11 items-center justify-center gap-1.5 rounded-lg border px-2 text-sm transition-colors",
               active ? "border-primary bg-primary/15 font-semibold text-zar" : "hover:bg-muted"
             )}
-            style={fontPreview ? { fontFamily: key === "serif" ? "var(--font-noto-serif), serif" : "var(--font-inter), sans-serif" } : undefined}
+            style={
+              fontPreview ? { fontFamily: key === "serif" ? "var(--font-noto-serif), serif" : "var(--font-inter), sans-serif" } : undefined
+            }
           >
             {swatch && <span className="size-3.5 shrink-0 rounded-full border border-black/20" style={{ background: swatch[key] }} />}
             {tr(label)}

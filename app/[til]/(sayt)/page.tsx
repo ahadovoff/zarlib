@@ -1,5 +1,6 @@
 import Form from "next/form"
 import Link from "next/link"
+import { Suspense } from "react"
 import { ArrowRight, Search, Sparkles } from "lucide-react"
 
 import { BookCover } from "@/components/book-cover"
@@ -7,6 +8,7 @@ import { BookRow } from "@/components/book-row"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Intro } from "@/components/intro"
+import { SizUchun } from "@/components/siz-uchun"
 import { getAllBooks, getJanrlar, getJanrSonlari, getStatistika, tavsiyaEtamiz, toSummary, yangiQoshilganlar } from "@/lib/kitoblar-til"
 import { tOl } from "@/lib/til/server"
 
@@ -105,6 +107,10 @@ export default async function HomePage() {
       </section>
 
       <div className="mx-auto flex w-full max-w-6xl flex-col gap-14 px-4 py-14 sm:px-6">
+        {/* Kirgan foydalanuvchiga o'qish tarixiga qarab tavsiyalar */}
+        <Suspense fallback={null}>
+          <SizUchun />
+        </Suspense>
         <BookRow title={t("Yangi qo'shilganlar")} description={t("Kutubxonaga yaqinda qo'shilgan asarlar")} books={yangi} href="/katalog" />
         <BookRow
           title={t("Tavsiya etamiz")}

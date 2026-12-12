@@ -264,7 +264,7 @@ export function OvozliOqish({ bookId, matnTili = "uz" }: { bookId: string; matnT
   }
 
   const btn =
-    "flex size-11 shrink-0 items-center justify-center rounded-lg text-[var(--r-muted)] transition-colors hover:bg-[var(--r-accent-soft)] hover:text-[var(--r-text)] focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:outline-none disabled:opacity-40"
+    "flex size-10 shrink-0 items-center justify-center rounded-lg sm:size-11 text-[var(--r-muted)] transition-colors hover:bg-[var(--r-accent-soft)] hover:text-[var(--r-text)] focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:outline-none disabled:opacity-40"
 
   return (
     <>

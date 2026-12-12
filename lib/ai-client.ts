@@ -3,19 +3,13 @@
 import { AI_XATO_BELGI } from "@/lib/ai-shared"
 
 export type AiNatija =
-  | { ok: true; text: string; headers: Headers }
-  | { ok: false; error: string; reason?: string; status: number; text: string }
+  { ok: true; text: string; headers: Headers } | { ok: false; error: string; reason?: string; status: number; text: string }
 
 /**
  * POST so'rov yuboradi va javobni bo'laklab o'qiydi. `onText` — har safar hozirgacha kelgan to'liq matn.
  * Xato (JSON javob yoki oqim o'rtasidagi xato belgisi) — ok: false va o'zbekcha xabar.
  */
-export async function aiOqim(
-  url: string,
-  body: unknown,
-  onText: (text: string) => void,
-  signal?: AbortSignal
-): Promise<AiNatija> {
+export async function aiOqim(url: string, body: unknown, onText: (text: string) => void, signal?: AbortSignal): Promise<AiNatija> {
   let res: Response
   try {
     res = await fetch(url, {
@@ -62,4 +56,16 @@ export async function aiOqim(
     return { ok: false, error: text.slice(i + AI_XATO_BELGI.length), status: 200, text: text.slice(0, i) }
   }
   return { ok: true, text, headers: res.headers }
+}
+
+export type AiHolat = { ai: boolean; user: boolean; qolgan: number | null }
+let holatVada: Promise<AiHolat> | null = null
+
+/** /api/ai/holat — sahifa ochilganda bir marta so'raladi (bir nechta komponent baham ko'radi) */
+export function aiHolati(): Promise<AiHolat> {
+  holatVada ??= fetch("/api/ai/holat")
+    .then((r) => (r.ok ? r.json() : null))
+    .then((h: AiHolat | null) => h ?? { ai: false, user: false, qolgan: null })
+    .catch(() => ({ ai: false, user: false, qolgan: null }))
+  return holatVada
 }

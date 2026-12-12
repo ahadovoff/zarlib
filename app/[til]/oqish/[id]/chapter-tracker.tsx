@@ -6,6 +6,7 @@ import { useEffect, useRef } from "react"
 import { useT } from "@/components/til-provider"
 import { isProgress, newest, readLocalBookProgress, writeLocalProgress, type Progress } from "@/lib/progress-shared"
 
+import { xatboshigaOt } from "./belgilar-store"
 import { useReader } from "./reader-context"
 
 const SERVER_SAVE_MS = 5000 // bazaga ko'pi bilan 5 soniyada bir marta
@@ -52,6 +53,7 @@ export function ChapterTracker({
   jami,
   ulushlar,
   explicit,
+  blok,
 }: {
   bookId: string
   bob: number
@@ -60,6 +62,8 @@ export function ChapterTracker({
   ulushlar: number[]
   /** URL da ?bob= aniq berilganmi */
   explicit: boolean
+  /** URL dagi ?blok= — shu xatboshiga aylantiriladi (xatcho'p/iqtibosdan kelinganda) */
+  blok?: number
 }) {
   const router = useRouter()
   const { setChapter, setUmumiy } = useReader()
@@ -134,7 +138,10 @@ export function ChapterTracker({
       loggedIn = li
       const pending = pendingScroll.get(bookId)
       pendingScroll.delete(bookId)
-      if (pending && pending.bob === bob) {
+      if (blok !== undefined) {
+        resumed.add(bookId)
+        requestAnimationFrame(() => xatboshigaOt(blok))
+      } else if (pending && pending.bob === bob) {
         requestAnimationFrame(() => scrollToFoiz(pending.foiz))
       } else if (!resumed.has(bookId)) {
         resumed.add(bookId)
@@ -168,7 +175,7 @@ export function ChapterTracker({
       window.removeEventListener("pagehide", flush)
       document.removeEventListener("visibilitychange", onVisibility)
     }
-  }, [bookId, bob, jami, ulushlar, explicit, router, setUmumiy])
+  }, [bookId, bob, jami, ulushlar, explicit, blok, router, setUmumiy])
 
   return null
 }

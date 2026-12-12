@@ -845,3 +845,29 @@ html.qor-yoq .qor-tugma svg { opacity: 0.45; }
   box-shadow: 0 0 0 0.35em var(--r-accent-soft);
   transition: background-color 0.3s;
 }
+
+/* Xatcho'p yoki iqtibosga o'tilganda: xatboshi sarlavha ostida turadi va bir lahza yonadi */
+.oqish-matn p[data-blok] {
+  scroll-margin-top: 5rem;
+}
+.oqish-matn .belgi-yonish {
+  animation: belgi-yonish 2.6s ease-out;
+  border-radius: 0.35rem;
+}
+@keyframes belgi-yonish {
+  0%,
+  40% {
+    background: color-mix(in srgb, var(--r-accent) 28%, transparent);
+    box-shadow: 0 0 0 0.35em color-mix(in srgb, var(--r-accent) 28%, transparent);
+  }
+  100% {
+    background: transparent;
+    box-shadow: 0 0 0 0.35em transparent;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .oqish-matn .belgi-yonish {
+    animation: none;
+    background: var(--r-accent-soft);
+  }
+}

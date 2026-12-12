@@ -14,7 +14,7 @@ import { bajar, qator, qatorlar, tranzaksiya } from "@/lib/db"
 
 export { aiModel, aiProvider, aiYoqilgan, kunlikLimit, type AiProvider } from "@/lib/ai-config"
 
-export type AiTur = "yordamchi" | "kitob" | "mazmun" | "tushuntir" | "admin-tavsif"
+export type AiTur = "yordamchi" | "kitob" | "mazmun" | "tushuntir" | "bob" | "admin-tavsif"
 
 /* ---------- Kunlik limit va hisob ---------- */
 
