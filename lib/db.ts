@@ -7,6 +7,7 @@ import { mkdirSync } from "node:fs"
 import path from "node:path"
 import { createClient, type Client, type InArgs, type ResultSet, type Transaction } from "@libsql/client"
 
+import { JAHON_KITOBLARI } from "@/lib/jahon-kitoblar"
 import { sxemaniTayyorla } from "@/lib/schema"
 
 export type Args = InArgs
@@ -19,6 +20,40 @@ export function bazaManzili(): { url: string; authToken?: string; mahalliy: bool
   return { url: "file:data/kutubxona.db", mahalliy: true }
 }
 
+/** lib/jahon-kitoblar.ts dagi kitoblarni bazaga bir marta qo'shadi (kitob_urug jadvali eslab qoladi) */
+async function jahonKitoblariniQosh(c: Client) {
+  const ids = JAHON_KITOBLARI.map((k) => k.id)
+  const bor = await c.execute({ sql: `SELECT COUNT(*) AS n FROM kitob_urug WHERE id IN (${ids.map(() => "?").join(",")})`, args: ids })
+  if (Number(bor.rows[0]?.n ?? 0) >= ids.length) return
+  const sana = "2026-12-13"
+  const stmts = JAHON_KITOBLARI.flatMap((k) => [
+    {
+      sql: `INSERT OR IGNORE INTO kitoblar
+              (id, nomi, muallif, janr, yil, til, qisqa, tavsif, muqova, holat, matn, manba, qoshilgan, tartib, yangilangan)
+            SELECT ?, ?, ?, ?, ?, ?, ?, ?, ?, 'matn', ?, ?, ?, (SELECT COALESCE(MAX(tartib), 0) + 1 FROM kitoblar), ?
+             WHERE NOT EXISTS (SELECT 1 FROM kitob_urug WHERE id = ?)`,
+      args: [
+        k.id,
+        k.nomi,
+        k.muallif,
+        k.janr,
+        k.yil,
+        k.til,
+        k.qisqa,
+        k.tavsif,
+        `/muqovalar/${k.id}.svg`,
+        `kitoblar/${k.id}.json`,
+        JSON.stringify(k.manba),
+        sana,
+        Date.now(),
+        k.id,
+      ],
+    },
+    { sql: "INSERT OR IGNORE INTO kitob_urug (id) VALUES (?)", args: [k.id] },
+  ])
+  await c.batch(stmts, "write")
+}
+
 async function ochish(): Promise<Client> {
   const { url, authToken, mahalliy } = bazaManzili()
   if (mahalliy) mkdirSync(path.join(process.cwd(), "data"), { recursive: true })
@@ -29,6 +64,7 @@ async function ochish(): Promise<Client> {
   }
   await c.execute("PRAGMA foreign_keys = ON")
   await sxemaniTayyorla(c)
+  await jahonKitoblariniQosh(c)
   store.zarlibDb = c
   return c
 }
@@ -71,7 +107,9 @@ export async function bajar(sql: string, args?: Args, e?: Ijrochi): Promise<{ ch
 
 /** Bir nechta yozuvni atomar bajaradi (hammasi yoki hech biri). Har biri uchun o'zgargan qatorlar soni. */
 export async function paket(stmts: [string, Args?][]): Promise<number[]> {
-  const rs = await (await getDb()).batch(
+  const rs = await (
+    await getDb()
+  ).batch(
     stmts.map(([sql, args]) => (args === undefined ? sql : { sql, args })),
     "write"
   )

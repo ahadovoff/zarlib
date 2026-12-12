@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="Katta umidlar — Charlz Dikkens">
+<title>Katta umidlar — Charlz Dikkens</title>
+<defs>
+<linearGradient id="spkattaumidlar" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
+<filter id="dnkattaumidlar" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .12 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<linearGradient id="kattaumidlar0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfc6b4"/><stop offset="0.5" stop-color="#9a9484"/><stop offset="1" stop-color="#5a564c"/></linearGradient>
+<radialGradient id="kattaumidlar1"><stop offset="0" stop-color="#f6b04a" stop-opacity="0.5"/><stop offset="1" stop-color="#f6b04a" stop-opacity="0"/></radialGradient>
+<linearGradient id="ppkattaumidlar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14130f" stop-opacity="0"/><stop offset="1" stop-color="#14130f" stop-opacity=".88"/></linearGradient>
+<linearGradient id="ptkattaumidlar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14130f" stop-opacity=".7"/><stop offset="1" stop-color="#14130f" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="400" height="600" fill="url(#kattaumidlar0)"/>
+<g fill="#e8e2d4" opacity="0.6" transform="translate(90 140) scale(1.4)"><ellipse cx="0" cy="0" rx="34" ry="12"/><ellipse cx="-14" cy="-8" rx="16" ry="12"/><ellipse cx="10" cy="-12" rx="18" ry="15"/><ellipse cx="28" cy="-4" rx="12" ry="9"/></g>
+<g fill="#e8e2d4" opacity="0.5" transform="translate(300 200) scale(1.2)"><ellipse cx="0" cy="0" rx="34" ry="12"/><ellipse cx="-14" cy="-8" rx="16" ry="12"/><ellipse cx="10" cy="-12" rx="18" ry="15"/><ellipse cx="28" cy="-4" rx="12" ry="9"/></g>
+<path d="M0 600 L0 470 L0 470 L20 475.2 L40 478.9 L60 480.2 L80 479.5 L100 477.9 L120 476.5 L140 476 L160 475.9 L180 475.2 L200 473 L220 469 L240 464.1 L260 459.8 L280 457.5 L300 457.9 L320 460.5 L340 464 L360 467.1 L380 469 L400 470 L400 600 Z" fill="#4a463e" opacity="1"/>
+<path d="M40 470 L40 330 L150 280 L260 330 L260 470 Z" fill="#2c2a26"/><rect x="70" y="350" width="30" height="40" fill="#cfc6b4" opacity=".4"/><rect x="200" y="350" width="30" height="40" fill="#cfc6b4" opacity=".4"/><path d="M130 470 V400 Q150 380 170 400 V470 Z" fill="#14130f"/>
+<circle cx="320" cy="372" r="112" fill="url(#kattaumidlar1)"/>
+<g transform="translate(320 470) scale(1.4)"><ellipse cx="0" cy="0" rx="30" ry="6" fill="#e6dcc4" opacity=".9"/><rect x="-10" y="-56" width="20" height="56" fill="#e6dcc4"/><path d="M-10 -56 Q-4 -50 0 -56 Q6 -50 10 -56" fill="#e6dcc4"/><path d="M0 -60 V-66" stroke="#2a1a10" stroke-width="1.5"/><path d="M0 -92 C8 -80 8 -70 0 -64 C-8 -70 -8 -80 0 -92 Z" fill="#f6b04a"/><path d="M0 -82 C3 -76 3 -70 0 -67 C-3 -70 -3 -76 0 -82 Z" fill="#fff7d6"/></g>
+<rect x="0" y="470" width="400" height="130" fill="#24221e"/>
+<g fill="#0e0d0a" transform="translate(330 600) scale(0.9)"><circle cx="0" cy="-45" r="5.25"/><path d="M-5.25 -39 L5.25 -39 L6 -18 L-6 -18 Z"/><path d="M-5.25 -18.75 L-4.5 0 L-0.75 0 L0 -16.5 Z M0 -16.5 L0.75 0 L4.5 0 L5.25 -18.75 Z"/><path d="M4.5 -37.5 L9 -22.5 L6.75 -21.75 L3 -34.5 Z M-4.5 -37.5 L-9 -22.5 L-6.75 -21.75 L-3 -34.5 Z"/></g>
+<rect x="0" y="470" width="400" height="130" fill="url(#ppkattaumidlar)"/>
+<rect x="0" y="0" width="400" height="223.8" fill="url(#ptkattaumidlar)"/>
+<rect width="400" height="600" fill="#000" filter="url(#dnkattaumidlar)"/>
+<text x="213" y="56" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="11" letter-spacing="5" fill="#5a5040">ROMAN</text>
+<text x="213" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="56" letter-spacing="-1" fill="#2a2620"><tspan x="213" y="125.5">Katta</tspan><tspan x="213" y="183.8">umidlar</tspan></text>
+<text x="213" y="556" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="14" letter-spacing="3" fill="#f3ead6">CHARLZ DIKKENS</text>
+<text x="213" y="578" text-anchor="middle" font-family="Georgia, serif" font-size="10" letter-spacing="6" fill="#f3ead6" fill-opacity=".6">ZARLIB</text>
+<rect x="0" y="0" width="26" height="600" fill="url(#spkattaumidlar)"/>
+<line x1="26" y1="0" x2="26" y2="600" stroke="#000" stroke-opacity=".25"/>
+</svg>

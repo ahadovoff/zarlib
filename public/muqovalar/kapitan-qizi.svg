@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="Kapitan qizi — Aleksandr Pushkin">
+<title>Kapitan qizi — Aleksandr Pushkin</title>
+<defs>
+<linearGradient id="spkapitanqizi" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
+<filter id="dnkapitanqizi" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .12 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<linearGradient id="kapitanqizi0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c8d8e8"/><stop offset="0.5" stop-color="#e8e8ec"/><stop offset="1" stop-color="#f4f4f6"/></linearGradient>
+
+</defs>
+<rect x="0" y="0" width="400" height="600" fill="url(#kapitanqizi0)"/>
+<circle cx="109" cy="304" r="2.7" fill="#9ab0c8" opacity="0.56"/>
+<circle cx="206" cy="377" r="1.9" fill="#9ab0c8" opacity="0.86"/>
+<circle cx="255" cy="253" r="1.4" fill="#9ab0c8" opacity="0.53"/>
+<circle cx="131" cy="437" r="2.6" fill="#9ab0c8" opacity="0.47"/>
+<circle cx="81" cy="462" r="3.2" fill="#9ab0c8" opacity="0.82"/>
+<circle cx="34" cy="524" r="1.1" fill="#9ab0c8" opacity="0.62"/>
+<circle cx="238" cy="409" r="1.7" fill="#9ab0c8" opacity="0.75"/>
+<circle cx="307" cy="112" r="1.7" fill="#9ab0c8" opacity="0.50"/>
+<circle cx="356" cy="567" r="3.4" fill="#9ab0c8" opacity="0.78"/>
+<circle cx="396" cy="10" r="2.7" fill="#9ab0c8" opacity="0.86"/>
+<circle cx="334" cy="40" r="2.6" fill="#9ab0c8" opacity="0.58"/>
+<circle cx="54" cy="136" r="3.2" fill="#9ab0c8" opacity="0.90"/>
+<circle cx="49" cy="414" r="2.1" fill="#9ab0c8" opacity="0.44"/>
+<circle cx="342" cy="227" r="1.4" fill="#9ab0c8" opacity="0.69"/>
+<circle cx="86" cy="406" r="1.4" fill="#9ab0c8" opacity="0.61"/>
+<circle cx="159" cy="131" r="2.2" fill="#9ab0c8" opacity="0.84"/>
+<circle cx="253" cy="518" r="2.2" fill="#9ab0c8" opacity="0.75"/>
+<circle cx="366" cy="295" r="1.7" fill="#9ab0c8" opacity="0.87"/>
+<circle cx="264" cy="600" r="2.3" fill="#9ab0c8" opacity="0.47"/>
+<circle cx="242" cy="387" r="3.1" fill="#9ab0c8" opacity="0.58"/>
+<circle cx="124" cy="80" r="1.7" fill="#9ab0c8" opacity="0.79"/>
+<circle cx="117" cy="5" r="2.9" fill="#9ab0c8" opacity="0.82"/>
+<circle cx="332" cy="452" r="2.3" fill="#9ab0c8" opacity="0.89"/>
+<circle cx="99" cy="299" r="1.5" fill="#9ab0c8" opacity="0.74"/>
+<circle cx="149" cy="75" r="1.6" fill="#9ab0c8" opacity="0.60"/>
+<circle cx="66" cy="355" r="2.5" fill="#9ab0c8" opacity="0.86"/>
+<circle cx="67" cy="550" r="2.4" fill="#9ab0c8" opacity="0.78"/>
+<circle cx="170" cy="368" r="3.0" fill="#9ab0c8" opacity="0.49"/>
+<circle cx="382" cy="578" r="2.8" fill="#9ab0c8" opacity="0.46"/>
+<circle cx="33" cy="568" r="1.1" fill="#9ab0c8" opacity="0.69"/>
+<circle cx="44" cy="144" r="2.5" fill="#9ab0c8" opacity="0.60"/>
+<circle cx="70" cy="193" r="3.3" fill="#9ab0c8" opacity="0.46"/>
+<circle cx="380" cy="250" r="1.2" fill="#9ab0c8" opacity="0.60"/>
+<circle cx="196" cy="466" r="1.9" fill="#9ab0c8" opacity="0.72"/>
+<circle cx="171" cy="344" r="3.3" fill="#9ab0c8" opacity="0.48"/>
+<circle cx="377" cy="482" r="1.8" fill="#9ab0c8" opacity="0.85"/>
+<circle cx="353" cy="476" r="1.5" fill="#9ab0c8" opacity="0.59"/>
+<circle cx="260" cy="8" r="2.6" fill="#9ab0c8" opacity="0.53"/>
+<circle cx="195" cy="79" r="1.7" fill="#9ab0c8" opacity="0.53"/>
+<circle cx="90" cy="193" r="2.6" fill="#9ab0c8" opacity="0.82"/>
+<circle cx="184" cy="25" r="3.2" fill="#9ab0c8" opacity="0.69"/>
+<circle cx="362" cy="513" r="1.3" fill="#9ab0c8" opacity="0.73"/>
+<circle cx="177" cy="32" r="2.7" fill="#9ab0c8" opacity="0.81"/>
+<circle cx="273" cy="246" r="1.6" fill="#9ab0c8" opacity="0.60"/>
+<circle cx="196" cy="159" r="2.5" fill="#9ab0c8" opacity="0.51"/>
+<circle cx="237" cy="472" r="3.0" fill="#9ab0c8" opacity="0.44"/>
+<circle cx="118" cy="32" r="2.9" fill="#9ab0c8" opacity="0.65"/>
+<circle cx="299" cy="170" r="3.1" fill="#9ab0c8" opacity="0.65"/>
+<circle cx="299" cy="409" r="3.0" fill="#9ab0c8" opacity="0.73"/>
+<circle cx="237" cy="14" r="2.7" fill="#9ab0c8" opacity="0.75"/>
+<circle cx="112" cy="334" r="2.3" fill="#9ab0c8" opacity="0.49"/>
+<circle cx="222" cy="399" r="3.2" fill="#9ab0c8" opacity="0.89"/>
+<circle cx="357" cy="377" r="3.4" fill="#9ab0c8" opacity="0.59"/>
+<circle cx="12" cy="1" r="1.9" fill="#9ab0c8" opacity="0.68"/>
+<circle cx="0" cy="296" r="3.1" fill="#9ab0c8" opacity="0.61"/>
+<circle cx="31" cy="346" r="2.6" fill="#9ab0c8" opacity="0.68"/>
+<circle cx="390" cy="87" r="3.3" fill="#9ab0c8" opacity="0.74"/>
+<circle cx="167" cy="22" r="1.7" fill="#9ab0c8" opacity="0.63"/>
+<circle cx="166" cy="374" r="1.4" fill="#9ab0c8" opacity="0.43"/>
+<circle cx="225" cy="19" r="1.4" fill="#9ab0c8" opacity="0.43"/>
+<circle cx="395" cy="109" r="2.6" fill="#9ab0c8" opacity="0.40"/>
+<circle cx="237" cy="82" r="3.2" fill="#9ab0c8" opacity="0.67"/>
+<circle cx="382" cy="136" r="2.9" fill="#9ab0c8" opacity="0.71"/>
+<circle cx="320" cy="24" r="2.5" fill="#9ab0c8" opacity="0.61"/>
+<circle cx="242" cy="496" r="1.4" fill="#9ab0c8" opacity="0.44"/>
+<circle cx="113" cy="234" r="2.0" fill="#9ab0c8" opacity="0.47"/>
+<circle cx="42" cy="465" r="3.3" fill="#9ab0c8" opacity="0.66"/>
+<circle cx="304" cy="52" r="2.3" fill="#9ab0c8" opacity="0.60"/>
+<circle cx="383" cy="61" r="3.0" fill="#9ab0c8" opacity="0.88"/>
+<circle cx="53" cy="387" r="3.0" fill="#9ab0c8" opacity="0.53"/>
+<g fill="#5a4a3a"><rect x="40" y="380" width="320" height="16"/><path d="M40 380 V340 l8 -10 l8 10 V380 Z"/><path d="M56 380 V346 l8 -10 l8 10 V380 Z"/><path d="M72 380 V352 l8 -10 l8 10 V380 Z"/><path d="M88 380 V340 l8 -10 l8 10 V380 Z"/><path d="M104 380 V346 l8 -10 l8 10 V380 Z"/><path d="M120 380 V352 l8 -10 l8 10 V380 Z"/><path d="M136 380 V340 l8 -10 l8 10 V380 Z"/><path d="M152 380 V346 l8 -10 l8 10 V380 Z"/><path d="M168 380 V352 l8 -10 l8 10 V380 Z"/><path d="M184 380 V340 l8 -10 l8 10 V380 Z"/><path d="M200 380 V346 l8 -10 l8 10 V380 Z"/><path d="M216 380 V352 l8 -10 l8 10 V380 Z"/><path d="M232 380 V340 l8 -10 l8 10 V380 Z"/><path d="M248 380 V346 l8 -10 l8 10 V380 Z"/><path d="M264 380 V352 l8 -10 l8 10 V380 Z"/><path d="M280 380 V340 l8 -10 l8 10 V380 Z"/><path d="M296 380 V346 l8 -10 l8 10 V380 Z"/><path d="M312 380 V352 l8 -10 l8 10 V380 Z"/><path d="M328 380 V340 l8 -10 l8 10 V380 Z"/><path d="M344 380 V346 l8 -10 l8 10 V380 Z"/></g>
+<rect x="29.8" y="396.9" width="114.6" height="35.1" fill="#3a3028"/><rect x="26.8" y="392.9" width="120.6" height="5" fill="#3a3028"/>
+<rect x="153.4" y="385" width="120" height="47" fill="#3a3028"/><rect x="150.4" y="381" width="126" height="5" fill="#3a3028"/>
+<rect x="276.8" y="384.9" width="112.8" height="47.1" fill="#3a3028"/><rect x="273.8" y="380.9" width="118.8" height="5" fill="#3a3028"/>
+<rect x="316.3" y="402" width="24.8" height="11.7" fill="#f4c86a"/>
+<rect x="0" y="430" width="400" height="170" fill="#f4f4f6"/>
+<g transform="translate(140 520) scale(1.3)" fill="#1a1a24">
+<ellipse cx="0" cy="-17" rx="20" ry="8"/><path d="M-12 -21 L-22 -38 L-26 -37 L-34 -30 L-32 -27 L-24 -31 L-16 -16 Z"/><path d="M-23 -38 L-21 -44 L-19 -38 Z"/>
+<path d="M18 -21 C27 -20 30 -10 26 -2 C25 -9 22 -14 17 -14 Z"/>
+<path d="M-15 -12 L-26 -4 L-24 -1 L-12 -9 Z M-8 -11 L-14 0 L-10 1 L-4 -10 Z M9 -11 L18 -2 L21 -4 L12 -12 Z M15 -12 L28 -8 L28 -5 L16 -9 Z"/>
+<path d="M-5 -24 L-3 -42 L4 -42 L6 -24 Z"/><circle cx="0.5" cy="-47" r="5"/><path d="M-5 -50 Q0.5 -57 6 -50 Z"/>
+<path d="M1 -25 L3 -12 L6 -12 L5 -25 Z"/><path d="M4 -40 L14 -33 L12 -31 L3 -37 Z"/></g>
+<g fill="#6a1a24" transform="translate(300 520) scale(0.8)"><circle cx="0" cy="-60" r="7"/><path d="M-6 -52 Q0 -56 6 -52 L13 -4 L-13 -4 Z"/><path d="M-5 -62 Q-12 -40 -8 -18 L-5 -18 Q-7 -40 -1 -58 Z"/><path d="M6 -50 L12 -30 L9 -29 L4 -46 Z M-6 -50 L-12 -30 L-9 -29 L-4 -46 Z"/></g>
+
+
+<rect width="400" height="600" fill="#000" filter="url(#dnkapitanqizi)"/>
+<text x="213" y="56" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="11" letter-spacing="5" fill="#6a1a24">ROMAN</text>
+<text x="213" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="56" letter-spacing="-1" fill="#2a2a3a"><tspan x="213" y="125.5">Kapitan</tspan><tspan x="213" y="183.8">qizi</tspan></text>
+<text x="213" y="556" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="14" letter-spacing="3" fill="#2a2a3a">ALEKSANDR PUSHKIN</text>
+<text x="213" y="578" text-anchor="middle" font-family="Georgia, serif" font-size="10" letter-spacing="6" fill="#2a2a3a" fill-opacity=".6">ZARLIB</text>
+<rect x="0" y="0" width="26" height="600" fill="url(#spkapitanqizi)"/>
+<line x1="26" y1="0" x2="26" y2="600" stroke="#000" stroke-opacity=".25"/>
+</svg>

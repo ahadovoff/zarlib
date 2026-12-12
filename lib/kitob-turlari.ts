@@ -45,4 +45,15 @@ export interface Book {
   izoh?: string
   /** Kutubxonaga qo'shilgan sana (YYYY-MM-DD) */
   qoshilgan: string
+  /** Matn qaysi tilda: o'zbekcha matnlargina kirillga o'giriladi; ovozli o'qish shu tilda */
+  matnTili?: MatnTili
+}
+
+export type MatnTili = "uz" | "ru" | "en"
+
+/** Bazadagi "til" maydonidan matn tilini aniqlaydi */
+export function matnTiliniAniqla(til: string): MatnTili {
+  if (/^Ingliz/i.test(til)) return "en"
+  if (/^Rus/i.test(til)) return "ru"
+  return "uz"
 }

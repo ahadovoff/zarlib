@@ -3,7 +3,7 @@
 // bu fayl — o'sha kesh manbai, admin yozuvlari va migratsiya skripti uchun.
 
 import { bajar, paket, qator, qatorlar } from "@/lib/db"
-import type { Book, Manba } from "@/lib/kitob-turlari"
+import { matnTiliniAniqla, type Book, type Manba } from "@/lib/kitob-turlari"
 
 type Row = {
   id: string
@@ -57,6 +57,8 @@ function rowToBook(r: Row): Book {
   const manba = parseJson<Manba>(r.manba)
   if (manba) b.manba = manba
   if (r.izoh) b.izoh = r.izoh
+  const mt = matnTiliniAniqla(r.til)
+  if (mt !== "uz") b.matnTili = mt
   return b
 }
 

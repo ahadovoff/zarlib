@@ -7,31 +7,29 @@ import { BookRow } from "@/components/book-row"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Intro } from "@/components/intro"
-import {
-  getAllBooks,
-  getJanrlar,
-  getJanrSonlari,
-  getStatistika,
-  tavsiyaEtamiz,
-  toSummary,
-  yangiQoshilganlar,
-} from "@/lib/kitoblar-til"
+import { getAllBooks, getJanrlar, getJanrSonlari, getStatistika, tavsiyaEtamiz, toSummary, yangiQoshilganlar } from "@/lib/kitoblar-til"
 import { tOl } from "@/lib/til/server"
 
 export default async function HomePage() {
   const [all, yangiR, tavsiyaR, janrlar, janrSonlari, statistika] = await Promise.all([
     getAllBooks(),
-    yangiQoshilganlar(12),
-    tavsiyaEtamiz(12),
+    yangiQoshilganlar(60),
+    tavsiyaEtamiz(60),
     getJanrlar(),
     getJanrSonlari(),
     getStatistika(),
   ])
   const t = await tOl()
-  const yangi = yangiR.map(toSummary)
-  const tavsiya = tavsiyaR.map(toSummary)
+  // O'zbek adabiyoti va jahon adabiyoti alohida javonlarda
+  const ozbek = (b: { matnTili?: string }) => !b.matnTili
+  const yangi = yangiR.filter(ozbek).slice(0, 12).map(toSummary)
+  const tavsiya = tavsiyaR.filter(ozbek).slice(0, 12).map(toSummary)
+  const jahon = all
+    .filter((b) => b.matnTili)
+    .slice(0, 16)
+    .map(toSummary)
   // Ajratib ko'rsatiladigan asar: tavsiyalar ro'yxatining birinchisi
-  const kunning = tavsiyaR[0] ?? all[0]
+  const kunning = tavsiyaR.find(ozbek) ?? all[0]
   // Eng ko'p kitobli janrlar — bento kartochkasida
   const topJanrlar = [...janrlar].sort((x, y) => (janrSonlari[y] ?? 0) - (janrSonlari[x] ?? 0)).slice(0, 8)
 
@@ -43,7 +41,8 @@ export default async function HomePage() {
         <div className="flex min-h-80 flex-col justify-between gap-8 rounded-3xl bg-foreground p-7 text-background sm:col-span-2 sm:p-9">
           <p className="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-background/65">
             <Sparkles className="size-4 text-primary" aria-hidden="true" />
-            {t("Bepul, hamma uchun")} · {statistika.kitoblar} {t("kitob")} · {statistika.mualliflar} {t("muallif")} · {statistika.janrlar} {t("janr")}
+            {t("Bepul, hamma uchun")} · {statistika.kitoblar} {t("kitob")} · {statistika.mualliflar} {t("muallif")} · {statistika.janrlar}{" "}
+            {t("janr")}
           </p>
           <div className="flex flex-col gap-5">
             <h1 className="font-heading text-4xl leading-[1.05] font-bold text-balance sm:text-5xl">
@@ -106,17 +105,18 @@ export default async function HomePage() {
       </section>
 
       <div className="mx-auto flex w-full max-w-6xl flex-col gap-14 px-4 py-14 sm:px-6">
-        <BookRow
-          title={t("Yangi qo'shilganlar")}
-          description={t("Kutubxonaga yaqinda qo'shilgan asarlar")}
-          books={yangi}
-          href="/katalog"
-        />
+        <BookRow title={t("Yangi qo'shilganlar")} description={t("Kutubxonaga yaqinda qo'shilgan asarlar")} books={yangi} href="/katalog" />
         <BookRow
           title={t("Tavsiya etamiz")}
           description={t("O'zbek adabiyotining o'qilishi shart bo'lgan durdonalari")}
           books={tavsiya}
           href="/katalog?holat=matn"
+        />
+        <BookRow
+          title={t("Jahon adabiyoti")}
+          description={t("Dunyo klassikasi asl tilida — ingliz va rus tillarida, to'liq matni bilan")}
+          books={jahon}
+          href="/katalog?tili=jahon"
         />
       </div>
     </>

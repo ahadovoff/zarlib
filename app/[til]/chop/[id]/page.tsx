@@ -5,7 +5,7 @@ import { Suspense } from "react"
 import { getBook } from "@/lib/kitoblar-til"
 import { getFullMatn } from "@/lib/matn"
 import { htmlToText, sanitizeHtml } from "@/lib/sanitize"
-import { matnTil } from "@/lib/til"
+import { kitobMatniTil } from "@/lib/til"
 import { tilOl, tOl } from "@/lib/til/server"
 
 import { ChopPanel } from "./chop-panel"
@@ -35,7 +35,7 @@ async function Chop({ params }: Pick<PageProps<"/[til]/chop/[id]">, "params">) {
   const til = await tilOl()
   const t = await tOl()
   // Kirillda kitob matni ham kirillga o'giriladi
-  const kr = (s: string) => matnTil(til, s)
+  const kr = (s: string) => kitobMatniTil(til, book.matnTili, s)
 
   return (
     <div className="chop">

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="Kavkaz asiri — Lev Tolstoy">
+<title>Kavkaz asiri — Lev Tolstoy</title>
+<defs>
+<linearGradient id="spkavkazasiri" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
+<filter id="dnkavkazasiri" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .12 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<linearGradient id="kavkazasiri0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a8d0f0"/><stop offset="0.5" stop-color="#e8f0f4"/><stop offset="1" stop-color="#f4e8d0"/></linearGradient>
+
+</defs>
+<rect x="0" y="0" width="400" height="600" fill="url(#kavkazasiri0)"/>
+<path d="M0 400 L30 400 L60 240 L105 322 L150 280 L195 322 L240 210 L285 315.5 L330 270 L360 315.5 L390 240 L400 390 L400 600 L0 600 Z" fill="#6a7a9a"/>
+<g fill="#ffffff"><path d="M60 240 L42 262 L52 257 L60 266 L69 256 L78 262 Z"/><path d="M150 280 L132 302 L142 297 L150 306 L159 296 L168 302 Z"/><path d="M240 210 L222 232 L232 227 L240 236 L249 226 L258 232 Z"/><path d="M330 270 L312 292 L322 287 L330 296 L339 286 L348 292 Z"/><path d="M390 240 L372 262 L382 257 L390 266 L399 256 L408 262 Z"/></g>
+<path d="M0 600 L0 440 L0 440 L20 447.3 L40 452.4 L60 454.3 L80 453.3 L100 451 L120 449.1 L140 448.4 L160 448.2 L180 447.3 L200 444.2 L220 438.6 L240 431.8 L260 425.7 L280 422.5 L300 423 L320 426.7 L340 431.6 L360 436 L380 438.6 L400 440 L400 600 Z" fill="#8a7a4a" opacity="1"/>
+<path fill="#5a4a2a" d="M40 440 v-26 l18 -12 l18 12 v26 Z M96 440 v-34 l22 -14 l22 14 v34 Z M152 440 v-22 l16 -10 l16 10 v22 Z"/>
+<rect x="0" y="460" width="400" height="140" fill="#6a5a30"/>
+<path d="M150 600 V500 Q213 470 276 500 V600 Z" fill="#2a2014"/><path d="M160 498 Q213 474 266 498" stroke="#4a3a24" stroke-width="5" fill="none"/>
+<g stroke="#1a140a" stroke-width="7"><rect x="168" y="510" width="90" height="60" fill="none"/><path d="M183 510 V570"/><path d="M198 510 V570"/><path d="M213 510 V570"/><path d="M228 510 V570"/><path d="M243 510 V570"/><path d="M168 540 H258"/></g>
+<g fill="#b8323a" transform="translate(320 560) scale(0.6)"><circle cx="0" cy="-45" r="5.25"/><path d="M-4.5 -39 Q0 -42 4.5 -39 L9.75 -3 L-9.75 -3 Z"/><path d="M-3.75 -46.5 Q-9 -30 -6 -13.5 L-3.75 -13.5 Q-5.25 -30 -0.75 -43.5 Z"/><path d="M4.5 -37.5 L9 -22.5 L6.75 -21.75 L3 -34.5 Z M-4.5 -37.5 L-9 -22.5 L-6.75 -21.75 L-3 -34.5 Z"/></g>
+
+
+<rect width="400" height="600" fill="#000" filter="url(#dnkavkazasiri)"/>
+<text x="213" y="56" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="11" letter-spacing="5" fill="#4a5a7a">HIKOYA</text>
+<text x="213" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="56" letter-spacing="-1" fill="#1e2a3a"><tspan x="213" y="125.5">Kavkaz</tspan><tspan x="213" y="183.8">asiri</tspan></text>
+<text x="213" y="556" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="14" letter-spacing="3" fill="#1e2a3a">LEV TOLSTOY</text>
+<text x="213" y="578" text-anchor="middle" font-family="Georgia, serif" font-size="10" letter-spacing="6" fill="#1e2a3a" fill-opacity=".6">ZARLIB</text>
+<rect x="0" y="0" width="26" height="600" fill="url(#spkavkazasiri)"/>
+<line x1="26" y1="0" x2="26" y2="600" stroke="#000" stroke-opacity=".25"/>
+</svg>

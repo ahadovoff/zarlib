@@ -6,10 +6,7 @@ import type { Book } from "@/lib/kitob-turlari"
 export type { Book }
 
 /** Kartochkada kerak bo'ladigan maydonlar (mijozga ortiqcha ma'lumot yubormaslik uchun) */
-export type BookSummary = Pick<
-  Book,
-  "id" | "nomi" | "muallif" | "janr" | "yil" | "holat" | "muqova" | "rang" | "qisqa"
->
+export type BookSummary = Pick<Book, "id" | "nomi" | "muallif" | "janr" | "yil" | "holat" | "muqova" | "rang" | "qisqa" | "matnTili">
 
 export function toSummary(b: Book): BookSummary {
   return {
@@ -22,6 +19,7 @@ export function toSummary(b: Book): BookSummary {
     muqova: b.muqova,
     rang: b.rang,
     qisqa: b.qisqa,
+    ...(b.matnTili ? { matnTili: b.matnTili } : {}),
   }
 }
 
@@ -32,7 +30,38 @@ export function toSummary(b: Book): BookSummary {
  *   lotin:  a b d e f g h i j k l m n o p q r s t u v x y z oʻ gʻ sh ch
  *   kirill: а б в г д е ё ж з и й к л м н о п р с т у ф х ц ч ш ъ ь э ю я ў қ ғ ҳ (rus harflari ham)
  */
-const LOTIN = ["a", "b", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "x", "y", "z", "o'", "g'", "sh", "ch", "c", "w"]
+const LOTIN = [
+  "a",
+  "b",
+  "d",
+  "e",
+  "f",
+  "g",
+  "h",
+  "i",
+  "j",
+  "k",
+  "l",
+  "m",
+  "n",
+  "o",
+  "p",
+  "q",
+  "r",
+  "s",
+  "t",
+  "u",
+  "v",
+  "x",
+  "y",
+  "z",
+  "o'",
+  "g'",
+  "sh",
+  "ch",
+  "c",
+  "w",
+]
 const KIRILL = "абвгдеёжзийклмнопрстуфхцчшщъыьэюяўқғҳ".split("")
 const RANG = new Map<string, number>([...LOTIN.map((h, i) => [h, 100 + i] as const), ...KIRILL.map((h, i) => [h, 200 + i] as const)])
 

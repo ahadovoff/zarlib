@@ -43,13 +43,16 @@ export function BookCard({
         </div>
       )}
       <div className="flex min-w-0 flex-col gap-1 px-0.5">
-        <h3 className="line-clamp-2 font-heading text-base leading-snug font-semibold group-hover:text-zar">
-          {book.nomi}
-        </h3>
+        <h3 className="line-clamp-2 font-heading text-base leading-snug font-semibold group-hover:text-zar">{book.nomi}</h3>
         <p className="truncate text-sm text-muted-foreground">{book.muallif}</p>
         {showMeta && (
           <div className="mt-1 flex flex-wrap items-center gap-1.5">
             <Badge variant="secondary">{book.janr}</Badge>
+            {book.matnTili && (
+              <Badge variant="outline" title={book.matnTili === "ru" ? t("Matn rus tilida") : t("Matn ingliz tilida")}>
+                {book.matnTili === "ru" ? "RU" : "EN"}
+              </Badge>
+            )}
             <span className="text-xs text-muted-foreground">{yilMatni(book.yil, t)}</span>
           </div>
         )}

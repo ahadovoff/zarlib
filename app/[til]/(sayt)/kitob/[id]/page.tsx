@@ -35,7 +35,7 @@ import {
 } from "@/lib/kitoblar-til"
 import { getMatnInfo } from "@/lib/matn"
 import { htmlToText } from "@/lib/sanitize"
-import { matnTil } from "@/lib/til"
+import { kitobMatniTil } from "@/lib/til"
 import { tilOl, tOl } from "@/lib/til/server"
 
 export function generateStaticParams() {
@@ -92,7 +92,7 @@ async function KitobContent({ params }: { params: PageProps<"/[til]/kitob/[id]">
   const muallifKitoblari = (await shuMuallifning(book)).map(toSummary)
   const oxshash = (await oxshashKitoblar(book)).map(toSummary)
   const matnBor = book.holat === "matn"
-  const boblar = matnBor ? ((await getMatnInfo(book.id))?.boblar.map((b) => matnTil(til, htmlToText(b.sarlavha).trim())) ?? []) : []
+  const boblar = matnBor ? ((await getMatnInfo(book.id))?.boblar.map((b) => kitobMatniTil(til, book.matnTili, htmlToText(b.sarlavha).trim())) ?? []) : []
 
   return (
     <div className="mx-auto flex w-full max-w-6xl flex-col gap-14 px-4 py-8 sm:px-6 sm:py-12">

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="Hoji Murod — Lev Tolstoy">
+<title>Hoji Murod — Lev Tolstoy</title>
+<defs>
+<linearGradient id="sphojimurod" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
+<filter id="dnhojimurod" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .12 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<linearGradient id="hojimurod0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0d8b0"/><stop offset="0.5" stop-color="#d8a070"/><stop offset="1" stop-color="#8a4a3a"/></linearGradient>
+<linearGradient id="pphojimurod" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0c08" stop-opacity="0"/><stop offset="1" stop-color="#1a0c08" stop-opacity=".88"/></linearGradient>
+<linearGradient id="pthojimurod" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a0c08" stop-opacity=".7"/><stop offset="1" stop-color="#1a0c08" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="400" height="600" fill="url(#hojimurod0)"/>
+<path d="M0 420 L35 420 L70 270 L115 342 L160 300 L205 342 L250 250 L295 335.5 L340 290 L400 410 L400 600 L0 600 Z" fill="#6a3a3a"/>
+<g fill="#f4e8e0"><path d="M70 270 L52 292 L62 287 L70 296 L79 286 L88 292 Z"/><path d="M160 300 L142 322 L152 317 L160 326 L169 316 L178 322 Z"/><path d="M250 250 L232 272 L242 267 L250 276 L259 266 L268 272 Z"/><path d="M340 290 L322 312 L332 307 L340 316 L349 306 L358 312 Z"/></g>
+<g fill="#d83a3a"><g transform="translate(30 520)"><circle r="9"/><circle r="3" fill="#1a0a0a"/></g><g transform="translate(70 540)"><circle r="9"/><circle r="3" fill="#1a0a0a"/></g><g transform="translate(94 560)"><circle r="9"/><circle r="3" fill="#1a0a0a"/></g><g transform="translate(134 520)"><circle r="9"/><circle r="3" fill="#1a0a0a"/></g><g transform="translate(158 540)"><circle r="9"/><circle r="3" fill="#1a0a0a"/></g><g transform="translate(198 560)"><circle r="9"/><circle r="3" fill="#1a0a0a"/></g><g transform="translate(222 520)"><circle r="9"/><circle r="3" fill="#1a0a0a"/></g><g transform="translate(262 540)"><circle r="9"/><circle r="3" fill="#1a0a0a"/></g><g transform="translate(286 560)"><circle r="9"/><circle r="3" fill="#1a0a0a"/></g><g transform="translate(326 520)"><circle r="9"/><circle r="3" fill="#1a0a0a"/></g><g transform="translate(350 540)"><circle r="9"/><circle r="3" fill="#1a0a0a"/></g><g transform="translate(390 560)"><circle r="9"/><circle r="3" fill="#1a0a0a"/></g></g>
+<path d="M0 470 Q200 440 400 470 V600 H0 Z" fill="#5a3a24" opacity=".85"/>
+<g transform="translate(213 480) scale(1.6)" fill="#1a0c08">
+<ellipse cx="0" cy="-17" rx="20" ry="8"/><path d="M-12 -21 L-22 -38 L-26 -37 L-34 -30 L-32 -27 L-24 -31 L-16 -16 Z"/><path d="M-23 -38 L-21 -44 L-19 -38 Z"/>
+<path d="M18 -21 C27 -20 30 -10 26 -2 C25 -9 22 -14 17 -14 Z"/>
+<path d="M-15 -12 L-18 0 L-15 0 L-12 -11 Z M-8 -11 L-7 0 L-4 0 L-5 -11 Z M9 -11 L11 0 L14 0 L12 -11 Z M15 -12 L19 0 L22 0 L17 -13 Z"/>
+<path d="M-5 -24 L-3 -42 L4 -42 L6 -24 Z"/><circle cx="0.5" cy="-47" r="5"/><path d="M-5 -50 Q0.5 -57 6 -50 Z"/>
+<path d="M1 -25 L3 -12 L6 -12 L5 -25 Z"/><path d="M4 -40 L14 -33 L12 -31 L3 -37 Z"/></g>
+<path d="M250 340 Q256 300 244 286" stroke="#1a0c08" stroke-width="6" fill="none"/>
+<rect x="0" y="470" width="400" height="130" fill="url(#pphojimurod)"/>
+<rect x="0" y="0" width="400" height="161.5" fill="url(#pthojimurod)"/>
+<rect width="400" height="600" fill="#000" filter="url(#dnhojimurod)"/>
+<text x="213" y="56" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="11" letter-spacing="5" fill="#7a3a2a">QISSA</text>
+<text x="213" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="51.6" letter-spacing="-1" fill="#3a1410"><tspan x="213" y="121.5">Hoji Murod</tspan></text>
+<text x="213" y="556" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="14" letter-spacing="3" fill="#f8ecd8">LEV TOLSTOY</text>
+<text x="213" y="578" text-anchor="middle" font-family="Georgia, serif" font-size="10" letter-spacing="6" fill="#f8ecd8" fill-opacity=".6">ZARLIB</text>
+<rect x="0" y="0" width="26" height="600" fill="url(#sphojimurod)"/>
+<line x1="26" y1="0" x2="26" y2="600" stroke="#000" stroke-opacity=".25"/>
+</svg>

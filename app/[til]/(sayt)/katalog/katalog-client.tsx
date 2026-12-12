@@ -9,19 +9,8 @@ import { BookCard } from "@/components/book-card"
 import { useT, useTil } from "@/components/til-provider"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
-import {
-  Select,
-  SelectContent,
-  SelectItem,
-  SelectTrigger,
-  SelectValue,
-} from "@/components/ui/select"
-import {
-  type BookSummary,
-  compareUz,
-  normalize,
-  yilKaliti,
-} from "@/lib/kitob-utils"
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+import { type BookSummary, compareUz, normalize, yilKaliti } from "@/lib/kitob-utils"
 import { kiril } from "@/lib/til/kiril"
 
 const HAMMASI = "hammasi"
@@ -30,6 +19,14 @@ const HOLAT_ITEMS = [
   { value: HAMMASI, label: "Barcha holatlar" },
   { value: "matn", label: "To'liq matn bor" },
   { value: "mavjud", label: "Faqat tavsif" },
+]
+
+const TIL_ITEMS = [
+  { value: HAMMASI, label: "Barcha tillar" },
+  { value: "uz", label: "O'zbekcha" },
+  { value: "jahon", label: "Jahon adabiyoti" },
+  { value: "ru", label: "Ruscha (jahon adabiyoti)" },
+  { value: "en", label: "Inglizcha (jahon adabiyoti)" },
 ]
 
 const SARALASH_ITEMS = [
@@ -51,15 +48,7 @@ function setParams(updates: Record<string, string | null>) {
   window.history.replaceState(null, "", qs ? `?${qs}` : window.location.pathname)
 }
 
-export function KatalogClient({
-  books,
-  janrlar,
-  mualliflar,
-}: {
-  books: BookSummary[]
-  janrlar: string[]
-  mualliflar: string[]
-}) {
+export function KatalogClient({ books, janrlar, mualliflar }: { books: BookSummary[]; janrlar: string[]; mualliflar: string[] }) {
   const searchParams = useSearchParams()
   const t = useT()
   const til = useTil()
@@ -67,9 +56,10 @@ export function KatalogClient({
   const muallif = searchParams.get("muallif") ?? ""
   const holatParam = searchParams.get("holat")
   const holat = holatParam === "matn" || holatParam === "mavjud" ? holatParam : ""
+  const tilParam = searchParams.get("tili")
+  const kitobTili = tilParam === "uz" || tilParam === "ru" || tilParam === "en" || tilParam === "jahon" ? tilParam : ""
   const saralashParam = searchParams.get("saralash")
-  const saralash: Saralash =
-    saralashParam === "muallif" || saralashParam === "yil" ? saralashParam : "nomi"
+  const saralash: Saralash = saralashParam === "muallif" || saralashParam === "yil" ? saralashParam : "nomi"
 
   // Qidiruv maydoni mahalliy holatda (har harfda tez javob), URL ga ham yoziladi
   const [query, setQuery] = useState(() => searchParams.get("q") ?? "")
@@ -87,23 +77,24 @@ export function KatalogClient({
     [janrlar, t]
   )
   const muallifItems = useMemo(
-    () => [
-      { value: HAMMASI, label: t("Barcha mualliflar") },
-      ...mualliflar.map((m) => ({ value: m, label: m })),
-    ],
+    () => [{ value: HAMMASI, label: t("Barcha mualliflar") }, ...mualliflar.map((m) => ({ value: m, label: m }))],
     [mualliflar, t]
   )
 
   const holatItems = useMemo(() => HOLAT_ITEMS.map((i) => ({ ...i, label: t(i.label) })), [t])
+  const tilItems = useMemo(() => TIL_ITEMS.map((i) => ({ ...i, label: t(i.label) })), [t])
   const saralashItems = useMemo(() => SARALASH_ITEMS.map((i) => ({ ...i, label: t(i.label) })), [t])
 
   const natija = useMemo(() => {
     // Kirillda lotincha yozilgan so'rov ham topilsin ("otkan" → "ўткан")
-    const sozlar = normalize(til === "kr" ? kiril(query) : query).split(" ").filter(Boolean)
+    const sozlar = normalize(til === "kr" ? kiril(query) : query)
+      .split(" ")
+      .filter(Boolean)
     const filtered = books.filter((b) => {
       if (janr && b.janr !== janr) return false
       if (muallif && b.muallif !== muallif) return false
       if (holat && b.holat !== holat) return false
+      if (kitobTili === "jahon" ? !b.matnTili : kitobTili && (b.matnTili ?? "uz") !== kitobTili) return false
       if (sozlar.length > 0) {
         const matn = normalize(`${b.nomi} ${b.muallif}`)
         if (!sozlar.every((s) => matn.includes(s))) return false
@@ -115,13 +106,13 @@ export function KatalogClient({
       if (saralash === "yil") return yilKaliti(a.yil) - yilKaliti(b.yil) || compareUz(a.nomi, b.nomi)
       return compareUz(a.nomi, b.nomi)
     })
-  }, [books, query, janr, muallif, holat, saralash, til])
+  }, [books, query, janr, muallif, holat, kitobTili, saralash, til])
 
-  const filtrBor = Boolean(query || janr || muallif || holat)
+  const filtrBor = Boolean(query || janr || muallif || holat || kitobTili)
 
   function tozalash() {
     setQuery("")
-    setParams({ q: null, janr: null, muallif: null, holat: null })
+    setParams({ q: null, janr: null, muallif: null, holat: null, tili: null })
   }
 
   return (
@@ -142,7 +133,7 @@ export function KatalogClient({
           />
         </div>
 
-        <div className="grid grid-cols-2 gap-2 lg:grid-cols-4">
+        <div className="grid grid-cols-2 gap-2 lg:grid-cols-5">
           <FilterSelect
             label={t("Janr")}
             items={janrItems}
@@ -162,6 +153,12 @@ export function KatalogClient({
             onChange={(v) => setParams({ holat: v === HAMMASI ? null : v })}
           />
           <FilterSelect
+            label={t("Kitob tili")}
+            items={tilItems}
+            value={kitobTili || HAMMASI}
+            onChange={(v) => setParams({ tili: v === HAMMASI ? null : v })}
+          />
+          <FilterSelect
             label={t("Saralash")}
             items={saralashItems}
             value={saralash}
@@ -173,7 +170,10 @@ export function KatalogClient({
           <p aria-live="polite" className="flex flex-wrap items-center gap-x-3 gap-y-1">
             {t("{n} ta kitob topildi", { n: natija.length })}
             {query.trim().length >= 3 && (
-              <Link href={`/qidiruv?q=${encodeURIComponent(query.trim())}`} className="inline-flex items-center gap-1 text-zar hover:underline">
+              <Link
+                href={`/qidiruv?q=${encodeURIComponent(query.trim())}`}
+                className="inline-flex items-center gap-1 text-zar hover:underline"
+              >
                 <TextSearch className="size-3.5" /> {t("“{q}” ni kitoblar matnidan qidirish", { q: query.trim() })}
               </Link>
             )}
@@ -226,11 +226,7 @@ function FilterSelect({
   onChange: (value: string) => void
 }) {
   return (
-    <Select
-      items={items}
-      value={value}
-      onValueChange={(v) => onChange(typeof v === "string" ? v : HAMMASI)}
-    >
+    <Select items={items} value={value} onValueChange={(v) => onChange(typeof v === "string" ? v : HAMMASI)}>
       <SelectTrigger aria-label={label} className="h-9 w-full min-w-0">
         <SelectValue />
       </SelectTrigger>

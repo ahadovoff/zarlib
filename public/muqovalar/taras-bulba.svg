@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="Taras Bulba — Nikolay Gogol">
+<title>Taras Bulba — Nikolay Gogol</title>
+<defs>
+<linearGradient id="sptarasbulba" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
+<filter id="dntarasbulba" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .12 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<linearGradient id="tarasbulba0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f8e4a8"/><stop offset="0.5" stop-color="#e8b860"/><stop offset="1" stop-color="#c8783a"/></linearGradient>
+<radialGradient id="tarasbulba1"><stop offset="0" stop-color="#fff0c0" stop-opacity="0.45"/><stop offset="1" stop-color="#fff0c0" stop-opacity="0"/></radialGradient>
+<linearGradient id="pptarasbulba" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1408" stop-opacity="0"/><stop offset="1" stop-color="#2a1408" stop-opacity=".88"/></linearGradient>
+<linearGradient id="pttarasbulba" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1408" stop-opacity=".7"/><stop offset="1" stop-color="#2a1408" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="400" height="600" fill="url(#tarasbulba0)"/>
+<circle cx="300" cy="220" r="145.6" fill="url(#tarasbulba1)"/>
+<circle cx="300" cy="220" r="56" fill="#fff0c0"/>
+<path d="M0 470 Q100 430 200 450 Q300 470 400 440 V600 H0 Z" fill="#a8783a"/><path d="M0 500 Q120 470 240 490 Q330 504 400 486 V600 H0 Z" fill="#7a5420"/>
+<path d="M35.91341497376561 516.572433358524 l-3 -18 M177.930991910398 549.0143472258933 l3 -16" stroke="#5a3a14" stroke-width="1.5"/>
+<path d="M178.04204868152738 526.3516931189224 l-3 -18 M19.02742311358452 545.7695170608349 l3 -16" stroke="#5a3a14" stroke-width="1.5"/>
+<path d="M298.28884145244956 532.8455303562805 l-3 -18 M19.132210314273834 524.7298798779957 l3 -16" stroke="#5a3a14" stroke-width="1.5"/>
+<path d="M240.37590445950627 540.9488844824955 l-3 -18 M154.70721488818526 493.44357797876 l3 -16" stroke="#5a3a14" stroke-width="1.5"/>
+<path d="M241.23400645330548 585.3652377706021 l-3 -18 M39.063580613583326 525.6357901752926 l3 -16" stroke="#5a3a14" stroke-width="1.5"/>
+<path d="M45.266382582485676 568.4345167083666 l-3 -18 M246.79348468780518 490.8547265524976 l3 -16" stroke="#5a3a14" stroke-width="1.5"/>
+<path d="M236.40622356906533 546.692158728838 l-3 -18 M132.62708755210042 494.3125909473747 l3 -16" stroke="#5a3a14" stroke-width="1.5"/>
+<path d="M129.60154237225652 580.4903418431059 l-3 -18 M326.72375636175275 493.8216546480544 l3 -16" stroke="#5a3a14" stroke-width="1.5"/>
+<path d="M9.664510563015938 540.9888357878663 l-3 -18 M254.97534219175577 572.2082297736779 l3 -16" stroke="#5a3a14" stroke-width="1.5"/>
+<path d="M133.42360546812415 548.5456316079944 l-3 -18 M17.921328265219927 540.0200887862593 l3 -16" stroke="#5a3a14" stroke-width="1.5"/>
+<path d="M291.54489040374756 522.0353440265171 l-3 -18 M176.1566841043532 509.5295993820764 l3 -16" stroke="#5a3a14" stroke-width="1.5"/>
+<path d="M2.3461638018488884 485.2716361149214 l-3 -18 M199.8062594793737 498.35964620811865 l3 -16" stroke="#5a3a14" stroke-width="1.5"/>
+<path d="M36.36930491775274 549.6690116403624 l-3 -18 M123.15399209037423 503.4997075679712 l3 -16" stroke="#5a3a14" stroke-width="1.5"/>
+<path d="M365.8513127826154 511.7844218038954 l-3 -18 M258.60556783154607 483.82678295020014 l3 -16" stroke="#5a3a14" stroke-width="1.5"/>
+<path d="M19.52926041558385 563.2221043528989 l-3 -18 M320.31777799129486 542.1808416419663 l3 -16" stroke="#5a3a14" stroke-width="1.5"/>
+<path d="M266.0343278199434 544.3779310910031 l-3 -18 M84.3880052678287 524.0037774364464 l3 -16" stroke="#5a3a14" stroke-width="1.5"/>
+<path d="M351.2553181499243 563.8127825735137 l-3 -18 M154.5505509711802 518.963693161495 l3 -16" stroke="#5a3a14" stroke-width="1.5"/>
+<path d="M213.5910153388977 556.2711803405546 l-3 -18 M135.95640491694212 504.8755252058618 l3 -16" stroke="#5a3a14" stroke-width="1.5"/>
+<path d="M261.15343319252133 488.64918240578845 l-3 -18 M167.92727215215564 585.0373722962104 l3 -16" stroke="#5a3a14" stroke-width="1.5"/>
+<path d="M79.04528649523854 511.1111039109528 l-3 -18 M394.45746103301644 572.4386106873862 l3 -16" stroke="#5a3a14" stroke-width="1.5"/>
+<path d="M199.70834851264954 508.5364914336242 l-3 -18 M140.06058452650905 491.0604314226657 l3 -16" stroke="#5a3a14" stroke-width="1.5"/>
+<path d="M181.81378785520792 574.120612135157 l-3 -18 M101.93810909986496 573.4512692294084 l3 -16" stroke="#5a3a14" stroke-width="1.5"/>
+<path d="M271.5319831855595 558.2868521567434 l-3 -18 M342.1442873775959 571.9134252239019 l3 -16" stroke="#5a3a14" stroke-width="1.5"/>
+<path d="M394.2716826684773 515.8835435728543 l-3 -18 M190.76273571699858 556.8216865113936 l3 -16" stroke="#5a3a14" stroke-width="1.5"/>
+<path d="M281.5102090127766 499.8214998166077 l-3 -18 M312.7436920069158 546.6657927189954 l3 -16" stroke="#5a3a14" stroke-width="1.5"/>
+<path d="M97.31232114136219 541.410331055522 l-3 -18 M203.90415638685226 567.120883401949 l3 -16" stroke="#5a3a14" stroke-width="1.5"/>
+<path d="M283.03975984454155 578.4084681677632 l-3 -18 M389.557449426502 489.18646406847984 l3 -16" stroke="#5a3a14" stroke-width="1.5"/>
+<path d="M293.9258494414389 482.03034994890913 l-3 -18 M215.6904375180602 582.6132019842044 l3 -16" stroke="#5a3a14" stroke-width="1.5"/>
+<path d="M270.9582056850195 577.1112831239589 l-3 -18 M278.4029138274491 534.1635068389587 l3 -16" stroke="#5a3a14" stroke-width="1.5"/>
+<path d="M396.28593353554606 571.8000647122972 l-3 -18 M3.4786042757332325 545.2725654444657 l3 -16" stroke="#5a3a14" stroke-width="1.5"/>
+<path d="M315.19772401079535 484.07050672220066 l-3 -18 M106.8918720819056 512.8086810163222 l3 -16" stroke="#5a3a14" stroke-width="1.5"/>
+<path d="M129.50398726388812 557.8438903600909 l-3 -18 M164.77256240323186 555.3647895995528 l3 -16" stroke="#5a3a14" stroke-width="1.5"/>
+<path d="M26.36683229357004 522.1517410734668 l-3 -18 M55.86536414921284 492.8937727911398 l3 -16" stroke="#5a3a14" stroke-width="1.5"/>
+<path d="M93.57544155791402 518.7142150267027 l-3 -18 M336.7455579340458 507.75399203645065 l3 -16" stroke="#5a3a14" stroke-width="1.5"/>
+<path d="M162.9361649043858 484.10988013260067 l-3 -18 M319.25576319918036 550.0946181220934 l3 -16" stroke="#5a3a14" stroke-width="1.5"/>
+<path d="M72.61384297162294 554.0805843984708 l-3 -18 M57.175581622868776 536.513865692541 l3 -16" stroke="#5a3a14" stroke-width="1.5"/>
+<path d="M198.50754123181105 496.1106849485077 l-3 -18 M305.7872327044606 581.9378155632876 l3 -16" stroke="#5a3a14" stroke-width="1.5"/>
+<path d="M117.68823964521289 575.5541800078936 l-3 -18 M143.38333560153842 481.828444423154 l3 -16" stroke="#5a3a14" stroke-width="1.5"/>
+<path d="M226.6254405491054 532.5674036238343 l-3 -18 M357.225024420768 541.0008259303868 l3 -16" stroke="#5a3a14" stroke-width="1.5"/>
+<path d="M35.57620281353593 516.8373048235662 l-3 -18 M103.91993438825011 568.5078490804881 l3 -16" stroke="#5a3a14" stroke-width="1.5"/>
+<g transform="translate(150 470) scale(1.5)" fill="#2a1408">
+<ellipse cx="0" cy="-17" rx="20" ry="8"/><path d="M-12 -21 L-22 -38 L-26 -37 L-34 -30 L-32 -27 L-24 -31 L-16 -16 Z"/><path d="M-23 -38 L-21 -44 L-19 -38 Z"/>
+<path d="M18 -21 C27 -20 30 -10 26 -2 C25 -9 22 -14 17 -14 Z"/>
+<path d="M-15 -12 L-26 -4 L-24 -1 L-12 -9 Z M-8 -11 L-14 0 L-10 1 L-4 -10 Z M9 -11 L18 -2 L21 -4 L12 -12 Z M15 -12 L28 -8 L28 -5 L16 -9 Z"/>
+<path d="M-5 -24 L-3 -42 L4 -42 L6 -24 Z"/><circle cx="0.5" cy="-47" r="5"/><path d="M-5 -50 Q0.5 -57 6 -50 Z"/>
+<path d="M1 -25 L3 -12 L6 -12 L5 -25 Z"/><path d="M4 -40 L14 -33 L12 -31 L3 -37 Z"/></g>
+<path d="M150 360 Q130 330 120 300" stroke="#2a1408" stroke-width="4" fill="none"/><path d="M150 380 L196 300" stroke="#c8c0b0" stroke-width="3"/>
+<g transform="translate(300 480) scale(0.9)" fill="#3a1e0c">
+<ellipse cx="0" cy="-17" rx="20" ry="8"/><path d="M-12 -21 L-22 -38 L-26 -37 L-34 -30 L-32 -27 L-24 -31 L-16 -16 Z"/><path d="M-23 -38 L-21 -44 L-19 -38 Z"/>
+<path d="M18 -21 C27 -20 30 -10 26 -2 C25 -9 22 -14 17 -14 Z"/>
+<path d="M-15 -12 L-18 0 L-15 0 L-12 -11 Z M-8 -11 L-7 0 L-4 0 L-5 -11 Z M9 -11 L11 0 L14 0 L12 -11 Z M15 -12 L19 0 L22 0 L17 -13 Z"/>
+<path d="M-5 -24 L-3 -42 L4 -42 L6 -24 Z"/><circle cx="0.5" cy="-47" r="5"/><path d="M-5 -50 Q0.5 -57 6 -50 Z"/>
+<path d="M1 -25 L3 -12 L6 -12 L5 -25 Z"/><path d="M4 -40 L14 -33 L12 -31 L3 -37 Z"/></g>
+<rect x="0" y="470" width="400" height="130" fill="url(#pptarasbulba)"/>
+<rect x="0" y="0" width="400" height="223.8" fill="url(#pttarasbulba)"/>
+<rect width="400" height="600" fill="#000" filter="url(#dntarasbulba)"/>
+<text x="213" y="56" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="11" letter-spacing="5" fill="#7a3a14">QISSA</text>
+<text x="213" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="56" letter-spacing="-1" fill="#4a1e0a"><tspan x="213" y="125.5">Taras</tspan><tspan x="213" y="183.8">Bulba</tspan></text>
+<text x="213" y="556" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="14" letter-spacing="3" fill="#fff4d8">NIKOLAY GOGOL</text>
+<text x="213" y="578" text-anchor="middle" font-family="Georgia, serif" font-size="10" letter-spacing="6" fill="#fff4d8" fill-opacity=".6">ZARLIB</text>
+<rect x="0" y="0" width="26" height="600" fill="url(#sptarasbulba)"/>
+<line x1="26" y1="0" x2="26" y2="600" stroke="#000" stroke-opacity=".25"/>
+</svg>

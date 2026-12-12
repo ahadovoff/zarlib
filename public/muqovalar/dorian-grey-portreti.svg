@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="Dorian Greyning portreti — Oskar Uayld">
+<title>Dorian Greyning portreti — Oskar Uayld</title>
+<defs>
+<linearGradient id="spdoriangreyportreti" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
+<filter id="dndoriangreyportreti" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .12 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<linearGradient id="doriangreyportreti0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e1a14"/><stop offset="1" stop-color="#3a2e20"/></linearGradient>
+
+</defs>
+<rect x="0" y="0" width="400" height="600" fill="url(#doriangreyportreti0)"/>
+<g opacity=".25"><path d="M0 0 V600" stroke="#c8a060" stroke-width="12"/><path d="M54 0 V600" stroke="#c8a060" stroke-width="12"/><path d="M108 0 V600" stroke="#c8a060" stroke-width="12"/><path d="M162 0 V600" stroke="#c8a060" stroke-width="12"/><path d="M216 0 V600" stroke="#c8a060" stroke-width="12"/><path d="M270 0 V600" stroke="#c8a060" stroke-width="12"/><path d="M324 0 V600" stroke="#c8a060" stroke-width="12"/><path d="M378 0 V600" stroke="#c8a060" stroke-width="12"/></g>
+<rect x="99" y="181" width="228" height="298" fill="#b8902e"/><rect x="107" y="189" width="212" height="282" fill="none" stroke="#00000040" stroke-width="2"/><rect x="113" y="195" width="200" height="270" fill="#2a2430"/>
+<defs><clipPath id="drg"><rect x="113" y="195" width="200" height="270"/></clipPath></defs><g clip-path="url(#drg)"><ellipse cx="213" cy="300" rx="52" ry="64" fill="#d8c8a8"/><path d="M161 290 Q160 220 213 220 Q266 220 265 290 Q250 250 213 248 Q176 250 161 290 Z" fill="#3a2a1a"/><path d="M130 470 Q140 380 213 372 Q286 380 296 470 Z" fill="#1a1a24"/><path d="M213 236 L200 300 M226 250 L214 330 M190 260 L182 320" stroke="#5a2a2a" stroke-width="2" opacity=".7"/><ellipse cx="193" cy="300" rx="7" ry="5" fill="#2a1a1a"/><ellipse cx="233" cy="300" rx="7" ry="5" fill="#2a1a1a"/><path d="M200 334 Q213 342 226 334" stroke="#5a2a2a" stroke-width="3" fill="none"/></g>
+<path d="M213 195 L232 280 L208 330 L226 400 L213 465" stroke="#0a0806" stroke-width="2.4" fill="none" opacity=".8"/>
+<g transform="translate(330 520) scale(1.1)"><path d="M0 0 C-4 30 4 60 0 90" stroke="#3a4a2a" stroke-width="3" fill="none"/><path d="M0 40 C-20 30 -28 40 -30 50 C-16 52 -6 48 0 40 Z M0 58 C18 50 28 58 30 66 C16 70 6 66 0 58 Z" fill="#3a4a2a"/><g fill="#c8a060"><circle cx="0" cy="-6" r="14"/><path d="M-16 -4 C-22 14 -6 22 0 18 C6 22 22 14 16 -4 C10 8 -10 8 -16 -4 Z"/></g><path d="M-6 -10 C0 -2 6 -6 6 -12 M-8 -2 C0 6 8 2 10 -4" stroke="#00000040" stroke-width="1.6" fill="none"/></g>
+
+
+<rect width="400" height="600" fill="#000" filter="url(#dndoriangreyportreti)"/>
+<text x="213" y="56" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="11" letter-spacing="5" fill="#c8a060">ROMAN</text>
+<text x="213" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="56" letter-spacing="-1" fill="#f0d898"><tspan x="213" y="125.5">Dorian</tspan><tspan x="213" y="183.8">Greyning</tspan><tspan x="213" y="242">portreti</tspan></text>
+<text x="213" y="556" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="14" letter-spacing="3" fill="#f0d898">OSKAR UAYLD</text>
+<text x="213" y="578" text-anchor="middle" font-family="Georgia, serif" font-size="10" letter-spacing="6" fill="#f0d898" fill-opacity=".6">ZARLIB</text>
+<rect x="0" y="0" width="26" height="600" fill="url(#spdoriangreyportreti)"/>
+<line x1="26" y1="0" x2="26" y2="600" stroke="#000" stroke-opacity=".25"/>
+</svg>

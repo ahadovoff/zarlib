@@ -131,6 +131,8 @@ CREATE TABLE IF NOT EXISTS rate_limits (
       maqsad  INTEGER NOT NULL CHECK (maqsad BETWEEN 1 AND 500),
       PRIMARY KEY (user_id, yil)
     )`,
+  `-- Kod bilan qo'shilgan kitoblar (lib/jahon-kitoblar.ts): bir marta qo'shiladi, admin o'chirsa qaytmaydi
+    CREATE TABLE IF NOT EXISTS kitob_urug (id TEXT PRIMARY KEY)`,
 ]
 
 /** Eski bazalar uchun qo'shimcha ustunlar: [jadval, ustun, ta'rif] */

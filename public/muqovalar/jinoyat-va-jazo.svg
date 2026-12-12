@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="Jinoyat va jazo — Fyodor Dostoyevskiy">
+<title>Jinoyat va jazo — Fyodor Dostoyevskiy</title>
+<defs>
+<linearGradient id="spjinoyatvajazo" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
+<filter id="dnjinoyatvajazo" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .12 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<linearGradient id="jinoyatvajazo0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8c890"/><stop offset="0.5" stop-color="#a89a5a"/><stop offset="1" stop-color="#5a4e2a"/></linearGradient>
+<radialGradient id="jinoyatvajazo1"><stop offset="0" stop-color="#fff4c8" stop-opacity="0.5"/><stop offset="1" stop-color="#fff4c8" stop-opacity="0"/></radialGradient>
+<linearGradient id="ppjinoyatvajazo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14120a" stop-opacity="0"/><stop offset="1" stop-color="#14120a" stop-opacity=".88"/></linearGradient>
+<linearGradient id="ptjinoyatvajazo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14120a" stop-opacity=".7"/><stop offset="1" stop-color="#14120a" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="400" height="600" fill="url(#jinoyatvajazo0)"/>
+<g fill="#3a3218"><path d="M0 0 H70 V600 H0 Z"/><path d="M330 0 H400 V600 H330 Z"/></g>
+<g fill="#5a5030"><path d="M110 560 h180 v14 h-180 Z" opacity="0.5"/><path d="M116 520 h168 v14 h-168 Z" opacity="0.55"/><path d="M122 480 h156 v14 h-156 Z" opacity="0.6"/><path d="M128 440 h144 v14 h-144 Z" opacity="0.65"/><path d="M134 400 h132 v14 h-132 Z" opacity="0.7"/><path d="M140 360 h120 v14 h-120 Z" opacity="0.75"/><path d="M146 320 h108 v14 h-108 Z" opacity="0.8"/><path d="M152 280 h96 v14 h-96 Z" opacity="0.8500000000000001"/><path d="M158 240 h84 v14 h-84 Z" opacity="0.9"/><path d="M164 200 h72 v14 h-72 Z" opacity="0.95"/></g>
+<path d="M150 600 L170 420 Q174 390 200 386 Q226 390 230 420 L250 600 Z" fill="#14120a"/><circle cx="200" cy="364" r="22" fill="#14120a"/><path d="M174 360 Q200 330 226 360 L230 352 Q200 320 170 352 Z" fill="#14120a"/>
+<g transform="rotate(-30 280 470)"><rect x="276" y="400" width="8" height="120" fill="#5a3a1a"/><path d="M270 400 Q260 384 284 380 L310 384 L304 404 Z" fill="#8a8a8a"/></g>
+<circle cx="213" cy="120" r="120" fill="url(#jinoyatvajazo1)"/>
+<rect x="0" y="470" width="400" height="130" fill="url(#ppjinoyatvajazo)"/>
+<rect x="0" y="0" width="400" height="223.8" fill="url(#ptjinoyatvajazo)"/>
+<rect width="400" height="600" fill="#000" filter="url(#dnjinoyatvajazo)"/>
+<text x="213" y="56" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="11" letter-spacing="5" fill="#5a4e2a">ROMAN</text>
+<text x="213" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="56" letter-spacing="-1" fill="#1e1a0a"><tspan x="213" y="125.5">Jinoyat</tspan><tspan x="213" y="183.8">va jazo</tspan></text>
+<text x="213" y="556" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="14" letter-spacing="3" fill="#f4ecd0">FYODOR DOSTOYEVSKIY</text>
+<text x="213" y="578" text-anchor="middle" font-family="Georgia, serif" font-size="10" letter-spacing="6" fill="#f4ecd0" fill-opacity=".6">ZARLIB</text>
+<rect x="0" y="0" width="26" height="600" fill="url(#spjinoyatvajazo)"/>
+<line x1="26" y1="0" x2="26" y2="600" stroke="#000" stroke-opacity=".25"/>
+</svg>

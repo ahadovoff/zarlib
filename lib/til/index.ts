@@ -25,8 +25,7 @@ export const tilmi = (v: unknown): v is Til => typeof v === "string" && (TILLAR 
 export type Ozgaruvchilar = Record<string, string | number>
 export type T = (matn: string, oz?: Ozgaruvchilar) => string
 
-const qoy = (matn: string, oz?: Ozgaruvchilar) =>
-  oz ? matn.replace(/\{(\w+)\}/g, (b, k: string) => (k in oz ? String(oz[k]) : b)) : matn
+const qoy = (matn: string, oz?: Ozgaruvchilar) => (oz ? matn.replace(/\{(\w+)\}/g, (b, k: string) => (k in oz ? String(oz[k]) : b)) : matn)
 
 /** Bitta matnni tanlangan tilga o'giradi */
 export function tarjima(til: Til, matn: string, oz?: Ozgaruvchilar): string {
@@ -47,6 +46,11 @@ export function tarjimon(til: Til): T {
 /** Kitob ma'lumotlari (nomi, muallifi, tavsifi) — faqat kirillda o'giriladi; matn tilidan qat'i nazar */
 export function matnTil(til: Til, matn: string): string {
   return til === "kr" ? kiril(matn) : matn
+}
+
+/** Kitob matni uchun: faqat o'zbekcha matn kirillga o'giriladi (ruscha va inglizcha matnlar o'zgarmaydi) */
+export function kitobMatniTil(til: Til, matnTili: string | undefined, matn: string): string {
+  return til === "kr" && (!matnTili || matnTili === "uz") ? kiril(matn) : matn
 }
 
 /** Rus tilida "N ta kitob" kabi so'zlar uchun to'g'ri ko'plik shakli: [1 книга, 2 книги, 5 книг] */

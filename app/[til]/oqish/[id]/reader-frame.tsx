@@ -35,7 +35,7 @@ import { OvozliOqish } from "./ovozli-oqish"
 import { ReaderProvider, useReader } from "./reader-context"
 
 type FrameProps = {
-  book: { id: string; nomi: string; muallif: string }
+  book: { id: string; nomi: string; muallif: string; matnTili: "uz" | "ru" | "en" }
   mundarija: string[]
   children: React.ReactNode
 }
@@ -115,7 +115,7 @@ function Frame({ book, mundarija, children }: FrameProps) {
               {bob > 0 && ` · ${t("{n}-bob", { n: `${bob}/${jami}` })}`}
             </p>
           </div>
-          <OvozliOqish bookId={book.id} />
+          <OvozliOqish bookId={book.id} matnTili={book.matnTili} />
           <TopButton label={t("Mundarija")} onClick={() => setTocOpen(true)}>
             <List className="size-5" />
           </TopButton>

@@ -5,7 +5,11 @@ import path from "node:path"
 import { createClient } from "@libsql/client"
 
 import { kontekst, r1 } from "./chizgich.mjs"
-import { sahnalar } from "./sahnalar.mjs"
+import { JAHON_KITOBLARI } from "../../lib/jahon-kitoblar.ts"
+import { sahnalar as ozbek } from "./sahnalar.mjs"
+import { jahonSahnalari } from "./sahnalar-jahon.mjs"
+
+const sahnalar = { ...ozbek, ...jahonSahnalari }
 
 const OUT = path.resolve(process.argv[2] ?? "public/muqovalar")
 fs.mkdirSync(OUT, { recursive: true })
@@ -84,9 +88,13 @@ ${s.parda && yuqori ? `<rect x="0" y="0" width="400" height="${r1(birinchiY + (q
 }
 
 const db = createClient({ url: "file:data/kutubxona.db" })
-const kitoblar = (await db.execute("SELECT id, nomi, muallif, janr FROM kitoblar ORDER BY tartib, id")).rows
+const bazada = (await db.execute("SELECT id, nomi, muallif, janr FROM kitoblar ORDER BY tartib, id")).rows
+// Jahon adabiyoti kitoblari bazaga ilova birinchi ulanganda qo'shiladi — muqovalar undan oldin ham yasalsin
+const kitoblar = [...bazada, ...JAHON_KITOBLARI.filter((j) => !bazada.some((k) => k.id === j.id))]
+const faqat = process.argv[3] ? new Set(process.argv[3].split(",")) : null
 let n = 0
 for (const k of kitoblar) {
+  if (faqat && !faqat.has(k.id)) continue
   fs.writeFileSync(path.join(OUT, `${k.id}.svg`), muqova(k))
   n++
 }

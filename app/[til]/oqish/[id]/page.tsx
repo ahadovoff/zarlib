@@ -8,7 +8,7 @@ import { BookCover } from "@/components/book-cover"
 import { getBook, shuMuallifning, staticBookParams, type Book } from "@/lib/kitoblar-til"
 import { getBob, getMatnInfo, type MatnInfo } from "@/lib/matn"
 import { htmlToText } from "@/lib/sanitize"
-import { matnTil, type T } from "@/lib/til"
+import { kitobMatniTil, type T } from "@/lib/til"
 import { tilOl, tOl } from "@/lib/til/server"
 
 import { ChapterTracker, OverallProgress } from "./chapter-tracker"
@@ -50,8 +50,8 @@ async function Reader({ params, searchParams }: Pick<PageProps<"/[til]/oqish/[id
 
   return (
     <ReaderFrame
-      book={{ id: book.id, nomi: book.nomi, muallif: book.muallif }}
-      mundarija={info.boblar.map((b) => matnTil(til, htmlToText(b.sarlavha)))}
+      book={{ id: book.id, nomi: book.nomi, muallif: book.muallif, matnTili: book.matnTili ?? "uz" }}
+      mundarija={info.boblar.map((b) => kitobMatniTil(til, book.matnTili, htmlToText(b.sarlavha)))}
     >
       {/* ?bob= faqat shu yerda o'qiladi — so'rov vaqtida, faqat bitta bob yuboriladi */}
       <Suspense fallback={<ChapterSkeleton />}>
@@ -80,13 +80,14 @@ async function Chapter({
   const til = await tilOl()
   const t = await tOl()
   // Kirillda kitob matni ham avtomatik kirillga o'giriladi (HTML teglariga tegilmaydi)
+  const k = (s: string) => kitobMatniTil(til, book.matnTili, s)
   const bob =
-    til === "kr"
+    til === "kr" && !book.matnTili
       ? {
           ...asl,
-          sarlavha: matnTil(til, asl.sarlavha),
-          bloklar: asl.bloklar.map((b) => ({ ...b, html: matnTil(til, b.html) })),
-          izohlar: asl.izohlar.map((z) => matnTil(til, z)),
+          sarlavha: k(asl.sarlavha),
+          bloklar: asl.bloklar.map((b) => ({ ...b, html: k(b.html) })),
+          izohlar: asl.izohlar.map((z) => k(z)),
         }
       : asl
 
@@ -100,7 +101,7 @@ async function Chapter({
       <Tushuntir bookId={book.id} bob={raqam} />
 
       <main className="flex-1 px-4 pt-8 pb-10 sm:px-6 sm:pt-12">
-        <article className="oqish-matn mx-auto">
+        <article className="oqish-matn mx-auto" lang={book.matnTili ?? "uz"}>
           <p className="mb-2 text-center font-sans text-xs tracking-[0.2em] text-[var(--r-muted)] uppercase">
             {t("{n}-bob · {jami} tadan", { n: raqam, jami })}
           </p>
@@ -146,11 +147,7 @@ async function Chapter({
         <div className="mx-auto flex max-w-5xl flex-col gap-2 px-3 pt-2 pb-[max(0.5rem,env(safe-area-inset-bottom))] sm:px-4">
           <OverallProgress />
           <div className="flex items-center justify-between gap-2">
-            {raqam > 1 ? (
-              <NavLink href={`${base}?bob=${raqam - 1}`} dir="prev" t={t} />
-            ) : (
-              <span className="h-11" />
-            )}
+            {raqam > 1 ? <NavLink href={`${base}?bob=${raqam - 1}`} dir="prev" t={t} /> : <span className="h-11" />}
             <span className="text-xs text-[var(--r-muted)] tabular-nums">
               {raqam} / {jami}
             </span>
@@ -248,9 +245,7 @@ async function BookEnd({ book, raqam, t }: { book: Book; raqam: number; t: T }) 
               <li key={b.id}>
                 <Link href={`/kitob/${b.id}`} className="group flex flex-col gap-2">
                   <BookCover book={b} sizes="120px" />
-                  <span className="line-clamp-2 text-xs leading-snug font-medium group-hover:text-[var(--r-accent)]">
-                    {b.nomi}
-                  </span>
+                  <span className="line-clamp-2 text-xs leading-snug font-medium group-hover:text-[var(--r-accent)]">{b.nomi}</span>
                 </Link>
               </li>
             ))}

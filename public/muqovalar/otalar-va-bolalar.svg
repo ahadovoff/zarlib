@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="Otalar va bolalar — Ivan Turgenev">
+<title>Otalar va bolalar — Ivan Turgenev</title>
+<defs>
+<linearGradient id="spotalarvabolalar" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
+<filter id="dnotalarvabolalar" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .12 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<linearGradient id="otalarvabolalar0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8f0d0"/><stop offset="0.5" stop-color="#c8d8a0"/><stop offset="1" stop-color="#8aa860"/></linearGradient>
+<radialGradient id="otalarvabolalar1"><stop offset="0" stop-color="#fff8d8" stop-opacity="0.45"/><stop offset="1" stop-color="#fff8d8" stop-opacity="0"/></radialGradient>
+<linearGradient id="ppotalarvabolalar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14200c" stop-opacity="0"/><stop offset="1" stop-color="#14200c" stop-opacity=".88"/></linearGradient>
+<linearGradient id="ptotalarvabolalar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14200c" stop-opacity=".7"/><stop offset="1" stop-color="#14200c" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="400" height="600" fill="url(#otalarvabolalar0)"/>
+<circle cx="90" cy="150" r="88.4" fill="url(#otalarvabolalar1)"/>
+<circle cx="90" cy="150" r="34" fill="#fff8d8"/>
+<path d="M220 470 L220 330 L310 280 L400 330 L400 470 Z" fill="#f4ecd8"/><path d="M210 336 L310 276 L410 336" fill="none" stroke="#8a4a2a" stroke-width="10"/><g fill="#5a7a9a"><rect x="240" y="360" width="26" height="36"/><rect x="290" y="360" width="26" height="36"/><rect x="340" y="360" width="26" height="36"/></g>
+<g fill="#3a5a2a"><rect x="153" y="386" width="14" height="84" fill="#4a3a22"/><circle cx="160" cy="365" r="70"/><circle cx="118" cy="393" r="45.5"/><circle cx="202" cy="389.5" r="49"/></g>
+<rect x="0" y="470" width="400" height="130" fill="#6a8a40"/>
+<g fill="#2a3a1a"><path d="M60 600 L66 470 Q68 446 88 444 Q108 446 110 470 L116 600 Z"/><circle cx="88" cy="426" r="18"/><path d="M110 470 L130 520" stroke="#2a3a1a" stroke-width="4"/></g>
+<g fill="#14200c"><path d="M150 600 L158 460 Q160 432 184 428 Q208 432 210 460 L218 600 Z"/><circle cx="184" cy="408" r="20"/><path d="M164 404 Q184 380 204 404 L204 396 Q184 376 164 396 Z"/></g>
+<rect x="0" y="470" width="400" height="130" fill="url(#ppotalarvabolalar)"/>
+<rect x="0" y="0" width="400" height="223.8" fill="url(#ptotalarvabolalar)"/>
+<rect width="400" height="600" fill="#000" filter="url(#dnotalarvabolalar)"/>
+<text x="213" y="56" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="11" letter-spacing="5" fill="#5a6a3a">ROMAN</text>
+<text x="213" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="56" letter-spacing="-1" fill="#2a3a1a"><tspan x="213" y="125.5">Otalar va</tspan><tspan x="213" y="183.8">bolalar</tspan></text>
+<text x="213" y="556" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="14" letter-spacing="3" fill="#f8f4e4">IVAN TURGENEV</text>
+<text x="213" y="578" text-anchor="middle" font-family="Georgia, serif" font-size="10" letter-spacing="6" fill="#f8f4e4" fill-opacity=".6">ZARLIB</text>
+<rect x="0" y="0" width="26" height="600" fill="url(#spotalarvabolalar)"/>
+<line x1="26" y1="0" x2="26" y2="600" stroke="#000" stroke-opacity=".25"/>
+</svg>

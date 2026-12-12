@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="Oq So'yloq — Jek London">
+<title>Oq So'yloq — Jek London</title>
+<defs>
+<linearGradient id="spoqsoyloq" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
+<filter id="dnoqsoyloq" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .12 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<linearGradient id="oqsoyloq0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a8c0d8"/><stop offset="0.5" stop-color="#d8e4ee"/><stop offset="1" stop-color="#f4f6f8"/></linearGradient>
+
+</defs>
+<rect x="0" y="0" width="400" height="600" fill="url(#oqsoyloq0)"/>
+<g fill="#ffffff" opacity="0.7" transform="translate(90 120) scale(1.2)"><ellipse cx="0" cy="0" rx="34" ry="12"/><ellipse cx="-14" cy="-8" rx="16" ry="12"/><ellipse cx="10" cy="-12" rx="18" ry="15"/><ellipse cx="28" cy="-4" rx="12" ry="9"/></g>
+<g fill="#2a3a44"><path d="M40 230 L7.799999999999997 333.5 L72.2 333.5 Z"/><path d="M40 276 L-19.799999999999997 372.6 L99.8 372.6 Z"/><path d="M40 322 L-47.400000000000006 411.7 L127.4 411.7 Z"/><path d="M40 368 L-75 450.8 L155 450.8 Z"/><rect x="37" y="432.4" width="6" height="27.599999999999998"/></g>
+<g fill="#ffffff" opacity=".85"><path d="M21.6 326.6 L58.4 326.6 L40 312.79999999999995 Z"/><path d="M0.8999999999999986 365.70000000000005 L79.1 365.70000000000005 L40 351.9 Z"/><path d="M-19.799999999999997 404.8 L99.8 404.8 L40 390.99999999999994 Z"/><path d="M-40.5 443.90000000000003 L120.5 443.90000000000003 L40 430.09999999999997 Z"/></g>
+<g fill="#3a4a54"><path d="M110 290 L86.2 366.5 L133.8 366.5 Z"/><path d="M110 324 L65.8 395.4 L154.2 395.4 Z"/><path d="M110 358 L45.400000000000006 424.3 L174.6 424.3 Z"/><path d="M110 392 L25 453.2 L195 453.2 Z"/><rect x="107" y="439.6" width="6" height="20.4"/></g>
+<g fill="#ffffff" opacity=".85"><path d="M96.4 361.4 L123.6 361.4 L110 351.2 Z"/><path d="M81.1 390.29999999999995 L138.9 390.29999999999995 L110 380.09999999999997 Z"/><path d="M65.8 419.2 L154.2 419.2 L110 409 Z"/><path d="M50.5 448.09999999999997 L169.5 448.09999999999997 L110 437.9 Z"/></g>
+<g fill="#2a3a44"><path d="M330 260 L302 350 L358 350 Z"/><path d="M330 300 L278 384 L382 384 Z"/><path d="M330 340 L254 418 L406 418 Z"/><path d="M330 380 L230 452 L430 452 Z"/><rect x="327" y="436" width="6" height="24"/></g>
+<g fill="#ffffff" opacity=".85"><path d="M314 344 L346 344 L330 332 Z"/><path d="M296 378 L364 378 L330 366 Z"/><path d="M278 412 L382 412 L330 400 Z"/><path d="M260 446 L400 446 L330 434 Z"/></g>
+<g fill="#3a4a54"><path d="M380 310 L359 377.5 L401 377.5 Z"/><path d="M380 340 L341 403 L419 403 Z"/><path d="M380 370 L323 428.5 L437 428.5 Z"/><path d="M380 400 L305 454 L455 454 Z"/><rect x="377" y="442" width="6" height="18"/></g>
+<g fill="#ffffff" opacity=".85"><path d="M368 373 L392 373 L380 364 Z"/><path d="M354.5 398.5 L405.5 398.5 L380 389.5 Z"/><path d="M341 424 L419 424 L380 415 Z"/><path d="M327.5 449.5 L432.5 449.5 L380 440.5 Z"/></g>
+<rect x="0" y="460" width="400" height="140" fill="#eef2f6"/>
+<g fill="#f8f8f4" transform="translate(210 520) scale(1.9)"><path d="M-40 -34 Q-10 -44 26 -38 L32 -40 Q40 -58 52 -62 L50 -74 L58 -60 L64 -60 Q66 -50 56 -46 L44 -40 Q42 -24 34 -18 L36 0 L30 0 L26 -16 L-24 -16 L-28 0 L-34 0 L-34 -20 Q-46 -26 -40 -34 Z"/><path d="M-40 -34 Q-60 -40 -66 -56 Q-56 -44 -40 -40 Z"/></g>
+<g transform="translate(210 520) scale(1.9)"><path d="M-40 -34 Q-10 -44 26 -38 L32 -40 Q40 -58 52 -62 L50 -74 L58 -60 L64 -60 Q66 -50 56 -46 L44 -40 Q42 -24 34 -18 L36 0 L30 0 L26 -16 L-24 -16 L-28 0 L-34 0 L-34 -20 Q-46 -26 -40 -34 Z" fill="none" stroke="#5a6a74" stroke-width="1.6"/><circle cx="55" cy="-55" r="1.8" fill="#2a3a44"/></g>
+
+
+<rect width="400" height="600" fill="#000" filter="url(#dnoqsoyloq)"/>
+<text x="213" y="56" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="11" letter-spacing="5" fill="#4a5a66">ROMAN</text>
+<text x="213" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="51.6" letter-spacing="-1" fill="#1e2c36"><tspan x="213" y="121.5">Oq Soʼyloq</tspan></text>
+<text x="213" y="556" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="14" letter-spacing="3" fill="#1e2c36">JEK LONDON</text>
+<text x="213" y="578" text-anchor="middle" font-family="Georgia, serif" font-size="10" letter-spacing="6" fill="#1e2c36" fill-opacity=".6">ZARLIB</text>
+<rect x="0" y="0" width="26" height="600" fill="url(#spoqsoyloq)"/>
+<line x1="26" y1="0" x2="26" y2="600" stroke="#000" stroke-opacity=".25"/>
+</svg>

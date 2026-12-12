@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="Mumu — Ivan Turgenev">
+<title>Mumu — Ivan Turgenev</title>
+<defs>
+<linearGradient id="spmumu" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
+<filter id="dnmumu" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .12 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<linearGradient id="mumu0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4d8a8"/><stop offset="0.5" stop-color="#e8a87a"/><stop offset="1" stop-color="#a86a6a"/></linearGradient>
+<radialGradient id="mumu1"><stop offset="0" stop-color="#fff0c8" stop-opacity="0.45"/><stop offset="1" stop-color="#fff0c8" stop-opacity="0"/></radialGradient>
+<linearGradient id="ppmumu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1e1a" stop-opacity="0"/><stop offset="1" stop-color="#2a1e1a" stop-opacity=".88"/></linearGradient>
+<linearGradient id="ptmumu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1e1a" stop-opacity=".7"/><stop offset="1" stop-color="#2a1e1a" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="400" height="600" fill="url(#mumu0)"/>
+<circle cx="213" cy="380" r="182" fill="url(#mumu1)"/>
+<circle cx="213" cy="380" r="70" fill="#fff0c8"/>
+<path d="M0 400 Q120 386 220 404 T400 394 V440 Q260 426 160 444 T0 436 Z" fill="#5a6a8a"/>
+<g stroke="#f4d8b8" stroke-width="2" stroke-linecap="round" opacity=".6"><path d="M90 414 h40"/><path d="M200 422 h60"/><path d="M300 412 h34"/></g>
+<rect x="0" y="400" width="400" height="200" fill="#4a5a7a"/>
+<path d="M0 600 L0 430 Q10 426 20 430 T40 430 Q50 426 60 430 T80 430 Q90 426 100 430 T120 430 Q130 426 140 430 T160 430 Q170 426 180 430 T200 430 Q210 426 220 430 T240 430 Q250 426 260 430 T280 430 Q290 426 300 430 T320 430 Q330 426 340 430 T360 430 Q370 426 380 430 T400 430 L400 600 Z" fill="#6a7a9a" opacity="0.8"/>
+<path d="M0 600 L0 480 Q12.5 475 25 480 T50 480 Q62.5 475 75 480 T100 480 Q112.5 475 125 480 T150 480 Q162.5 475 175 480 T200 480 Q212.5 475 225 480 T250 480 Q262.5 475 275 480 T300 480 Q312.5 475 325 480 T350 480 Q362.5 475 375 480 T400 480 L400 600 Z" fill="#3a4a6a" opacity="0.8"/>
+<path d="M120 470 Q213 500 306 470 L290 500 Q213 520 136 500 Z" fill="#2a1e1a"/>
+<g fill="#1a1210" transform="translate(200 476) scale(0.85)"><circle cx="0" cy="-60" r="7"/><path d="M-7 -52 L7 -52 L8 -24 L-8 -24 Z"/><path d="M-7 -25 L-6 0 L-1 0 L0 -22 Z M0 -22 L1 0 L6 0 L7 -25 Z"/><path d="M6 -50 L12 -30 L9 -29 L4 -46 Z M-6 -50 L-12 -30 L-9 -29 L-4 -46 Z"/></g>
+<g fill="#f4ecd8" transform="translate(250 474) scale(0.35)"><path d="M-40 -34 Q-10 -44 26 -38 L32 -40 Q40 -58 52 -62 L50 -74 L58 -60 L64 -60 Q66 -50 56 -46 L44 -40 Q42 -24 34 -18 L36 0 L30 0 L26 -16 L-24 -16 L-28 0 L-34 0 L-34 -20 Q-46 -26 -40 -34 Z"/><path d="M-40 -34 Q-60 -40 -66 -56 Q-56 -44 -40 -40 Z"/></g>
+<rect x="0" y="470" width="400" height="130" fill="url(#ppmumu)"/>
+<rect x="0" y="0" width="400" height="180.2" fill="url(#ptmumu)"/>
+<rect width="400" height="600" fill="#000" filter="url(#dnmumu)"/>
+<text x="213" y="56" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="11" letter-spacing="5" fill="#8a4a3a">HIKOYA</text>
+<text x="213" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="72" letter-spacing="-1" fill="#4a1e1e"><tspan x="213" y="140.2">Mumu</tspan></text>
+<text x="213" y="556" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="14" letter-spacing="3" fill="#fff4e0">IVAN TURGENEV</text>
+<text x="213" y="578" text-anchor="middle" font-family="Georgia, serif" font-size="10" letter-spacing="6" fill="#fff4e0" fill-opacity=".6">ZARLIB</text>
+<rect x="0" y="0" width="26" height="600" fill="url(#spmumu)"/>
+<line x1="26" y1="0" x2="26" y2="600" stroke="#000" stroke-opacity=".25"/>
+</svg>

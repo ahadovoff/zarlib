@@ -37,6 +37,8 @@ export function QorYogishi() {
     if (!canvas || !ctx) return
     const root = document.documentElement
     const kamHarakat = matchMedia("(prefers-reduced-motion: reduce)")
+    // Telefon va planshetlarda yengilroq: kamroq parcha, past aniqlik, 30 kadr/soniya — batareya va tezlik uchun
+    const yengil = matchMedia("(pointer: coarse), (max-width: 768px)").matches
 
     let w = 0
     let h = 0
@@ -67,13 +69,13 @@ export function QorYogishi() {
     }
 
     const olcham = () => {
-      dpr = Math.min(window.devicePixelRatio || 1, 2)
+      dpr = Math.min(window.devicePixelRatio || 1, yengil ? 1.25 : 2)
       w = window.innerWidth
       h = window.innerHeight
       canvas.width = Math.round(w * dpr)
       canvas.height = Math.round(h * dpr)
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0)
-      const soni = Math.round(Math.min(260, Math.max(60, (w * h) / 7500)))
+      const soni = Math.round(Math.min(yengil ? 90 : 220, Math.max(50, (w * h) / (yengil ? 9000 : 8000))))
       if (parchalar.length > soni) parchalar.length = soni
       while (parchalar.length < soni) parchalar.push(yangiParcha(false))
     }
@@ -102,6 +104,7 @@ export function QorYogishi() {
 
     const kadr = (vaqt: number) => {
       raf = requestAnimationFrame(kadr)
+      if (yengil && oxirgi && vaqt - oxirgi < 30) return
       const dt = Math.min(0.05, (vaqt - (oxirgi || vaqt)) / 1000)
       oxirgi = vaqt
 

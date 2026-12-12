@@ -9,7 +9,7 @@ import { Input } from "@/components/ui/input"
 import { Skeleton } from "@/components/ui/skeleton"
 import { getAllBooks } from "@/lib/kitoblar-til"
 import { matndanQidir, QIDIRUV_MAX, QIDIRUV_MIN } from "@/lib/qidiruv"
-import { matnTil } from "@/lib/til"
+import { kitobMatniTil } from "@/lib/til"
 import { tilOl, tOl } from "@/lib/til/server"
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -77,7 +77,6 @@ async function Natijalar({ searchParams }: Pick<Props, "searchParams">) {
 
   const [{ natijalar, jami }, kitoblar] = await Promise.all([matndanQidir(q), getAllBooks()])
   const byId = new Map(kitoblar.map((b) => [b.id, b]))
-  const m = (s: string) => matnTil(til, s)
 
   return (
     <>
@@ -102,6 +101,7 @@ async function Natijalar({ searchParams }: Pick<Props, "searchParams">) {
           {natijalar.map((n) => {
             const kitob = byId.get(n.id)
             if (!kitob) return null
+            const m = (s: string) => kitobMatniTil(til, kitob.matnTili, s)
             return (
               <li key={n.id} className="flex gap-4 rounded-2xl border bg-card/60 p-4">
                 <Link href={`/kitob/${kitob.id}`} className="hidden w-20 shrink-0 sm:block" tabIndex={-1} aria-hidden="true">

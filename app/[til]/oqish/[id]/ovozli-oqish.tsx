@@ -3,7 +3,7 @@
 import { useRouter } from "next/navigation"
 import { createPortal } from "react-dom"
 import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from "react"
-import { Headphones, Pause, Play, SkipBack, SkipForward, X } from "lucide-react"
+import { Check, Headphones, Pause, Play, SkipBack, SkipForward, UserRound, X } from "lucide-react"
 
 import { useT } from "@/components/til-provider"
 import { READER_ROOT_ID } from "@/lib/reader-settings"
@@ -40,25 +40,70 @@ function bolakla(matn: string): string[] {
   return natija
 }
 
-/** Matn yozuviga mos ovoz: o'zbekcha bo'lsa — o'zi, bo'lmasa yaqin til (lotin — turkcha, kirill — ruscha) */
-function ovozTanla(kirill: boolean): { ovoz: SpeechSynthesisVoice | null; lang: string; ozbekcha: boolean } {
-  const ovozlar = window.speechSynthesis.getVoices()
-  const top = (re: RegExp) => ovozlar.find((v) => re.test(v.lang.replace("_", "-")))
-  const uz = top(/^uz/i)
-  if (uz) return { ovoz: uz, lang: uz.lang, ozbekcha: true }
-  const yaqin = kirill ? top(/^ru/i) : top(/^tr/i)
-  return { ovoz: yaqin ?? null, lang: yaqin?.lang ?? (kirill ? "ru-RU" : "uz-UZ"), ozbekcha: false }
+export type MatnTili = "uz" | "ru" | "en"
+
+const AYOL =
+  /female|woman|zira|hazel|susan|heera|irina|svetlana|dariya|ekaterina|madina|aria\b|jenny|michelle|sonia|libby|maisie|natasha|samantha|karen|moira|tessa|fiona|victoria|allison|\bava\b|serena|milena|katya|alena|elena|anna|emma|\bana\b|clara|sara|nora|\bamy\b|joanna|kendra|kimberly|salli|ivy|tatyana|olga|yelda|emel|seda|filiz|aigul|nilufar|zarina|kamila|jane|ashley|cora|elizabeth|nancy|amber|\bmia\b|abbi|bella|hollie|olivia|lucy|zoe|sofia|ayla|google us english|google русский|google türkçe/i
+const ERKAK =
+  /\bmale|david|mark\b|george|pavel|dmitry|sardor|\bguy\b|ryan|thomas|daniel|\balex\b|fred|yuri|maxim|james|brian|matthew|justin|joey|ahmet|emre|eric|christopher|roger|steffan|andrew|brandon|davis|jason|tony|william|liam|ethan|noah|oliver|elliot|alfie|nikolai|artem|rishi|aaron|arthur|oleg/i
+
+export type Jins = "ayol" | "erkak" | null
+export function jins(v: SpeechSynthesisVoice): Jins {
+  if (AYOL.test(v.name)) return "ayol"
+  if (ERKAK.test(v.name)) return "erkak"
+  return null
+}
+
+/** Ovoz nomini qisqartiradi: "Microsoft Madina Online (Natural) - Uzbek (Uzbekistan)" -> "Madina" */
+export function ovozNomi(v: SpeechSynthesisVoice): string {
+  return (
+    v.name
+      .replace(/^(Microsoft|Google|Apple)\s+/i, "")
+      .replace(/\s*Online\s*\(Natural\)/i, "")
+      .replace(/\s+-\s+.*$/, "")
+      .replace(/\s*\(.*?\)\s*/g, " ")
+      .trim() || v.name
+  )
+}
+
+const ustuvorlik = (v: SpeechSynthesisVoice) =>
+  (jins(v) === "ayol" ? 0 : jins(v) === null ? 1 : 2) - (/natural|online|neural|premium|enhanced/i.test(v.name) ? 0.5 : 0)
+
+/** Kitob tiliga mos ovozlar: ayol ovozlari birinchi. O'zbekcha ovoz bo'lmasa — yaqin tillar (turk, qozoq, rus). */
+export function mosOvozlar(matnTili: MatnTili, kirill: boolean): { ovozlar: SpeechSynthesisVoice[]; aslTilda: boolean } {
+  const hammasi = typeof window !== "undefined" && "speechSynthesis" in window ? window.speechSynthesis.getVoices() : []
+  const tilda = (re: RegExp) => hammasi.filter((v) => re.test(v.lang.replace("_", "-"))).sort((a, b) => ustuvorlik(a) - ustuvorlik(b))
+  const asl = tilda(matnTili === "uz" ? /^uz/i : matnTili === "ru" ? /^ru/i : /^en/i)
+  if (asl.length || matnTili !== "uz") return { ovozlar: asl, aslTilda: asl.length > 0 }
+  const yaqin = kirill
+    ? [...tilda(/^ru/i), ...tilda(/^kk/i), ...tilda(/^tr/i)]
+    : [...tilda(/^tr/i), ...tilda(/^kk/i), ...tilda(/^az/i), ...tilda(/^ru/i)]
+  return { ovozlar: yaqin, aslTilda: false }
+}
+
+const tanlovKaliti = (matnTili: MatnTili) => `zarlib-ovoz-${matnTili}`
+
+/** Tanlangan (yoki birinchi — odatda ayol) ovoz */
+function ovozTanla(matnTili: MatnTili, kirill: boolean): { ovoz: SpeechSynthesisVoice | null; lang: string; aslTilda: boolean } {
+  const { ovozlar, aslTilda } = mosOvozlar(matnTili, kirill)
+  const saqlangan = localStorage.getItem(tanlovKaliti(matnTili))
+  const ovoz = ovozlar.find((v) => v.voiceURI === saqlangan) ?? ovozlar[0] ?? null
+  const standart = matnTili === "ru" ? "ru-RU" : matnTili === "en" ? "en-GB" : kirill ? "ru-RU" : "uz-UZ"
+  return { ovoz, lang: ovoz?.lang ?? standart, aslTilda }
 }
 
 /** O'qish oynasidagi "Tinglash": joriy bob matnini brauzerning ovozi bilan o'qib beradi */
-export function OvozliOqish({ bookId }: { bookId: string }) {
+export function OvozliOqish({ bookId, matnTili = "uz" }: { bookId: string; matnTili?: MatnTili }) {
   const t = useT()
   const router = useRouter()
   const { bob, jami } = useReader()
   const [ochiq, setOchiq] = useState(false)
   const [holat, setHolat] = useState<Holat>("toxtagan")
   const [tezlik, setTezlik] = useState(1)
-  const [ozbekcha, setOzbekcha] = useState(true)
+  const [aslTilda, setAslTilda] = useState(true)
+  const [ovozMenyu, setOvozMenyu] = useState(false)
+  const [ovozlar, setOvozlar] = useState<SpeechSynthesisVoice[]>([])
+  const [tanlangan, setTanlangan] = useState<string | null>(null)
   const qollanadi = useSyncExternalStore(
     obuna,
     () => "speechSynthesis" in window,
@@ -106,8 +151,9 @@ export function OvozliOqish({ bookId }: { bookId: string }) {
       const matn = el.textContent ?? ""
       const bolaklar = bolakla(matn)
       if (bolaklar.length === 0) return ijro.current(i + 1)
-      const tanlov = ovozTanla(/[Ѐ-ӿ]/.test(matn))
-      setOzbekcha(tanlov.ozbekcha)
+      const tanlov = ovozTanla(matnTili, /[Ѐ-ӿ]/.test(matn))
+      setAslTilda(tanlov.aslTilda)
+      setTanlangan(tanlov.ovoz?.voiceURI ?? null)
       bolaklar.forEach((b, k) => {
         const u = new SpeechSynthesisUtterance(b)
         u.lang = tanlov.lang
@@ -120,7 +166,7 @@ export function OvozliOqish({ bookId }: { bookId: string }) {
         synth.speak(u)
       })
     },
-    [bob, jami, bookId, router]
+    [bob, jami, bookId, router, matnTili]
   )
 
   useEffect(() => {
@@ -131,15 +177,25 @@ export function OvozliOqish({ bookId }: { bookId: string }) {
     if (!("speechSynthesis" in window)) return
     const navbatRef = navbat
     // Ovozlar ro'yxati ba'zi brauzerlarda kechikib yuklanadi
-    window.speechSynthesis.getVoices()
-    const h = () => window.speechSynthesis.getVoices()
+    const kirill =
+      document.documentElement.lang === "uz-Cyrl" ||
+      /[Ѐ-ӿ]/.test(document.querySelector("article.oqish-matn")?.textContent?.slice(0, 400) ?? "")
+    const h = () => {
+      const { ovozlar: r, aslTilda: a } = mosOvozlar(matnTili, kirill)
+      setOvozlar(r)
+      setAslTilda(a || r.length === 0 ? a : false)
+      const saqlangan = localStorage.getItem(tanlovKaliti(matnTili))
+      setTanlangan((r.find((v) => v.voiceURI === saqlangan) ?? r[0])?.voiceURI ?? null)
+    }
+    const tm = setTimeout(h, 0)
     window.speechSynthesis.addEventListener?.("voiceschanged", h)
     return () => {
+      clearTimeout(tm)
       window.speechSynthesis.removeEventListener?.("voiceschanged", h)
       navbatRef.current++
       window.speechSynthesis.cancel()
     }
-  }, [])
+  }, [matnTili])
 
   // Bob almashganda: avvalgi bob ovozdan to'xtaydi; "keyingi bobga o'tib davom et" belgisi bo'lsa — boshidan o'qiydi
   useEffect(() => {
@@ -175,6 +231,29 @@ export function OvozliOqish({ bookId }: { bookId: string }) {
     const bloklar = Array.from(document.querySelectorAll(MATN))
     const boshi = bloklar.findIndex((el) => el.getBoundingClientRect().bottom > 80)
     ijroEt(Math.max(0, boshi))
+  }
+
+  function ovozniTanla(v: SpeechSynthesisVoice) {
+    localStorage.setItem(tanlovKaliti(matnTili), v.voiceURI)
+    setTanlangan(v.voiceURI)
+    setOvozMenyu(false)
+    if (holat !== "toxtagan") ijroEt(joriyIdx.current)
+    else {
+      // Ovozni eshittirib ko'rsatamiz
+      const synth = window.speechSynthesis
+      synth.cancel()
+      const u = new SpeechSynthesisUtterance(
+        matnTili === "ru"
+          ? "Здравствуйте! Я буду читать эту книгу."
+          : matnTili === "en"
+            ? "Hello! I will read this book for you."
+            : "Assalomu alaykum! Kitobni men o'qib beraman."
+      )
+      u.voice = v
+      u.lang = v.lang
+      u.rate = tezlikRef.current
+      synth.speak(u)
+    }
   }
 
   function tezlikniAlmashtir() {
@@ -245,13 +324,78 @@ export function OvozliOqish({ bookId }: { bookId: string }) {
                   >
                     {tezlik}×
                   </button>
-                  <button type="button" className={btn} aria-label={t("Yopish")} onClick={() => (toxtat(), setOchiq(false))}>
+                  <button
+                    type="button"
+                    onClick={() => setOvozMenyu((v) => !v)}
+                    aria-label={t("Ovozni tanlash")}
+                    title={t("Ovozni tanlash")}
+                    aria-expanded={ovozMenyu}
+                    disabled={ovozlar.length === 0}
+                    className={cn(btn, ovozMenyu && "bg-[var(--r-accent-soft)] text-[var(--r-text)]")}
+                  >
+                    <UserRound className="size-5" />
+                  </button>
+                  <button
+                    type="button"
+                    className={btn}
+                    aria-label={t("Yopish")}
+                    onClick={() => (toxtat(), setOchiq(false), setOvozMenyu(false))}
+                  >
                     <X className="size-5" />
                   </button>
                 </div>
-                {!ozbekcha && (
+                {ovozMenyu && ovozlar.length > 0 && (
+                  <ul
+                    role="listbox"
+                    aria-label={t("Ovozni tanlash")}
+                    className="mb-1 flex max-h-64 w-72 max-w-full flex-col gap-0.5 overflow-y-auto border-t border-[var(--r-border)] pt-1.5"
+                  >
+                    {ovozlar.map((v) => {
+                      const j = jins(v)
+                      const faol = v.voiceURI === tanlangan
+                      return (
+                        <li key={v.voiceURI}>
+                          <button
+                            type="button"
+                            role="option"
+                            aria-selected={faol}
+                            onClick={() => ovozniTanla(v)}
+                            className={cn(
+                              "flex w-full items-center gap-2 rounded-lg px-2.5 py-2 text-left text-sm transition-colors hover:bg-[var(--r-accent-soft)]",
+                              faol && "bg-[var(--r-accent-soft)]"
+                            )}
+                          >
+                            <span
+                              className={cn(
+                                "flex size-7 shrink-0 items-center justify-center rounded-full text-xs font-semibold",
+                                j === "ayol"
+                                  ? "bg-pink-500/15 text-pink-600 dark:text-pink-300"
+                                  : j === "erkak"
+                                    ? "bg-sky-500/15 text-sky-600 dark:text-sky-300"
+                                    : "bg-[var(--r-accent-soft)] text-[var(--r-muted)]"
+                              )}
+                              aria-hidden="true"
+                            >
+                              {j === "ayol" ? "♀" : j === "erkak" ? "♂" : "•"}
+                            </span>
+                            <span className="min-w-0 flex-1">
+                              <span className="block truncate font-medium text-[var(--r-text)]">{ovozNomi(v)}</span>
+                              <span className="block truncate text-[11px] text-[var(--r-muted)]">
+                                {j === "ayol" ? t("Ayol ovozi") : j === "erkak" ? t("Erkak ovozi") : t("Ovoz")} · {v.lang}
+                              </span>
+                            </span>
+                            {faol && <Check className="size-4 shrink-0 text-[var(--r-accent)]" />}
+                          </button>
+                        </li>
+                      )
+                    })}
+                  </ul>
+                )}
+                {!aslTilda && (
                   <p className="max-w-72 px-2 pb-1 text-center text-[11px] leading-snug text-[var(--r-muted)]">
-                    {t("Qurilmangizda o'zbekcha ovoz yo'q — yaqin tildagi ovoz ishlatilmoqda.")}
+                    {matnTili === "uz"
+                      ? t("Qurilmangizda o'zbekcha ovoz yo'q — yaqin tildagi ovoz ishlatilmoqda.")
+                      : t("Qurilmangizda bu tildagi ovoz topilmadi.")}
                   </p>
                 )}
               </>

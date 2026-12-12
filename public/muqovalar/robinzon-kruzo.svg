@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600" role="img" aria-label="Robinzon Kruzo — Daniel Defo">
+<title>Robinzon Kruzo — Daniel Defo</title>
+<defs>
+<linearGradient id="sprobinzonkruzo" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
+<filter id="dnrobinzonkruzo" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .12 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+<linearGradient id="robinzonkruzo0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a8e0f0"/><stop offset="0.5" stop-color="#f0e8c0"/><stop offset="1" stop-color="#f8c890"/></linearGradient>
+<radialGradient id="robinzonkruzo1"><stop offset="0" stop-color="#fff4c0" stop-opacity="0.45"/><stop offset="1" stop-color="#fff4c0" stop-opacity="0"/></radialGradient>
+<linearGradient id="pprobinzonkruzo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2412" stop-opacity="0"/><stop offset="1" stop-color="#3a2412" stop-opacity=".88"/></linearGradient>
+<linearGradient id="ptrobinzonkruzo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2412" stop-opacity=".7"/><stop offset="1" stop-color="#3a2412" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="400" height="600" fill="url(#robinzonkruzo0)"/>
+<circle cx="90" cy="250" r="93.60000000000001" fill="url(#robinzonkruzo1)"/>
+<circle cx="90" cy="250" r="36" fill="#fff4c0"/>
+<path d="M0 600 L0 400 Q12.5 394 25 400 T50 400 Q62.5 394 75 400 T100 400 Q112.5 394 125 400 T150 400 Q162.5 394 175 400 T200 400 Q212.5 394 225 400 T250 400 Q262.5 394 275 400 T300 400 Q312.5 394 325 400 T350 400 Q362.5 394 375 400 T400 400 L400 600 Z" fill="#3a9ac8" opacity="1"/>
+<rect x="0" y="406" width="400" height="80" fill="#2a8ab8"/>
+<path d="M0 600 L0 440 Q8.5 435 17 440 T34 440 Q42.5 435 51 440 T68 440 Q76.5 435 85 440 T102 440 Q110.5 435 119 440 T136 440 Q144.5 435 153 440 T170 440 Q178.5 435 187 440 T204 440 Q212.5 435 221 440 T238 440 Q246.5 435 255 440 T272 440 Q280.5 435 289 440 T306 440 Q314.5 435 323 440 T340 440 Q348.5 435 357 440 T374 440 Q382.5 435 391 440 T408 440 L400 600 Z" fill="#5ab0d8" opacity="0.7"/>
+<path d="M0 600 V500 Q120 470 240 488 Q330 500 400 470 V600 Z" fill="#f0d8a0"/>
+<g fill="#2a4a2a"><path d="M316 500 Q310 405 320 310 L324 310 Q318 405 324 500 Z"/><path d="M320 310 Q297 306 274 330 Q297 316 320 314 Z"/><path d="M320 310 Q301 286 282 310 Q301 296 320 314 Z"/><path d="M320 310 Q311 274 302 298 Q311 284 320 314 Z"/><path d="M320 310 Q329 274 338 298 Q329 284 320 314 Z"/><path d="M320 310 Q339 286 358 310 Q339 296 320 314 Z"/><path d="M320 310 Q343 306 366 330 Q343 316 320 314 Z"/></g>
+<g fill="#3a5a32"><path d="M356 500 Q350 430 360 360 L364 360 Q358 430 364 500 Z"/><path d="M360 360 Q337 356 314 380 Q337 366 360 364 Z"/><path d="M360 360 Q341 336 322 360 Q341 346 360 364 Z"/><path d="M360 360 Q351 324 342 348 Q351 334 360 364 Z"/><path d="M360 360 Q369 324 378 348 Q369 334 360 364 Z"/><path d="M360 360 Q379 336 398 360 Q379 346 360 364 Z"/><path d="M360 360 Q383 356 406 380 Q383 366 360 364 Z"/></g>
+<g transform="translate(120 400) scale(0.6)"><path d="M-50 -10 L50 -10 L36 10 L-38 10 Z" fill="#3a2a1a"/><path d="M0 -10 V-90" stroke="#3a2a1a" stroke-width="3"/><path d="M2 -86 Q40 -60 34 -16 L2 -16 Z" fill="#f4ecd8"/><path d="M-2 -76 Q-30 -56 -26 -18 L-2 -18 Z" fill="#f4ecd8" opacity=".85"/></g>
+<g fill="#3a2412" transform="translate(200 520) scale(0.85)"><circle cx="0" cy="-60" r="7"/><path d="M-7 -52 L7 -52 L8 -24 L-8 -24 Z"/><path d="M-7 -25 L-6 0 L-1 0 L0 -22 Z M0 -22 L1 0 L6 0 L7 -25 Z"/><path d="M6 -50 L22 -70 L25 -67 L9 -46 Z"/></g>
+<path d="M150 560 l6 -4 l6 4 M175 570 l6 -4 l6 4 M200 560 l6 -4 l6 4" stroke="#b89a60" stroke-width="2.5" fill="none"/>
+<rect x="0" y="470" width="400" height="130" fill="url(#pprobinzonkruzo)"/>
+<rect x="0" y="0" width="400" height="223.8" fill="url(#ptrobinzonkruzo)"/>
+<rect width="400" height="600" fill="#000" filter="url(#dnrobinzonkruzo)"/>
+<text x="213" y="56" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="11" letter-spacing="5" fill="#3a7a9a">ROMAN</text>
+<text x="213" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="56" letter-spacing="-1" fill="#1a4a6a"><tspan x="213" y="125.5">Robinzon</tspan><tspan x="213" y="183.8">Kruzo</tspan></text>
+<text x="213" y="556" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="14" letter-spacing="3" fill="#fff8e0">DANIEL DEFO</text>
+<text x="213" y="578" text-anchor="middle" font-family="Georgia, serif" font-size="10" letter-spacing="6" fill="#fff8e0" fill-opacity=".6">ZARLIB</text>
+<rect x="0" y="0" width="26" height="600" fill="url(#sprobinzonkruzo)"/>
+<line x1="26" y1="0" x2="26" y2="600" stroke="#000" stroke-opacity=".25"/>
+</svg>
