@@ -499,4 +499,5 @@ export const RU: Record<string, string> = {
   "Qurilmangizda bu tildagi ovoz topilmadi.": "На устройстве нет голоса для этого языка.",
   "Jahon adabiyoti": "Мировая литература",
   "Dunyo klassikasi asl tilida — ingliz va rus tillarida, to'liq matni bilan": "Мировая классика в оригинале — на английском и русском языках, с полным текстом",
+  "Telefon kamerasi bilan QR kodni skanerlang": "Отсканируйте QR-код камерой телефона",
 }

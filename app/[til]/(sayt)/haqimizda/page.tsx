@@ -2,9 +2,9 @@ import type { Metadata } from "next"
 import Link from "next/link"
 import { ArrowRight, Gem, Globe2, HeartHandshake, Quote, ShieldCheck } from "lucide-react"
 
-import { Badge } from "@/components/ui/badge"
-import { Button, buttonVariants } from "@/components/ui/button"
+import { buttonVariants } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
+import { ADMIN_INSTAGRAM, ADMIN_TELEGRAM, InstagramBelgi, TelegramBelgi } from "@/components/ijtimoiy-belgilar"
 import { tOl } from "@/lib/til/server"
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -72,9 +72,7 @@ export default async function HaqimizdaPage() {
         />
         <div className="relative mx-auto flex max-w-3xl flex-col items-center gap-4 px-4 py-16 text-center sm:px-6 sm:py-20">
           <h1 className="font-heading text-4xl font-bold sm:text-5xl">{t("Biz haqimizda")}</h1>
-          <p className="text-lg text-muted-foreground">
-            {t("“Zar” — oltin, “Lib” — kutubxona. Biz kitobni oltindek qadrlaymiz.")}
-          </p>
+          <p className="text-lg text-muted-foreground">{t("“Zar” — oltin, “Lib” — kutubxona. Biz kitobni oltindek qadrlaymiz.")}</p>
         </div>
       </section>
 
@@ -85,10 +83,14 @@ export default async function HaqimizdaPage() {
             <p className="text-sm font-semibold tracking-widest text-zar uppercase">{t("Biz kimmiz")}</p>
             <h2 className="font-heading text-3xl font-bold sm:text-4xl">{t("Oltin meros — har bir xonadonga")}</h2>
             <p className="leading-relaxed text-muted-foreground">
-              {t("ZARLIB — o'zbek adabiyotining boy merosini raqamli shaklda saqlash va uni keng kitobxonlar ommasiga yetkazish maqsadida tashkil etilgan elektron kutubxona. Nomimiz ham shundan: “zar” — oltin, “lib” — kutubxona. Biz uchun har bir kitob — avloddan avlodga o'tib kelayotgan bebaho xazina.")}
+              {t(
+                "ZARLIB — o'zbek adabiyotining boy merosini raqamli shaklda saqlash va uni keng kitobxonlar ommasiga yetkazish maqsadida tashkil etilgan elektron kutubxona. Nomimiz ham shundan: “zar” — oltin, “lib” — kutubxona. Biz uchun har bir kitob — avloddan avlodga o'tib kelayotgan bebaho xazina."
+              )}
             </p>
             <p className="leading-relaxed text-muted-foreground">
-              {t("Kutubxonamizda Alisher Navoiy va Zahiriddin Muhammad Bobur kabi mumtoz adiblardan tortib, Abdulla Qodiriy, Cho'lpon, Abdulla Qahhor, O'tkir Hoshimov kabi XX asr ustozlarining asarlarigacha jamlangan. Kolleksiyamiz muntazam ravishda yangi kitoblar bilan boyib bormoqda.")}
+              {t(
+                "Kutubxonamizda Alisher Navoiy va Zahiriddin Muhammad Bobur kabi mumtoz adiblardan tortib, Abdulla Qodiriy, Cho'lpon, Abdulla Qahhor, O'tkir Hoshimov kabi XX asr ustozlarining asarlarigacha jamlangan. Kolleksiyamiz muntazam ravishda yangi kitoblar bilan boyib bormoqda."
+              )}
             </p>
             <Link href="/katalog" className={buttonVariants({ size: "lg", className: "mt-2 h-11 w-fit px-5" })}>
               {t("Katalogni ko'rish")} <ArrowRight />
@@ -146,15 +148,31 @@ export default async function HaqimizdaPage() {
         {/* Hamkorlik */}
         <section className="flex flex-col items-center gap-4 rounded-2xl border bg-card px-6 py-12 text-center">
           <h2 className="font-heading text-2xl font-bold sm:text-3xl">{t("Biz bilan hamkorlik qiling")}</h2>
-          <p className="max-w-md text-muted-foreground">
-            {t("Kitob, taklif yoki g'oyangiz bo'lsa — biz doim ochiqmiz.")}
-          </p>
-          <div className="flex items-center gap-2">
-            <Button size="lg" disabled className="h-11 px-5">
-              {t("Bog'lanish")}
-            </Button>
-            <Badge variant="outline" className="text-zar">{t("tez orada")}</Badge>
+          <p className="max-w-md text-muted-foreground">{t("Kitob, taklif yoki g'oyangiz bo'lsa — biz doim ochiqmiz.")}</p>
+          <div className="grid w-full max-w-md grid-cols-2 gap-4 sm:gap-6">
+            {[
+              { nom: "Telegram", href: `https://t.me/${ADMIN_TELEGRAM}`, qr: "/qr/telegram.svg", Belgi: TelegramBelgi },
+              { nom: "Instagram", href: `https://www.instagram.com/${ADMIN_INSTAGRAM}/`, qr: "/qr/instagram.svg", Belgi: InstagramBelgi },
+            ].map(({ nom, href, qr, Belgi }) => (
+              <div key={nom} className="flex flex-col items-center gap-3">
+                <a
+                  href={href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  title={nom}
+                  className={buttonVariants({ variant: "outline", size: "lg", className: "h-11 w-full gap-2 px-3" })}
+                >
+                  <Belgi className="size-6 shrink-0" />
+                  {nom}
+                </a>
+                <a href={href} target="_blank" rel="noopener noreferrer" className="block w-full rounded-xl border bg-white p-2 shadow-sm">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={qr} alt={`${nom} QR kodi`} width={160} height={160} className="aspect-square h-auto w-full" />
+                </a>
+              </div>
+            ))}
           </div>
+          <p className="text-sm text-muted-foreground">{t("Telefon kamerasi bilan QR kodni skanerlang")}</p>
         </section>
       </div>
     </>
