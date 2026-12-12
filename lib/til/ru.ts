@@ -483,5 +483,4 @@ export const RU: Record<string, string> = {
   "Parolni ko'rsatish": "Показать пароль",
   "Parolni yashirish": "Скрыть пароль",
   "Hisobingiz bloklangan. Savollar bo'lsa, sayt ma'muriyatiga yozing.": "Ваш аккаунт заблокирован. По вопросам напишите администрации сайта.",
-  "Qo'shimcha menyu": "Дополнительное меню",
 }
