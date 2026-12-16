@@ -1,36 +1,107 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ZARLIB — o‘zbek adabiyoti onlayn kutubxonasi
 
-## Getting Started
+**“Zar”** — oltin, **“lib”** — kutubxona. Zar kabi qimmatli kitoblar bir joyda: bepul va hamma uchun.
 
-First, run the development server:
+🌐 **Sayt:** https://zarlib-95m2.vercel.app
+📖 **Ochiq API qo‘llanmasi:** https://zarlib-95m2.vercel.app/api-hujjat
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+Muallif: **Asilbek Ahadov**, DI-314 guruhi, 2026
+
+---
+
+## Loyiha haqida
+
+ZARLIB — o‘zbek adabiyotining mualliflik huquqi muddati tugagan asarlarini bitta zamonaviy onlayn kutubxonaga jamlaydi. Saytda kitobni o‘qish, tinglash, matn ichidan qidirish va sun’iy intellekt yordamida tahlil qilish mumkin.
+
+- **107 ta kitob** to‘liq matni bilan: 76 ta o‘zbek asari va 31 ta jahon klassikasi (ingliz va rus tillarida asl matn)
+- **65 muallif**, **14 janr**
+- Interfeys **3 tilda**: o‘zbek lotin, o‘zbek kirill, rus
+- Matn manbalari: Vikimanba, Project Gutenberg, davlat raqamli kutubxonalari (har kitobda manba va litsenziya ko‘rsatilgan)
+
+## Imkoniyatlar
+
+| Bo‘lim | Nima qila oladi |
+|---|---|
+| O‘qish | Boblar bo‘yicha o‘qish, shrift / rang / qator oralig‘i sozlamalari, oxirgi o‘qilgan joyni eslab qolish |
+| Tinglash | Ovozli o‘qish, ovoz va tezlikni tanlash |
+| Qidiruv | Katalog filtrlari (janr, muallif, holat, til) va kitoblar matni ichidan to‘liq matnli qidiruv |
+| Shaxsiy kutubxona | O‘qilmoqda / o‘qildi / rejada, yillik o‘qish maqsadi, xatcho‘p va iqtiboslar, baho va sharhlar |
+| Tavsiyalar | O‘qish tarixi va baholarga qarab shaxsiy tavsiyalar |
+| Sun’iy intellekt | Kitob tanlashga yordam, belgilangan so‘zni tushuntirish, bob bo‘yicha suhbat (mazmun, qahramonlar, voqealar, murakkab so‘zlar) |
+| Ro‘yxatdan o‘tish | Email orqali tasdiqlash kodi, kirish, parolni tiklash |
+| Admin panel | Kitob qo‘shish va tahrirlash, foydalanuvchilarni bloklash, sharhlar, statistika |
+| Ochiq API | Boshqa dasturlar uchun kirishsiz JSON API (`/api/v1`) |
+| Yuklab olish | Kitobni EPUB, PDF va TXT ko‘rinishida |
+
+## Texnologiyalar
+
+| Qism | Ishlatilgan |
+|---|---|
+| Frontend | Next.js 16, React 19, TypeScript |
+| Dizayn | Tailwind CSS, shadcn/ui, lucide ikonkalar, kunduzgi/tungi rejim, Canvas jonli fon, SVG muqovalar |
+| Backend | Next.js API yo‘llari va server amallari, proxy (kirish va til tekshiruvi), email (Gmail / Resend) |
+| Baza | Turso (libSQL, SQLite’ga mos) — 14 jadval; kitob matnlari JSON fayllarda |
+| Sun’iy intellekt | Anthropic Claude (javob oqimi, matndan parcha tanlash — RAG, kunlik limit, kesh) |
+| Server | Vercel (GitHub’ga push qilinganda avtomatik joylanadi) |
+
+## Papkalar tuzilishi
+
+```
+app/                 sahifalar va API
+  [til]/(sayt)/      saytning sahifalari: bosh sahifa, katalog, kitob, mening kutubxonam, api-hujjat ...
+  [til]/oqish/[id]/  o‘qish oynasi: ovozli o‘qish, xatcho‘plar, AI suhbat
+  [til]/admin/       admin panel
+  api/               server API yo‘llari (auth, ai, belgilar, v1 — ochiq API)
+components/          umumiy komponentlar (menyu, kitob kartochkasi, jonli fon, ui/ ...)
+lib/                 mantiq: baza (db.ts, schema.ts), kirish (auth.ts), AI (ai.ts), tavsiya (tavsiya.ts) ...
+content/kitoblar/    kitob matnlari (JSON)
+public/              muqovalar, fon rasmi, video, QR kodlar
+scripts/             yordamchi skriptlar (muqova chizish, bazaga ko‘chirish, QR kod)
+proxy.ts             har so‘rovdan oldingi tekshiruv: til, kirish, admin
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Har bir funksiya ustida uning vazifasi o‘zbekcha izoh bilan yozilgan.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Baza jadvallari
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+`users`, `sessions`, `login_codes`, `password_resets`, `kitoblar`, `saved_books`, `reading_progress`, `sharhlar`, `belgilar`, `oqish_maqsad`, `ai_usage`, `ai_kesh`, `rate_limits`, `kitob_urug` — tuzilishi: [`lib/schema.ts`](lib/schema.ts). Jadvallar baza birinchi marta ulanganda avtomatik yaratiladi.
 
-## Learn More
+## Xavfsizlik
 
-To learn more about Next.js, take a look at the following resources:
+- Parollar ochiq saqlanmaydi — faqat **bcrypt** xeshi
+- Sessiya: cookie’da tasodifiy token (`httpOnly`), bazada uning SHA-256 xeshi
+- Ko‘p noto‘g‘ri urinishlar vaqtincha bloklanadi; AI uchun kunlik limit
+- Baza va AI kalitlari faqat serverdagi sozlamalarda — kodda va GitHub’da yo‘q
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Ochiq API
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Kirish talab qilinmaydi, javob — JSON, istalgan saytdan chaqirish mumkin (CORS).
 
-## Deploy on Vercel
+| Yo‘l | Javob |
+|---|---|
+| `GET /api/v1/kitoblar?q=&janr=&muallif=&til=&sahifa=&soni=` | kitoblar ro‘yxati |
+| `GET /api/v1/kitoblar/{id}` | bitta kitob va boblar ro‘yxati |
+| `GET /api/v1/kitoblar/{id}/boblar/{raqam}` | bob matni |
+| `GET /api/v1/mualliflar` | mualliflar |
+| `GET /api/v1/janrlar` | janrlar |
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```js
+const data = await fetch("https://zarlib-95m2.vercel.app/api/v1/kitoblar?q=qodiriy").then((r) => r.json())
+console.log(data.kitoblar.map((k) => k.nomi))
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Kompyuterda ishga tushirish
+
+Node.js 20+ kerak.
+
+```bash
+npm install
+cp .env.example .env.local   # sozlamalarni to‘ldiring (baza, email, AI kalitlari — ixtiyoriy)
+npm run dev                  # http://localhost:3000
+```
+
+Baza sozlanmasa, kompyuterda mahalliy fayl (`data/kutubxona.db`) avtomatik yaratiladi. AI kaliti bo‘lmasa, AI tugmalari ko‘rinmaydi — qolgan hammasi ishlaydi.
+
+```bash
+npm run build && npm start   # tayyor (production) versiya
+```
