@@ -31,6 +31,7 @@ export async function jsonTana(request: Request, maxBytes = 64 * 1024): Promise<
   }
 }
 
+/** Xato javobi: { error: "..." } va status */
 export const xato = (error: string, status = 400) => Response.json({ error }, { status })
 
 /**

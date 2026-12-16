@@ -7,6 +7,7 @@ import { useSession } from "@/components/session-provider"
 import { useT } from "@/components/til-provider"
 import { STATUS_LABEL } from "@/lib/library-shared"
 
+/** Kitob kutubxonada saqlangan bo'lsa — kartochkadagi belgi */
 function Mark({ bookId }: { bookId: string }) {
   const { saved } = useSession()
   const t = useT()

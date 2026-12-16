@@ -10,11 +10,13 @@ export function joriyYil(now = Date.now()): { yil: number; boshi: number } {
   return { yil, boshi: Date.UTC(yil, 0, 1) - TOSHKENT }
 }
 
+/** Foydalanuvchining shu yilgi o'qish maqsadi (yo'q bo'lsa null) */
 export async function getMaqsad(userId: number, yil: number): Promise<number | null> {
   const r = await qator<{ maqsad: number }>("SELECT maqsad FROM oqish_maqsad WHERE user_id = ? AND yil = ?", [userId, yil])
   return r ? Number(r.maqsad) : null
 }
 
+/** Yillik o'qish maqsadini saqlaydi (null — o'chiradi) */
 export async function setMaqsad(userId: number, yil: number, maqsad: number | null) {
   if (maqsad === null) {
     await bajar("DELETE FROM oqish_maqsad WHERE user_id = ? AND yil = ?", [userId, yil])

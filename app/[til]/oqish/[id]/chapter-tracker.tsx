@@ -20,6 +20,7 @@ const resumed = new Set<string>()
 /** Boshqa bobga o'tib, shu foizga aylantirish kerak bo'lsa */
 const pendingScroll = new Map<string, { bob: number; foiz: number }>()
 
+/** Kitob ochilganda serverdan qolgan joyni so'raydi (har kitob uchun bir marta) */
 function openBook(id: string): Promise<OpenState> {
   let p = opened.get(id)
   if (!p) {
@@ -32,11 +33,13 @@ function openBook(id: string): Promise<OpenState> {
   return p
 }
 
+/** Bob qancha aylantirilgani (0..100 foiz) */
 function scrollFoiz(): number {
   const max = document.documentElement.scrollHeight - window.innerHeight
   return max > 0 ? Math.min(100, Math.max(0, (window.scrollY / max) * 100)) : 100
 }
 
+/** Bobni berilgan foizga aylantiradi (qolgan joyga qaytish uchun) */
 function scrollToFoiz(foiz: number) {
   const max = document.documentElement.scrollHeight - window.innerHeight
   window.scrollTo({ top: (max * foiz) / 100, behavior: "instant" })

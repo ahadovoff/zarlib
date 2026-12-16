@@ -12,11 +12,13 @@ const escapeText = (s: string) => s.replace(/</g, "&lt;").replace(/>/g, "&gt;")
 const escapeAttr = (s: string) =>
   s.replace(/&(?!(?:[a-z]+|#\d+|#x[0-9a-f]+);)/gi, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
 
+/** HTML teg ichidan atribut qiymatini o'qiydi */
 function readAttr(attrs: string, name: string): string | undefined {
   const m = attrs.match(new RegExp(`(?:^|\\s)${name}\\s*=\\s*(?:"([^"]*)"|'([^']*)'|([^\\s"'>]+))`, "i"))
   return m ? (m[1] ?? m[2] ?? m[3]) : undefined
 }
 
+/** Faqat ruxsat etilgan HTML teglarni qoldiradi (xavfli kod kirib qolmasin) */
 function safeTag(closing: boolean, rawTag: string, attrs: string): string {
   const tag = rawTag.toLowerCase()
   if (!ALLOWED_TAGS.has(tag)) return ""

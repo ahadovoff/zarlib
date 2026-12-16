@@ -17,6 +17,7 @@ export function MaqsadKarta({ yil, oqilgan, boshlangich }: { yil: number; oqilga
   const [xato, setXato] = useState("")
   const [pending, startTransition] = useTransition()
 
+  /** Yillik o'qish maqsadini serverga saqlaydi (null — maqsadni olib tashlaydi) */
   function saqla(yangi: number | null) {
     setXato("")
     startTransition(async () => {

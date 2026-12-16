@@ -26,6 +26,7 @@ const badgeVariants = cva(
   }
 )
 
+/** Kichik yorliq (masalan, janr yoki "tez orada") (shadcn/ui) */
 function Badge({
   className,
   variant = "default",

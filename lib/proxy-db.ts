@@ -14,6 +14,7 @@ const KITOB_TTL = 5 * 60_000
 const sessiyaKesh = new Map<string, number>() // token xeshi -> amal qilish muddati (kesh)
 const kitobKesh = new Map<string, { holat: string | null; gacha: number }>()
 
+/** Kesh juda kattalashib ketmasligi uchun eng eski yozuvni o'chiradi */
 function chekla<K, V>(m: Map<K, V>, max = 5000) {
   if (m.size > max) m.delete(m.keys().next().value as K)
 }

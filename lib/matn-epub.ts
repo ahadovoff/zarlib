@@ -69,6 +69,7 @@ p.c { text-indent: 0; text-align: center; margin: 1em 0; }
 nav ol { list-style: none; padding-left: 0; }
 nav li { margin: 0.4em 0; }`
 
+/** Kitobni EPUB elektron kitob fayliga aylantiradi (telefon va e-reader'lar uchun) */
 export function toEpub(kitob: EpubKitob, matn: KitobMatni): Uint8Array<ArrayBuffer> {
   const bobNomi = (i: number) => `bob-${String(i + 1).padStart(3, "0")}.xhtml`
   const sarlavhalar = matn.boblar.map((b, i) => htmlToText(b.sarlavha).trim() || `${i + 1}-bob`)

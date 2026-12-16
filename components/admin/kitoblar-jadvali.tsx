@@ -37,6 +37,7 @@ export type AdminKitobQatori = {
 
 const HAMMASI = "__hammasi__"
 
+/** Admin: kitoblar jadvali (qidiruv, filtr, tahrirlash va tasdiq bilan o'chirish) */
 export function KitoblarJadvali({ qatorlar, janrlar }: { qatorlar: AdminKitobQatori[]; janrlar: string[] }) {
   const router = useRouter()
   const [q, setQ] = useState("")
@@ -59,6 +60,7 @@ export function KitoblarJadvali({ qatorlar, janrlar }: { qatorlar: AdminKitobQat
     )
   }, [qatorlar, q, janr])
 
+  /** Tanlangan kitobni o'chiradi (tasdiqlangandan keyin) */
   function ochir() {
     const b = ochirilayotgan
     if (!b) return

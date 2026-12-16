@@ -32,18 +32,22 @@ export async function staticBookParams(filter?: (b: Book) => boolean): Promise<{
   return ids.length > 0 ? ids : [{ id: "kitob-topilmadi" }]
 }
 
+/** Bitta kitob id bo'yicha (keshdan) */
 export async function getBook(id: string): Promise<Book | undefined> {
   return (await getAllBooks()).find((b) => b.id === id)
 }
 
+/** Takrorlanmas qiymatlar, o'zbek alifbosi tartibida */
 function uniqueSorted(values: string[]): string[] {
   return Array.from(new Set(values)).sort(compareUz)
 }
 
+/** Barcha janrlar ro'yxati */
 export async function getJanrlar(): Promise<string[]> {
   return uniqueSorted((await getAllBooks()).map((b) => b.janr))
 }
 
+/** Barcha mualliflar ro'yxati */
 export async function getMualliflar(): Promise<string[]> {
   return uniqueSorted((await getAllBooks()).map((b) => b.muallif))
 }
@@ -55,6 +59,7 @@ export async function getJanrSonlari(): Promise<Record<string, number>> {
   return out
 }
 
+/** Bosh sahifa uchun sonlar: kitoblar, mualliflar va janrlar */
 export async function getStatistika() {
   const books = await getAllBooks()
   return {
@@ -90,6 +95,7 @@ const TAVSIYA_IDLAR = [
   "doxtur-muhammadyor",
 ]
 
+/** Tavsiya etiladigan kitoblar: avval matni borlari, tartib raqami bo'yicha */
 export async function tavsiyaEtamiz(limit = 12): Promise<Book[]> {
   const books = await getAllBooks()
   const byId = new Map(books.map((b) => [b.id, b]))
@@ -100,10 +106,12 @@ export async function tavsiyaEtamiz(limit = 12): Promise<Book[]> {
   return [...tanlangan, ...qolgan].slice(0, limit)
 }
 
+/** Shu muallifning boshqa kitoblari */
 export async function shuMuallifning(book: Book, limit = 8): Promise<Book[]> {
   return (await getAllBooks()).filter((b) => b.muallif === book.muallif && b.id !== book.id).slice(0, limit)
 }
 
+/** O'xshash kitoblar: bir xil janr va yaqin davrdagilar */
 export async function oxshashKitoblar(book: Book, limit = 8): Promise<Book[]> {
   return (await getAllBooks())
     .filter((b) => b.janr === book.janr && b.id !== book.id && b.muallif !== book.muallif)

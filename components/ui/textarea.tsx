@@ -1,6 +1,7 @@
 import * as React from "react"
 import { cn } from "cn"
 
+/** Ko'p qatorli matn maydoni (shadcn/ui) */
 function Textarea({ className, ...props }: React.ComponentProps<"textarea">) {
   return (
     <textarea

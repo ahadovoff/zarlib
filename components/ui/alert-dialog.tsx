@@ -6,22 +6,26 @@ import { cn } from "cn"
 
 import { Button } from "@/components/ui/button"
 
+/** Tasdiqlash oynasi (masalan, "Rostdan o'chirasizmi?") — asosiy komponent (shadcn/ui) */
 function AlertDialog({ ...props }: AlertDialogPrimitive.Root.Props) {
   return <AlertDialogPrimitive.Root data-slot="alert-dialog" {...props} />
 }
 
+/** Tasdiqlash oynasi (masalan, "Rostdan o'chirasizmi?") — ochuvchi tugma (shadcn/ui) */
 function AlertDialogTrigger({ ...props }: AlertDialogPrimitive.Trigger.Props) {
   return (
     <AlertDialogPrimitive.Trigger data-slot="alert-dialog-trigger" {...props} />
   )
 }
 
+/** Tasdiqlash oynasi (masalan, "Rostdan o'chirasizmi?") — sahifa ustiga chiqaruvchi qatlam (shadcn/ui) */
 function AlertDialogPortal({ ...props }: AlertDialogPrimitive.Portal.Props) {
   return (
     <AlertDialogPrimitive.Portal data-slot="alert-dialog-portal" {...props} />
   )
 }
 
+/** Tasdiqlash oynasi (masalan, "Rostdan o'chirasizmi?") — orqadagi qorong'i parda (shadcn/ui) */
 function AlertDialogOverlay({
   className,
   ...props
@@ -38,6 +42,7 @@ function AlertDialogOverlay({
   )
 }
 
+/** Tasdiqlash oynasi (masalan, "Rostdan o'chirasizmi?") — ichki qismi (shadcn/ui) */
 function AlertDialogContent({
   className,
   size = "default",
@@ -61,6 +66,7 @@ function AlertDialogContent({
   )
 }
 
+/** Tasdiqlash oynasi (masalan, "Rostdan o'chirasizmi?") — sarlavha qismi (shadcn/ui) */
 function AlertDialogHeader({
   className,
   ...props
@@ -77,6 +83,7 @@ function AlertDialogHeader({
   )
 }
 
+/** Tasdiqlash oynasi (masalan, "Rostdan o'chirasizmi?") — pastki qismi (tugmalar) (shadcn/ui) */
 function AlertDialogFooter({
   className,
   ...props
@@ -93,6 +100,7 @@ function AlertDialogFooter({
   )
 }
 
+/** Tasdiqlash oynasi (masalan, "Rostdan o'chirasizmi?") — belgi yoki rasm joyi (shadcn/ui) */
 function AlertDialogMedia({
   className,
   ...props
@@ -109,6 +117,7 @@ function AlertDialogMedia({
   )
 }
 
+/** Tasdiqlash oynasi (masalan, "Rostdan o'chirasizmi?") — sarlavhasi (shadcn/ui) */
 function AlertDialogTitle({
   className,
   ...props
@@ -125,6 +134,7 @@ function AlertDialogTitle({
   )
 }
 
+/** Tasdiqlash oynasi (masalan, "Rostdan o'chirasizmi?") — izoh matni (shadcn/ui) */
 function AlertDialogDescription({
   className,
   ...props
@@ -141,6 +151,7 @@ function AlertDialogDescription({
   )
 }
 
+/** Tasdiqlash oynasi (masalan, "Rostdan o'chirasizmi?") — tasdiqlash tugmasi (shadcn/ui) */
 function AlertDialogAction({
   className,
   ...props
@@ -154,6 +165,7 @@ function AlertDialogAction({
   )
 }
 
+/** Tasdiqlash oynasi (masalan, "Rostdan o'chirasizmi?") — bekor qilish tugmasi (shadcn/ui) */
 function AlertDialogCancel({
   className,
   variant = "outline",

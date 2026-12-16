@@ -26,6 +26,7 @@ const getRaw = () => {
 }
 const getServerRaw = () => ""
 
+/** Brauzer xotirasidagi o'qish joyini o'qiydi (kirmagan foydalanuvchi uchun) */
 function localProgress(raw: string, bookId: string): Progress | null {
   if (!raw) return null
   try {
@@ -36,6 +37,7 @@ function localProgress(raw: string, bookId: string): Progress | null {
   }
 }
 
+/** "O'qish" / "Davom ettirish (N-bob)" tugmasi */
 function Inner({ bookId }: { bookId: string }) {
   const { progress } = useSession()
   const t = useT()

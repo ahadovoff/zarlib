@@ -38,10 +38,12 @@ import { htmlToText } from "@/lib/sanitize"
 import { kitobMatniTil } from "@/lib/til"
 import { tilOl, tOl } from "@/lib/til/server"
 
+/** Barcha kitob sahifalarini oldindan (build paytida) tayyorlash uchun id lar ro'yxati */
 export function generateStaticParams() {
   return staticBookParams()
 }
 
+/** Kitob nomi va qisqa tavsifidan sahifa sarlavhasi va tavsifi */
 export async function generateMetadata({ params }: PageProps<"/[til]/kitob/[id]">): Promise<Metadata> {
   const { id } = await params
   const book = await getBook(id)
@@ -58,6 +60,7 @@ export async function generateMetadata({ params }: PageProps<"/[til]/kitob/[id]"
   }
 }
 
+/** Kitob sahifasi: ma'lumot yuklanguncha skelet, keyin KitobContent */
 export default function KitobPage({ params }: PageProps<"/[til]/kitob/[id]">) {
   // params Suspense ichida o'qiladi — umumiy sahifa qobig'i barcha kitob havolalari uchun bitta bo'ladi
   return (
@@ -67,6 +70,7 @@ export default function KitobPage({ params }: PageProps<"/[til]/kitob/[id]">) {
   )
 }
 
+/** Kitob sahifasi yuklanayotganda ko'rinadigan skelet */
 function KitobSkeleton() {
   return (
     <div className="mx-auto grid w-full max-w-6xl gap-8 px-4 py-8 sm:px-6 sm:py-12 md:grid-cols-[280px_1fr] md:gap-12 lg:grid-cols-[320px_1fr]">
@@ -82,6 +86,7 @@ function KitobSkeleton() {
   )
 }
 
+/** Kitob sahifasining asosiy qismi: muqova, tavsif, o'qish tugmalari, AI savollar, sharhlar va o'xshash kitoblar */
 async function KitobContent({ params }: { params: PageProps<"/[til]/kitob/[id]">["params"] }) {
   const { id } = await params
   const book = await getBook(id)
@@ -233,6 +238,7 @@ async function KitobContent({ params }: { params: PageProps<"/[til]/kitob/[id]">
   )
 }
 
+/** Kitob haqidagi bitta ma'lumot qatori (belgi, nomi va qiymati), masalan "Yil: 1926" */
 function Meta({ icon, label, value }: { icon: React.ReactNode; label: string; value: string }) {
   return (
     <div className="flex flex-col gap-1 rounded-xl border bg-card/60 p-3">

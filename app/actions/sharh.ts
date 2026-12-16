@@ -26,6 +26,7 @@ export type SharhlarJavobi = {
 const LIMIT_OYNA = 3600_000
 const LIMIT_SONI = 20
 
+/** Kitob bazada bormi va id to'g'ri formatdami — begona qiymat bilan yozuv qilinmasin */
 async function kitobBormi(bookId: unknown): Promise<boolean> {
   return typeof bookId === "string" && Boolean(await getBook(bookId))
 }
@@ -52,6 +53,7 @@ export async function sharhlarniOl(bookId: string): Promise<SharhlarJavobi | nul
 
 export type SharhNatija = { ok: true } | { ok: false; error: "login" | "invalid" | "limit" }
 
+/** Server amali: foydalanuvchining bahosi va sharhini saqlaydi (kirish, kitob va matn tekshiriladi) */
 export async function sharhSaqla(bookId: string, baho: number, matn: string): Promise<SharhNatija> {
   const user = await getCurrentUser()
   if (!user) return { ok: false, error: "login" }

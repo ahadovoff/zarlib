@@ -11,6 +11,7 @@ import { getSavedMap } from "@/lib/library"
 import { getProgressMap } from "@/lib/progress"
 import type { SessionInfo } from "@/lib/library-shared"
 
+/** Hozirgi so'rovdagi kirgan foydalanuvchi (cookie bo'yicha), yo'q bo'lsa null */
 export async function getCurrentUser(): Promise<User | null> {
   const token = (await cookies()).get(SESSION_COOKIE)?.value
   // Keyingi qadamlar bazani va Date.now() ni ishlatadi —

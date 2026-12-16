@@ -7,6 +7,7 @@ import { shaxsiyTavsiyalar, type TavsiyaSabab } from "@/lib/tavsiya"
 import type { T } from "@/lib/til"
 import { tOl } from "@/lib/til/server"
 
+/** Tavsiya sababini matnga aylantiradi, masalan "«X» muallifidan" */
 function sababMatni(s: TavsiyaSabab, t: T): string {
   if (s.tur === "muallif") return t("«{kitob}» muallifidan", { kitob: s.kitob })
   if (s.tur === "janr") return t("Siz yoqtirgan janr: {janr}", { janr: s.janr })

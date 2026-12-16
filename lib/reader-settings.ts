@@ -22,10 +22,12 @@ export const SHRIFT_LABEL: Record<Shrift, string> = { serif: "Serif", sans: "San
 export const QATOR_LABEL: Record<Qator, string> = { "1.5": "Zich", "1.8": "O'rtacha", "2.1": "Keng" }
 export const KENGLIK_LABEL: Record<Kenglik, string> = { tor: "Tor", orta: "O'rta", keng: "Keng" }
 
+/** Qiymat ruxsat etilganlar ichida bo'lsa — o'zi, aks holda standart qiymat */
 function pick<T extends string>(v: unknown, allowed: readonly T[], fallback: T): T {
   return allowed.includes(v as T) ? (v as T) : fallback
 }
 
+/** Xotiradagi o'qish sozlamalarini tekshirib, to'g'ri ko'rinishga keltiradi */
 export function normalizeSettings(raw: unknown): ReaderSettings {
   const r = (raw && typeof raw === "object" ? raw : {}) as Record<string, unknown>
   const size = Number(r.size)
@@ -44,6 +46,7 @@ const listeners = new Set<() => void>()
 let cachedRaw: string | null | undefined
 let cached: ReaderSettings = DEFAULT_SETTINGS
 
+/** Joriy o'qish sozlamalari (brauzer xotirasidan) */
 export function getSettings(): ReaderSettings {
   let raw: string | null = null
   try {
@@ -60,8 +63,10 @@ export function getSettings(): ReaderSettings {
   return cached
 }
 
+/** Serverda chizishda ishlatiladigan standart sozlamalar */
 export const getServerSettings = () => DEFAULT_SETTINGS
 
+/** Sozlamalar o'zgarishiga obuna bo'lish (boshqa oynada o'zgarsa ham) */
 export function subscribeSettings(listener: () => void) {
   listeners.add(listener)
   const onStorage = (e: StorageEvent) => e.key === SETTINGS_KEY && listener()
@@ -72,6 +77,7 @@ export function subscribeSettings(listener: () => void) {
   }
 }
 
+/** Sozlamalarni o'zgartiradi, saqlaydi va o'qish oynasiga darhol qo'llaydi */
 export function updateSettings(patch: Partial<ReaderSettings>) {
   const next = normalizeSettings({ ...getSettings(), ...patch })
   try {

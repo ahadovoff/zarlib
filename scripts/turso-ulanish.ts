@@ -6,6 +6,7 @@ import { existsSync } from "node:fs"
 import path from "node:path"
 import { createClient, type Client } from "@libsql/client"
 
+/** Turso bazasiga ulanish (skriptlar uchun, sozlama faylidan) */
 export function tursoClient(): { client: Client; manzil: string } {
   const fayl = path.join(process.cwd(), ".env.turso")
   if (existsSync(fayl)) process.loadEnvFile(fayl)

@@ -4,6 +4,7 @@ export type RegisterField = "name" | "email" | "password" | "confirm"
 export type RegisterValues = Record<RegisterField, string>
 export type RegisterProblem = { field: RegisterField; text: string }
 
+/** Ro'yxatdan o'tish ma'lumotlarini tekshiradi: ism, email formati, parol uzunligi va mosligi */
 export function checkRegister(values: RegisterValues): RegisterProblem | null {
   const name = values.name.trim()
   const email = values.email.trim()

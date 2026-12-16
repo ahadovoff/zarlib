@@ -9,6 +9,7 @@ import { getMatnInfo } from "@/lib/matn"
 
 export const metadata = { title: "Kitobni tahrirlash" }
 
+/** Admin: mavjud kitobni tahrirlash formasi */
 export default async function KitobTahrirPage({ params }: PageProps<"/[til]/admin/kitoblar/[id]">) {
   await requireAdminPage()
   const { id } = await params

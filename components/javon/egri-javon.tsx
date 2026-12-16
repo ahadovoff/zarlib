@@ -44,6 +44,7 @@ const PALITRA: [string, string][] = [
 const smooth = (x: number) => x * x * (3 - 2 * x)
 const xira = (k: number, dt: number) => 1 - Math.exp(-k * dt)
 
+/** Kitob muqovasi bo'lmasa — umurtqa uchun ranglar juftligi */
 function rangi(k: JavonKitob, i: number): [string, string] {
   if (k.rang) return k.rang
   let h = 0
@@ -51,6 +52,7 @@ function rangi(k: JavonKitob, i: number): [string, string] {
   return PALITRA[Math.abs(h + i) % PALITRA.length]
 }
 
+/** 3D egri javon: kitoblar umurtqasi bilan turadi, aylantirish va bosish mumkin */
 export function EgriJavon({ kitoblar, boshi = 0 }: { kitoblar: JavonKitob[]; boshi?: number }) {
   const t = useT()
   const N = kitoblar.length

@@ -21,6 +21,7 @@ const FIELDS: { name: RegisterField; label: string; type: string; autoComplete: 
   { name: "confirm", label: "Parolni takrorlang", type: "password", autoComplete: "new-password" },
 ]
 
+/** Ro'yxatdan o'tish formasi: ism, email, parol (ko'z tugmasi bilan) va tekshiruvlar */
 export function RegisterForm() {
   const router = useRouter()
   const [errors, setErrors] = useState<RegisterErrors>({})
@@ -28,6 +29,7 @@ export function RegisterForm() {
   const [pending, setPending] = useState(false)
   const t = useT()
 
+  /** Formani tekshirib, serverga yuboradi; xato bo'lsa tegishli maydon yonida ko'rsatadi */
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault()
     const form = e.currentTarget

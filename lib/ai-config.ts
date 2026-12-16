@@ -8,12 +8,14 @@ const STANDART_MODEL: Record<AiProvider, string> = {
   openai: "gpt-5.4-mini", // arzon kichik model
 }
 
+/** Qaysi AI xizmati ishlatiladi: Anthropic (ustun), OpenAI yoki hech biri (kalit bo'lmasa) */
 export function aiProvider(): AiProvider | null {
   if (process.env.ANTHROPIC_API_KEY?.trim()) return "anthropic"
   if (process.env.OPENAI_API_KEY?.trim()) return "openai"
   return null
 }
 
+/** AI yoqilganmi (kamida bitta kalit bor) */
 export function aiYoqilgan(): boolean {
   return aiProvider() !== null
 }

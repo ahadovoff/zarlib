@@ -35,6 +35,7 @@ const codeHash = (id: string, code: string) => sha256(`reset:${id}:${code}`)
 
 /* ---------- Pochta bo'yicha cheklov (bazada — barcha server nusxalari uchun umumiy) ---------- */
 
+/** Bitta emailga juda ko'p kod yuborilmasligini tekshiradi */
 async function checkEmailLimit(email: string): Promise<{ ok: true } | { ok: false; retryAfterSec: number }> {
   const key = `reset:${email}`
   const now = Date.now()
@@ -78,6 +79,7 @@ export async function startPasswordReset(email: string): Promise<StartResult> {
   return { ok: true, token, mail: user ? { to: user.email, name: user.name, code } : null }
 }
 
+/** Parolni tiklash yozuvini token bo'yicha topadi */
 async function findRow(token: string | undefined): Promise<ResetRow | undefined> {
   if (!token) return undefined
   return qator<ResetRow>("SELECT * FROM password_resets WHERE id = ?", [sha256(token)])

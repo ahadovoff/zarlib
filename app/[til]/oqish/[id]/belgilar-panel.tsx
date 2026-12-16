@@ -28,6 +28,7 @@ export function BelgilarPanel({ bookId }: { bookId: string }) {
   const iqtiboslar = holat.belgilar.filter((b) => b.tur === "iqtibos")
   const shuBobda = xatchoplar.some((b) => b.bob === bob)
 
+  /** Ekranda ko'rinib turgan xatboshiga xatcho'p qo'yadi */
   async function joyniBelgila() {
     const x = korinibTurganXatboshi()
     if (!x || bob < 1) return setXabar(t("Bu joyni belgilab bo'lmadi."))
@@ -37,6 +38,7 @@ export function BelgilarPanel({ bookId }: { bookId: string }) {
     setXabar(r.ok ? t("Xatcho'p qo'yildi") : t(r.error))
   }
 
+  /** Belgiga o'tadi: shu bobda bo'lsa — aylantiradi, boshqa bobda bo'lsa — o'sha bobni ochadi */
   function ot(b: Belgi) {
     setOchiq(false)
     if (b.bob === bob) xatboshigaOt(b.blok)
@@ -125,6 +127,7 @@ export function BelgilarPanel({ bookId }: { bookId: string }) {
   )
 }
 
+/** Paneldagi bitta bo'lim (xatcho'plar yoki iqtiboslar ro'yxati, o'chirish tugmasi bilan) */
 function Bolim({
   sarlavha,
   belgilar,

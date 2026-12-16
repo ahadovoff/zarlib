@@ -12,6 +12,7 @@ import { matndanQidir, QIDIRUV_MAX, QIDIRUV_MIN } from "@/lib/qidiruv"
 import { kitobMatniTil } from "@/lib/til"
 import { tilOl, tOl } from "@/lib/til/server"
 
+/** Sahifa sarlavhasi va tavsifi (brauzer oynasi va qidiruv tizimlari uchun) */
 export async function generateMetadata(): Promise<Metadata> {
   const t = await tOl()
   return {
@@ -22,6 +23,7 @@ export async function generateMetadata(): Promise<Metadata> {
 
 type Props = PageProps<"/[til]/qidiruv">
 
+/** To'liq matnli qidiruv sahifasi: so'rov maydoni va natijalar */
 export default async function QidiruvPage({ searchParams }: Props) {
   const t = await tOl()
   return (
@@ -37,6 +39,7 @@ export default async function QidiruvPage({ searchParams }: Props) {
   )
 }
 
+/** Kitoblar matnidan topilgan parchalar ro'yxati (kitob va bob bo'yicha guruhlangan) */
 async function Natijalar({ searchParams }: Pick<Props, "searchParams">) {
   const t = await tOl()
   const til = await tilOl()
@@ -147,6 +150,7 @@ async function Natijalar({ searchParams }: Pick<Props, "searchParams">) {
   )
 }
 
+/** Qidiruv natijalari yuklanayotganda ko'rinadigan skelet */
 function NatijaSkelet() {
   return (
     <div className="flex flex-col gap-4">

@@ -14,10 +14,12 @@ const ITEMS = [
   { href: "/admin/sharhlar", label: "Sharhlar", icon: MessageSquare },
 ]
 
+/** Admin menyusi (joriy manzilni o'zi aniqlaydi) */
 export function AdminNavActive() {
   return <AdminNav pathname={yolTozala(usePathname())} />
 }
 
+/** Admin panel chap menyusi: Boshqaruv, Kitoblar, Foydalanuvchilar, Sharhlar */
 export function AdminNav({ pathname }: { pathname: string | null }) {
   return (
     <nav aria-label="Admin bo'limlari" className="no-scrollbar mx-auto flex max-w-6xl gap-1 overflow-x-auto px-2 sm:px-4">

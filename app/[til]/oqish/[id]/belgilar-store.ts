@@ -13,6 +13,7 @@ const holatlar = new Map<string, BelgiHolat>()
 const yuklanmoqda = new Map<string, Promise<void>>()
 const tinglovchilar = new Set<() => void>()
 
+/** Kitob belgilarini yangilaydi va barcha tinglovchi komponentlarga xabar beradi */
 function ozgartir(bookId: string, h: BelgiHolat) {
   holatlar.set(bookId, h)
   tinglovchilar.forEach((f) => f())
@@ -20,6 +21,7 @@ function ozgartir(bookId: string, h: BelgiHolat) {
 
 const tartibla = (a: Belgi, b: Belgi) => a.bob - b.bob || a.blok - b.blok || a.t - b.t
 
+/** Kitob belgilarini serverdan bir marta yuklaydi (keyingi chaqiruvlar shu so'rovni kutadi) */
 function yukla(bookId: string): Promise<void> {
   let p = yuklanmoqda.get(bookId)
   if (!p) {
@@ -34,6 +36,7 @@ function yukla(bookId: string): Promise<void> {
   return p
 }
 
+/** React hook: kitobning xatcho'p va iqtiboslari (o'zgarsa komponent qayta chiziladi) */
 export function useBelgilar(bookId: string): BelgiHolat {
   useEffect(() => {
     void yukla(bookId)
@@ -50,6 +53,7 @@ export function useBelgilar(bookId: string): BelgiHolat {
 
 export type SaqlashNatijasi = { ok: true; belgi: Belgi } | { ok: false; error: string; kirish?: boolean }
 
+/** Yangi xatcho'p yoki iqtibosni serverga saqlaydi va ro'yxatga qo'shadi */
 export async function belgiSaqla(bookId: string, b: { tur: BelgiTur; bob: number; blok: number; matn: string }): Promise<SaqlashNatijasi> {
   try {
     const r = await fetch("/api/belgilar", {
@@ -68,6 +72,7 @@ export async function belgiSaqla(bookId: string, b: { tur: BelgiTur; bob: number
   }
 }
 
+/** Belgini o'chiradi: ro'yxatdan darhol olib tashlanadi, server xato bersa — qaytariladi */
 export async function belgiOchir(bookId: string, id: number): Promise<boolean> {
   const h = holatlar.get(bookId)
   if (h) ozgartir(bookId, { ...h, belgilar: h.belgilar.filter((x) => x.id !== id) }) // darhol yo'qolsin

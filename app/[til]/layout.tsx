@@ -19,6 +19,7 @@ const manrope = Manrope({
   subsets: ["latin", "latin-ext", "cyrillic", "cyrillic-ext"],
 })
 
+/** Saytning umumiy sarlavhasi, tavsifi va ijtimoiy tarmoqlar uchun ma'lumot (tanlangan tilda) */
 export async function generateMetadata(): Promise<Metadata> {
   const t = await tOl()
   return {
@@ -48,6 +49,7 @@ export const viewport: Viewport = {
 // Standart — yorug'; foydalanuvchi tanlovi localStorage da saqlanadi.
 const themeScript = `(function(){try{var t=localStorage.getItem("zarlib-mavzu");document.documentElement.classList.toggle("dark",t==="dark")}catch(e){}})()`
 
+/** Eng tashqi qobiq (html, body): shriftlar, til, mavzu (kun/tun) va kirish videosi skriptlari */
 export default async function RootLayout({ children }: LayoutProps<"/[til]">) {
   const til = await tilOl()
   return (

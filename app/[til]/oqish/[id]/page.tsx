@@ -16,10 +16,12 @@ import { MarkReadButton } from "./mark-read-button"
 import { ReaderFrame } from "./reader-frame"
 import { Tushuntir } from "./tushuntir"
 
+/** Matni bor barcha kitoblarning o'qish sahifalarini oldindan tayyorlash uchun id lar */
 export function generateStaticParams() {
   return staticBookParams((b) => b.holat === "matn")
 }
 
+/** O'qish sahifasining sarlavhasi va tavsifi */
 export async function generateMetadata({ params }: PageProps<"/[til]/oqish/[id]">): Promise<Metadata> {
   const { id } = await params
   const book = await getBook(id)
@@ -31,6 +33,7 @@ export async function generateMetadata({ params }: PageProps<"/[til]/oqish/[id]"
   }
 }
 
+/** O'qish sahifasi: kitob ma'lumoti yuklanguncha skelet ko'rsatiladi */
 export default function OqishPage({ params, searchParams }: PageProps<"/[til]/oqish/[id]">) {
   return (
     <Suspense fallback={<ReaderSkeleton />}>
@@ -61,6 +64,7 @@ async function Reader({ params, searchParams }: Pick<PageProps<"/[til]/oqish/[id
   )
 }
 
+/** Bitta bob: matn, izohlar, boblar orasida o'tish, progress va oxirgi bobda "Kitob tugadi" ekrani */
 async function Chapter({
   book,
   info,
@@ -162,6 +166,7 @@ async function Chapter({
   )
 }
 
+/** "Oldingi bob" / "Keyingi bob" havolasi */
 function NavLink({ href, dir, t }: { href: string; dir: "prev" | "next"; t: T }) {
   return (
     <Link
@@ -259,6 +264,7 @@ async function BookEnd({ book, raqam, t }: { book: Book; raqam: number; t: T }) 
   )
 }
 
+/** O'qish oynasi yuklanayotganda ko'rinadigan skelet */
 function ReaderSkeleton() {
   return (
     <div className="oqish flex min-h-dvh flex-col">
@@ -268,6 +274,7 @@ function ReaderSkeleton() {
   )
 }
 
+/** Bob matni yuklanayotganda ko'rinadigan skelet (kulrang qatorlar) */
 function ChapterSkeleton() {
   return (
     <div className="mx-auto flex w-full max-w-2xl flex-1 flex-col gap-4 px-4 pt-12">

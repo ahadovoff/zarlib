@@ -14,6 +14,7 @@ const RANGLAR: [string, string][] = [
   ["#1e5c3a", "#08241a"],
 ]
 
+/** Admin: yangi kitob qo'shish formasi */
 export default async function YangiKitobPage() {
   await requireAdminPage()
   const books = await readAllBooks()

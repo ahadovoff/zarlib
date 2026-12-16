@@ -29,6 +29,7 @@ export type TayyorBob = {
 
 const ID_RE = /^[a-z0-9-]{1,80}$/
 
+/** Kitob matni JSON faylini o'qiydi (id tekshiriladi — boshqa faylga chiqib ketmaslik uchun) */
 async function readMatn(id: string): Promise<KitobMatni | null> {
   if (!ID_RE.test(id)) return null // yo'l orqali boshqa faylga chiqib ketmaslik uchun
   try {
@@ -51,6 +52,7 @@ export async function matnVersiyasi(id: string): Promise<string | null> {
   return versiya("kitoblar", `${id}.json`)
 }
 
+/** Kitob mundarijasi va har bir bobning ulushi (umumiy foizni hisoblash uchun) */
 export async function getMatnInfo(id: string): Promise<MatnInfo | null> {
   "use cache"
   cacheLife("max")

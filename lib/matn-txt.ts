@@ -4,6 +4,7 @@ import type { Book } from "@/lib/kitob-turlari"
 import type { KitobMatni } from "@/lib/matn"
 import { htmlToText } from "@/lib/sanitize"
 
+/** TXT fayl oxiriga yoziladigan manba va litsenziya qatorlari */
 function manbaQatorlari(book: Book): string[] {
   const m = book.manba
   if (!m) return []
@@ -12,6 +13,7 @@ function manbaQatorlari(book: Book): string[] {
   return out
 }
 
+/** Kitobni oddiy TXT matn fayliga aylantiradi */
 export function toTxt(book: Book, matn: KitobMatni): string {
   const line = "=".repeat(60)
   const out: string[] = []

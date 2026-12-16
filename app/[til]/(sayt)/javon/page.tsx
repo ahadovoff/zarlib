@@ -4,6 +4,7 @@ import { EgriJavon, type JavonKitob } from "@/components/javon/egri-javon"
 import { compareUz, getAllBooks, yilKaliti } from "@/lib/kitoblar-til"
 import { tOl } from "@/lib/til/server"
 
+/** Sahifa sarlavhasi va tavsifi (brauzer oynasi va qidiruv tizimlari uchun) */
 export async function generateMetadata(): Promise<Metadata> {
   const t = await tOl()
   return {

@@ -8,6 +8,7 @@ import { tOl } from "@/lib/til/server"
 
 import { KatalogClient } from "./katalog-client"
 
+/** Sahifa sarlavhasi va tavsifi (brauzer oynasi va qidiruv tizimlari uchun) */
 export async function generateMetadata(): Promise<Metadata> {
   const t = await tOl()
   return {
@@ -16,6 +17,7 @@ export async function generateMetadata(): Promise<Metadata> {
   }
 }
 
+/** Katalog sahifasi: kitoblar, janrlar va mualliflarni serverda olib, KatalogClient ga beradi */
 export default async function KatalogPage() {
   const [all, janrlar, mualliflar] = await Promise.all([getAllBooks(), getJanrlar(), getMualliflar()])
   const books = all.map(toSummary)
@@ -41,6 +43,7 @@ export default async function KatalogPage() {
   )
 }
 
+/** Katalog yuklanayotganda ko'rinadigan kulrang skelet */
 function KatalogSkeleton() {
   return (
     <div className="flex flex-col gap-6">

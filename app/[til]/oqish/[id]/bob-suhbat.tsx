@@ -27,6 +27,7 @@ const TAYYOR: { turi: Turi; label: string; savol: string; Icon: typeof FileText 
 const BOSH: AiXabar[] = []
 const kalit = (bookId: string, bob: number) => `zarlib-bob-suhbat:${bookId}:${bob}`
 
+/** Shu bob bo'yicha saqlangan suhbatni brauzer xotirasidan (sessionStorage) o'qiydi */
 function oqi(bookId: string, bob: number): AiXabar[] {
   try {
     const v = JSON.parse(sessionStorage.getItem(kalit(bookId, bob)) ?? "[]")
@@ -92,6 +93,7 @@ export function BobSuhbat({ bookId, mundarija }: { bookId: string; mundarija: st
     if (ochiq) requestAnimationFrame(() => pastRef.current?.scrollIntoView({ block: "end" }))
   }, [ochiq, xabarlar])
 
+  /** Savolni AI ga yuboradi va javobni so'z-so'z ko'rsatib boradi */
   async function yubor(matn: string, turi: Turi | "erkin") {
     const text = matn.trim()
     if (!text || band || bob < 1) return

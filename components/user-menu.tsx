@@ -47,6 +47,7 @@ async function logout() {
   }
 }
 
+/** Kirish havolasi: kirgandan keyin hozirgi sahifaga qaytadigan qilib */
 function useLoginHref() {
   const pathname = yolTozala(usePathname())
   return pathname && pathname !== "/" ? `/kirish?keyin=${encodeURIComponent(pathname)}` : "/kirish"

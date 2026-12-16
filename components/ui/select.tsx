@@ -7,6 +7,7 @@ import { ChevronDownIcon, CheckIcon, ChevronUpIcon } from "lucide-react"
 
 const Select = SelectPrimitive.Root
 
+/** Ochiladigan tanlash ro'yxati — elementlar guruhi (shadcn/ui) */
 function SelectGroup({ className, ...props }: SelectPrimitive.Group.Props) {
   return (
     <SelectPrimitive.Group
@@ -17,6 +18,7 @@ function SelectGroup({ className, ...props }: SelectPrimitive.Group.Props) {
   )
 }
 
+/** Ochiladigan tanlash ro'yxati — tanlangan qiymat (shadcn/ui) */
 function SelectValue({ className, ...props }: SelectPrimitive.Value.Props) {
   return (
     <SelectPrimitive.Value
@@ -27,6 +29,7 @@ function SelectValue({ className, ...props }: SelectPrimitive.Value.Props) {
   )
 }
 
+/** Ochiladigan tanlash ro'yxati — ochuvchi tugma (shadcn/ui) */
 function SelectTrigger({
   className,
   size = "default",
@@ -55,6 +58,7 @@ function SelectTrigger({
   )
 }
 
+/** Ochiladigan tanlash ro'yxati — ichki qismi (shadcn/ui) */
 function SelectContent({
   className,
   children,
@@ -94,6 +98,7 @@ function SelectContent({
   )
 }
 
+/** Ochiladigan tanlash ro'yxati — guruh nomi (shadcn/ui) */
 function SelectLabel({
   className,
   ...props
@@ -107,6 +112,7 @@ function SelectLabel({
   )
 }
 
+/** Ochiladigan tanlash ro'yxati — bitta bandi (shadcn/ui) */
 function SelectItem({
   className,
   children,
@@ -135,6 +141,7 @@ function SelectItem({
   )
 }
 
+/** Ochiladigan tanlash ro'yxati — ajratuvchi chiziq (shadcn/ui) */
 function SelectSeparator({
   className,
   ...props
@@ -148,6 +155,7 @@ function SelectSeparator({
   )
 }
 
+/** Ochiladigan tanlash ro'yxati — yuqoriga aylantirish tugmasi (shadcn/ui) */
 function SelectScrollUpButton({
   className,
   ...props
@@ -167,6 +175,7 @@ function SelectScrollUpButton({
   )
 }
 
+/** Ochiladigan tanlash ro'yxati — pastga aylantirish tugmasi (shadcn/ui) */
 function SelectScrollDownButton({
   className,
   ...props

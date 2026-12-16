@@ -104,6 +104,7 @@ const focusRing = "focus-visible:outline-2 focus-visible:outline-offset-2 focus-
 /** A small text button with a finger-sized area around it. */
 const link = `relative rounded-sm transition-[color,opacity] duration-200 before:absolute before:-inset-x-2 before:content-[''] hover:text-foreground disabled:pointer-events-none ${focusRing}`
 
+/** Kichik aylanuvchi yuklanish belgisi */
 function Spinner() {
   return (
     <svg viewBox="0 0 16 16" className="size-4" fill="none" aria-hidden="true" style={{ animation: "split-field-spin 0.7s linear infinite" }}>
@@ -147,6 +148,7 @@ function Stack({ lines, id, children }: { lines: string[]; id: string; children:
   )
 }
 
+/** Kod kiritish maydoni: har bir raqam alohida katakda (masalan, 6 xonali tasdiqlash kodi) */
 export function SplitField({
   onPassword,
   onCode,

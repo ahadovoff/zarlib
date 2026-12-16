@@ -10,6 +10,7 @@ import { compareUz, yilMatni } from "@/lib/kitob-utils"
 
 export const metadata = { title: "Kitoblar" }
 
+/** Admin: kitoblar jadvali (qidiruv, janr bo'yicha filtr, tahrirlash va o'chirish) */
 export default async function AdminKitoblarPage({ searchParams }: PageProps<"/[til]/admin/kitoblar">) {
   await requireAdminPage()
   const sp = await searchParams

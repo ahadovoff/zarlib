@@ -1,5 +1,6 @@
 import { cn } from "cn"
 
+/** Yuklanayotgan joy uchun kulrang miltillovchi blok (shadcn/ui) */
 function Skeleton({ className, ...props }: React.ComponentProps<"div">) {
   return (
     <div

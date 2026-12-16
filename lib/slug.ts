@@ -12,6 +12,7 @@ const KIRILL: Record<string, string> = {
 export const ID_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/
 export const ID_MAX = 80
 
+/** Matnni manzilga yaroqli id ga aylantiradi: "O'tkan kunlar" → "otkan-kunlar" */
 export function slugify(text: string): string {
   return text
     .normalize("NFC")

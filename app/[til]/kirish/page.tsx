@@ -7,11 +7,13 @@ import { tOl } from "@/lib/til/server"
 
 import { LoginForm } from "./login-form"
 
+/** Sahifa sarlavhasi va tavsifi (brauzer oynasi va qidiruv tizimlari uchun) */
 export async function generateMetadata(): Promise<Metadata> {
   const t = await tOl()
   return { title: t("Kirish"), description: t("ZARLIB hisobingizga kiring.") }
 }
 
+/** Kirish sahifasi (kirish videosi va kirish formasi) */
 export default function KirishPage() {
   return (
     <AuthShell>

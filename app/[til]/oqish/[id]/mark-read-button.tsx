@@ -15,6 +15,7 @@ export function MarkReadButton({ bookId, bob }: { bookId: string; bob: number })
   const [error, setError] = useState("")
   const t = useT()
 
+  /** Kitobni "O'qildi" deb belgilaydi */
   function mark() {
     setError("")
     startTransition(async () => {

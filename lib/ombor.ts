@@ -12,8 +12,10 @@ export type Joy = "kitoblar" | "muqovalar"
 
 const NOM_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*(?:\.[a-z]{2,5})$/
 
+/** Fayllar Vercel Blob omborida saqlanadimi (internetda) yoki diskda (kompyuterda) */
 export const blobYoqilgan = () => Boolean(process.env.BLOB_READ_WRITE_TOKEN?.trim())
 
+/** Fayl nomini tekshiradi (papkadan tashqariga chiqib ketmaslik uchun) */
 function tekshir(nom: string) {
   if (!NOM_RE.test(nom)) throw new Error("noto'g'ri fayl nomi")
 }

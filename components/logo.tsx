@@ -33,6 +33,7 @@ export function LogoMark({ className }: { className?: string }) {
   )
 }
 
+/** ZARLIB logotipi (kitob belgisi va nomi), bosh sahifaga havola */
 export function Logo({ className }: { className?: string }) {
   return (
     <span className={cn("inline-flex items-center gap-2 text-foreground", className)}>

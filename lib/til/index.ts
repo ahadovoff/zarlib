@@ -20,6 +20,7 @@ export const HTML_LANG: Record<Til, string> = { uz: "uz", kr: "uz-Cyrl", ru: "ru
 /** Sana va sonlarni formatlash uchun (Intl) */
 export const INTL_LOCALE: Record<Til, string> = { uz: "uz-Latn-UZ", kr: "uz-Cyrl-UZ", ru: "ru-RU" }
 
+/** Qiymat saytdagi tillardan biri ekanini tekshiradi (uz, kr, ru) */
 export const tilmi = (v: unknown): v is Til => typeof v === "string" && (TILLAR as readonly string[]).includes(v)
 
 export type Ozgaruvchilar = Record<string, string | number>

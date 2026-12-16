@@ -5,6 +5,7 @@ import { NAV_ITEMS } from "@/components/site-nav"
 import { getJanrlar } from "@/lib/kitoblar-til"
 import { tOl } from "@/lib/til/server"
 
+/** Saytning pastki qismi: logotip, sahifalar, janrlar va ochiq API havolasi */
 export async function SiteFooter() {
   const janrlar = await getJanrlar()
   const t = await tOl()
@@ -25,16 +26,15 @@ export async function SiteFooter() {
               {t(item.label)}
             </Link>
           ))}
+          <Link href="/api-hujjat" className="text-muted-foreground hover:text-zar">
+            {t("Ochiq API (dasturchilar uchun)")}
+          </Link>
         </nav>
 
         <nav aria-label={t("Janrlar")} className="flex flex-col gap-2 text-sm">
           <h2 className="mb-1 font-heading text-base font-semibold">{t("Janrlar")}</h2>
           {janrlar.slice(0, 6).map((janr) => (
-            <Link
-              key={janr}
-              href={`/katalog?janr=${encodeURIComponent(janr)}`}
-              className="text-muted-foreground hover:text-zar"
-            >
+            <Link key={janr} href={`/katalog?janr=${encodeURIComponent(janr)}`} className="text-muted-foreground hover:text-zar">
               {janr}
             </Link>
           ))}

@@ -11,6 +11,7 @@ export const STATUS_LABEL: Record<SavedStatus, string> = {
   rejada: "Rejada",
 }
 
+/** Qiymat to'g'ri holatmi: o'qilmoqda, o'qildi yoki rejada */
 export function isSavedStatus(value: unknown): value is SavedStatus {
   return typeof value === "string" && (SAVED_STATUSES as readonly string[]).includes(value)
 }

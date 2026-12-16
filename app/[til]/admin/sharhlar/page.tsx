@@ -25,6 +25,7 @@ const sanaVaqt = new Intl.DateTimeFormat("uz-UZ", {
 
 const BAHOLAR = ["", "5", "4", "3", "2", "1"]
 
+/** Admin: barcha baho va sharhlar ro'yxati (o'chirish imkoniyati bilan) */
 export default async function AdminSharhlarPage({ searchParams }: PageProps<"/[til]/admin/sharhlar">) {
   const admin = await requireAdminPage()
   const sp = await searchParams

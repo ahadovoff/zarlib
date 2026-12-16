@@ -3,6 +3,7 @@
 import { Separator as SeparatorPrimitive } from "@base-ui/react/separator"
 import { cn } from "cn"
 
+/** Ajratuvchi chiziq (shadcn/ui) */
 function Separator({
   className,
   orientation = "horizontal",

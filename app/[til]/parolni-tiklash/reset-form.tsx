@@ -55,6 +55,7 @@ const HEADINGS: Record<Step, { title: string; description: string }> = {
 
 const inputClass = "h-12 rounded-xl border-foreground/20 bg-foreground/5 px-4 text-[15px] dark:bg-foreground/5"
 
+/** Parolni tiklash: 1) email kiritish, 2) emailga kelgan kodni kiritish, 3) yangi parol */
 export function ResetForm() {
   const params = useSearchParams()
   const [step, setStep] = useState<Step>("email")
@@ -83,6 +84,7 @@ export function ResetForm() {
     setFormError(message)
   }
 
+  /** 1-qadam: emailga tasdiqlash kodini yuborishni so'raydi */
   async function requestCode(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault()
     const value = email.trim().toLowerCase()
@@ -105,6 +107,7 @@ export function ResetForm() {
     setStep("code")
   }
 
+  /** 2-qadam: kiritilgan kodni tekshiradi */
   async function verifyCode(value: string) {
     if (!/^\d{6}$/.test(value)) return setErrors({ code: "Kodni to'liq kiriting (6 ta raqam)." })
     setErrors({})
@@ -122,6 +125,7 @@ export function ResetForm() {
     setErrors({ code: res.data?.error ?? "Kod mos kelmadi. Qayta urinib ko'ring." })
   }
 
+  /** Kodni qayta yuboradi (kutish vaqti tugagach) */
   async function resendCode() {
     setErrors({})
     setFormError("")
@@ -138,6 +142,7 @@ export function ResetForm() {
     setFormError(res.data?.error ?? "Kodni qayta yuborib bo'lmadi.")
   }
 
+  /** 3-qadam: yangi parolni saqlaydi va foydalanuvchini kiritadi */
   async function savePassword(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault()
     const data = new FormData(e.currentTarget)
@@ -364,6 +369,7 @@ export function ResetForm() {
   )
 }
 
+/** Forma ostidagi qizil xato xabari */
 function FormError({ text }: { text: string }) {
   const t = useT()
   if (!text) return null

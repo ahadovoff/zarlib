@@ -24,6 +24,7 @@ import { isSavedStatus, SAVED_STATUSES, type SavedStatus, STATUS_LABEL } from "@
 
 const BTN = "h-11 px-5 text-base"
 
+/** "Kutubxonamga qo'shish" tugmasi va holat tanlash menyusi (o'qilmoqda / o'qildi / rejada) */
 function LibraryButtonInner({ bookId }: { bookId: string }) {
   const { user, saved, setLocalStatus } = useSession()
   const t = useT()
@@ -42,6 +43,7 @@ function LibraryButtonInner({ bookId }: { bookId: string }) {
 
   const current = saved[bookId]
 
+  /** Kitob holatini saqlaydi yoki kutubxonadan olib tashlaydi (null) */
   function change(status: SavedStatus | null) {
     setError("")
     startTransition(async () => {

@@ -51,6 +51,7 @@ export function ReaderFrame(props: FrameProps) {
   )
 }
 
+/** O'qish oynasining asosiy qismi: yuqori panel tugmalari, mundarija va sozlamalar panellari */
 function Frame({ book, mundarija, children }: FrameProps) {
   const router = useRouter()
   const t = useT()
@@ -69,6 +70,7 @@ function Frame({ book, mundarija, children }: FrameProps) {
 
   // Klaviatura: ← / → — bob almashtirish, Esc — panellarni yopish
   useEffect(() => {
+    /** Klaviatura: ← / → bob almashtiradi, Esc panellarni yopadi */
     function onKey(e: KeyboardEvent) {
       if (e.key === "Escape") {
         setTocOpen(false)
@@ -275,6 +277,7 @@ function Frame({ book, mundarija, children }: FrameProps) {
   )
 }
 
+/** Yuqori paneldagi belgili tugma */
 function TopButton({ label, onClick, children }: { label: string; onClick: () => void; children: React.ReactNode }) {
   return (
     <button
@@ -289,6 +292,7 @@ function TopButton({ label, onClick, children }: { label: string; onClick: () =>
   )
 }
 
+/** Sozlamalar panelidagi bitta bo'lim (sarlavha va boshqaruv elementi) */
 function Field({ label, children }: { label: string; children: React.ReactNode }) {
   return (
     <fieldset className="flex flex-col gap-2">
@@ -298,6 +302,7 @@ function Field({ label, children }: { label: string; children: React.ReactNode }
   )
 }
 
+/** Bir nechta variantdan bittasini tanlash tugmalari (masalan, kun / sepiya / tun) */
 function Segment<T extends string>({
   value,
   options,

@@ -52,6 +52,7 @@ async function post(url: string, body?: unknown): Promise<ApiResult> {
   }
 }
 
+/** Kirish formasi: email va parol; xatolar va bloklangan holat uchun xabarlar */
 export function LoginForm() {
   const params = useSearchParams()
   const router = useRouter()

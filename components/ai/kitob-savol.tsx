@@ -58,6 +58,7 @@ export function KitobSavol({ bookId, boblar }: { bookId: string; boblar: string[
 
   if (!ai) return null
 
+  /** Kitob haqidagi savolni AI ga yuboradi va javobni oqim bilan ko'rsatadi */
   async function so_ra(turi: string, matn: string, label: string) {
     if (band) return
     const q = matn.trim()

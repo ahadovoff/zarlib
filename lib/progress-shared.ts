@@ -13,6 +13,7 @@ export type Progress = {
 
 export const PROGRESS_KEY = "zarlib-oqish"
 
+/** Qiymat to'g'ri o'qish jarayoni obyektimi (bob, foiz, umumiy, vaqt) */
 export function isProgress(v: unknown): v is Progress {
   if (!v || typeof v !== "object") return false
   const p = v as Record<string, unknown>
@@ -32,11 +33,13 @@ export function readLocalProgress(): Record<string, Progress> {
   }
 }
 
+/** Brauzer xotirasidan shu kitobning o'qish joyini o'qiydi */
 export function readLocalBookProgress(bookId: string): Progress | null {
   const p = readLocalProgress()[bookId]
   return isProgress(p) ? p : null
 }
 
+/** O'qish joyini brauzer xotirasiga yozadi */
 export function writeLocalProgress(bookId: string, p: Progress) {
   try {
     const all = readLocalProgress()
@@ -54,4 +57,5 @@ export function newest(a: Progress | null | undefined, b: Progress | null | unde
   return b.t > a.t ? b : a
 }
 
+/** Foizni matnga aylantiradi: 42.6 → "43%" */
 export const foizMatni = (n: number) => `${Math.round(n)}%`

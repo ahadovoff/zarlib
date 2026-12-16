@@ -53,6 +53,7 @@ const TASODIFIY_RANGLAR: [string, string][] = [
   ["#2a4a6e", "#0b1a33"],
 ]
 
+/** Kitob qo'shish va tahrirlash formasi: ma'lumotlar, muqova, matn fayli va AI tavsif qoralamasi */
 export function KitobForma({
   rejim,
   boshlangich,
@@ -96,6 +97,7 @@ export function KitobForma({
     if (muqovaPreview) URL.revokeObjectURL(muqovaPreview)
   }, [muqovaPreview])
 
+  /** Bitta maydon qiymatini o'zgartiradi va uning xatosini tozalaydi */
   function set<K extends keyof Qiymatlar>(k: K, value: Qiymatlar[K]) {
     setV((prev) => {
       const next = { ...prev, [k]: value }
@@ -123,6 +125,7 @@ export function KitobForma({
     setMuqovaPreview(URL.createObjectURL(file))
   }
 
+  /** Yuklangan muqovani olib tashlaydi */
   function muqovaniOlibTashla() {
     setMuqovaFayl(null)
     setMuqovaPreview(null)
@@ -138,6 +141,7 @@ export function KitobForma({
   const [oldingiTavsif, setOldingiTavsif] = useState<{ qisqa: string; tavsif: string } | null>(null)
   const aiMatnBor = Boolean(txt) || (rejim === "tahrir" && Boolean(mavjudMatn))
 
+  /** Kitob matnidan AI yordamida qisqa va batafsil tavsif qoralamasini yozdiradi */
   async function aiTavsif() {
     if (aiBand) return
     setAiXabar(null)
@@ -236,6 +240,7 @@ export function KitobForma({
     setSaving(false)
   }
 
+  /** Maydon xatolarini ko'rsatadi va birinchi xatoli maydonga o'tadi */
   function korsat(x: MaydonXatolari) {
     setErrors(x)
     requestAnimationFrame(() => {
@@ -602,6 +607,7 @@ export function KitobForma({
   )
 }
 
+/** Forma maydoni: yorliq, kiritish elementi, yordamchi matn va xato */
 function Field({
   label,
   htmlFor,
@@ -630,6 +636,7 @@ function Field({
   )
 }
 
+/** Maydon ostidagi qizil xato matni */
 function XatoMatn({ id, children }: { id?: string; children: React.ReactNode }) {
   return (
     <p id={id} className="flex items-start gap-1 text-sm text-destructive">

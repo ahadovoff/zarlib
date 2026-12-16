@@ -14,6 +14,7 @@ import { cn } from "@/lib/utils"
 
 const MAX = 1500
 
+/** 1–5 yulduzcha bilan baho ko'rinishi */
 function Yulduzlar({ baho, olcham = "size-4" }: { baho: number; olcham?: string }) {
   return (
     <span className="inline-flex gap-0.5" aria-hidden="true">
@@ -105,6 +106,7 @@ export function Sharhlar({ bookId }: { bookId: string }) {
   )
 }
 
+/** O'rtacha baho va baholar taqsimoti (5 dan 1 gacha chiziqlar) */
 function Umumiy({ data }: { data: SharhlarJavobi }) {
   const t = useT()
   const { ortacha, soni, taqsimot } = data.stat
@@ -132,6 +134,7 @@ function Umumiy({ data }: { data: SharhlarJavobi }) {
   )
 }
 
+/** Baho va sharh yozish formasi */
 function SharhForma({
   bookId,
   mening,
@@ -148,6 +151,7 @@ function SharhForma({
   const [xabar, setXabar] = useState<{ tur: "ok" | "xato"; matn: string } | null>(null)
   const [pending, startTransition] = useTransition()
 
+  /** Baho va sharhni serverga saqlaydi */
   function saqla() {
     if (!baho) return setXabar({ tur: "xato", matn: t("Avval yulduzcha bilan baho qo'ying.") })
     setXabar(null)
@@ -167,6 +171,7 @@ function SharhForma({
     })
   }
 
+  /** O'z sharhini o'chiradi */
   function ochir() {
     setXabar(null)
     startTransition(async () => {
@@ -244,6 +249,7 @@ function SharhForma({
   )
 }
 
+/** Admin uchun boshqaning sharhini o'chirish tugmasi */
 function AdminOchir({ bookId, userId, onDone }: { bookId: string; userId: number; onDone: () => Promise<void> }) {
   const t = useT()
   const [pending, startTransition] = useTransition()

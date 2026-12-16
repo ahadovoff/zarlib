@@ -7,6 +7,7 @@ import { SiteFooter } from "@/components/site-footer"
 import { SiteHeader } from "@/components/site-header"
 import { loadSessionInfo } from "@/lib/session"
 
+/** Saytning umumiy qobig'i: jonli fon, menyu, sahifa, pastki qism va AI yordamchi tugmasi */
 export default function SaytLayout({ children }: { children: React.ReactNode }) {
   // Kutilmaydi (await yo'q): sahifa statik qoladi, foydalanuvchi ma'lumoti
   // Suspense ichidagi komponentlarga (menyu, "saqlangan" belgilari) oqib keladi.

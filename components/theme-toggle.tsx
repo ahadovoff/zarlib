@@ -8,6 +8,7 @@ import { Button } from "@/components/ui/button"
 /** Yorug'/qorong'i mavzuni almashtiradi va tanlovni localStorage da saqlaydi */
 export function ThemeToggle() {
   const t = useT()
+  /** Kunduzgi va tungi rejimni almashtiradi va tanlovni eslab qoladi */
   function toggle() {
     const dark = !document.documentElement.classList.contains("dark")
     document.documentElement.classList.toggle("dark", dark)

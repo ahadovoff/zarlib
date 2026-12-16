@@ -11,6 +11,7 @@ export function TilProvider({ til, children }: { til: Til; children: React.React
   return <TilContext value={til}>{children}</TilContext>
 }
 
+/** React hook: saytning joriy tili (uz, kr yoki ru) */
 export function useTil(): Til {
   return use(TilContext)
 }

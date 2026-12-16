@@ -53,6 +53,7 @@ export async function sorovniBoshla(userId: number, tur: AiTur, provider: AiProv
   })
 }
 
+/** So'rov tugagach holati va sarflangan tokenlarni bazaga yozadi */
 async function sorovniYakunla(id: number, holat: "ok" | "xato", usage: Usage) {
   try {
     await bajar("UPDATE ai_usage SET holat = ?, input_tokens = ?, output_tokens = ? WHERE id = ?", [
@@ -83,6 +84,7 @@ function kalitsiz(text: string) {
   return text.replace(/sk-[A-Za-z0-9_\-*]{4,}/g, "sk-***")
 }
 
+/** AI xizmati xatosini foydalanuvchi tushunadigan o'zbekcha xabarga aylantiradi (tafsilot faqat logga) */
 function xatoniOgir(err: unknown, provider: AiProvider): AiXato {
   if (err instanceof AiXato) return err
   const status =
@@ -281,16 +283,19 @@ export async function aiMatn(o: Omit<SorovOpts, "onDone" | "headers">): Promise<
 
 /* ---------- API yo'llari uchun tayyor javoblar ---------- */
 
+/** AI o'chiq bo'lganda qaytariladigan javob (503) */
 export function aiOchiqEmas() {
   return Response.json({ error: "AI yordamchi hozircha ishlamayapti.", reason: "ochiq-emas" }, { status: 503 })
 }
 
+/** Foydalanuvchi kirmagan bo'lsa qaytariladigan javob (401) */
 export function kirishKerak() {
   return Response.json({ error: "Yordamchidan foydalanish uchun kiring.", reason: "kirish" }, { status: 401 })
 }
 
 /* ---------- Admin statistikasi ---------- */
 
+/** Admin uchun AI statistikasi: bugungi va oylik so'rovlar, tokenlar va xatolar */
 export async function aiStatistika() {
   const kun = bugungiKun()
   const oy = kun.slice(0, 7)

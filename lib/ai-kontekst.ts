@@ -8,6 +8,7 @@ import { htmlToText } from "@/lib/sanitize"
 
 /* ---------- Katalog va yordamchi ---------- */
 
+/** Katalogni AI uchun qisqa jadval ko'rinishiga keltiradi (id | nomi | muallif | ...) */
 export function katalogMatni(books: Book[]): string {
   return books
     .map((b) =>
@@ -18,6 +19,7 @@ export function katalogMatni(books: Book[]): string {
     .join("\n")
 }
 
+/** AI yordamchining tizim ko'rsatmasi: qoidalar, foydalanuvchi o'qigan kitoblar va katalog */
 export function yordamchiTizimi(o: { katalog: string; ism?: string; oqilgan: string[]; oqilmoqda: string[] }): string {
   const shaxsiy: string[] = []
   if (o.ism) shaxsiy.push(`Foydalanuvchining ismi: ${o.ism}.`)
@@ -107,6 +109,7 @@ const TOXTASH = new Set(
 
 const ozak = (w: string) => (w.length > 6 ? w.slice(0, 6) : w)
 
+/** Matndan qidiruv uchun so'zlar (qisqa va yordamchi so'zlarsiz) */
 function sozlar(s: string): string[] {
   return normallashtir(s)
     .split(/[\s-]+/)
@@ -179,10 +182,12 @@ export async function savolKonteksti(id: string, savol: string, turi: SavolTuri)
   return mos.length > 0 ? mos : bolaklar.slice(0, 2)
 }
 
+/** Tanlangan parchalarni bob sarlavhalari bilan bitta matnga birlashtiradi */
 export function bolaklarMatni(bolaklar: Bolak[]): string {
   return bolaklar.map((b) => `--- ${b.bob}-bob ("${b.sarlavha}") ---\n${b.matn}`).join("\n\n")
 }
 
+/** Kitob haqidagi asosiy ma'lumotlar (nomi, muallif, janr, yil, tavsif) — AI uchun */
 export function kitobMalumoti(b: Book): string {
   return `Nomi: ${b.nomi}\nMuallif: ${b.muallif}\nJanr: ${b.janr}\nYil: ${yilMatni(b.yil)}\nTavsif: ${b.tavsif}`
 }
@@ -197,6 +202,7 @@ const SAVOL_KORSATMASI: Record<SavolTuri, string> = {
   erkin: "Foydalanuvchi savoliga javob ber.",
 }
 
+/** "Kitob haqida so'rang" uchun AI ko'rsatmasi: faqat berilgan parchalarga tayanish */
 export function kitobSavolTizimi(book: Book, turi: SavolTuri, kontekst: string): string {
   return `Sen — ZARLIB kutubxonasining yordamchisisan. Foydalanuvchi "${book.nomi}" (${book.muallif}) asari haqida so'rayapti.
 
@@ -217,6 +223,7 @@ MATN PARCHALARI:
 ${kontekst}`
 }
 
+/** Belgilangan parchani tushuntirish uchun AI ko'rsatmasi */
 export function tushuntirTizimi(book: Book): string {
   return `Sen — o'zbek tili va mumtoz adabiyoti bo'yicha mutaxassissan. Foydalanuvchi "${book.nomi}" (${book.muallif}, ${yilMatni(book.yil)}) asarini o'qiyapti va matndan parcha belgiladi.
 
@@ -229,6 +236,7 @@ Shu uch bo'lim sarlavhalarini **qalin** qilib yoz. Hammasi 130 so'zdan oshmasin.
 Ishonching komil bo'lmasa, buni ochiq ayt — o'ylab topma. Atrofdagi matn faqat kontekst uchun berilgan.`
 }
 
+/** Admin uchun kitob tavsifi qoralamasini yozish ko'rsatmasi (JSON javob) */
 export function adminTavsifTizimi(): string {
   return `Sen — ZARLIB onlayn kutubxonasi muharririsan. Berilgan asar matnidan parchalar va ma'lumotlar asosida kitob sahifasi uchun tavsif QORALAMASINI yoz.
 
@@ -285,6 +293,7 @@ const BOB_VAZIFA: Record<BobTuri, string> = {
   erkin: "Foydalanuvchining savoliga javob ber.",
 }
 
+/** Bob bo'yicha suhbat uchun AI ko'rsatmasi: bob matni, vazifa turi va qoidalar */
 export function bobSuhbatTizimi(o: {
   book: Book
   bob: number

@@ -31,6 +31,7 @@ const tinglovchilar = new Set<() => void>()
 let kesh: { raw: string | null; qiymat: Xabar[] } = { raw: null, qiymat: [] }
 const BOSH: Xabar[] = []
 
+/** Suhbat tarixini brauzer xotirasidan (sessionStorage) o'qiydi */
 function oqi(): Xabar[] {
   let raw: string | null = null
   try {
@@ -50,6 +51,7 @@ function oqi(): Xabar[] {
   return qiymat
 }
 
+/** Suhbat tarixini brauzer xotirasiga yozadi */
 function yoz(xabarlar: Xabar[]) {
   try {
     if (xabarlar.length) sessionStorage.setItem(STORAGE_KEY, JSON.stringify(xabarlar))
@@ -61,6 +63,7 @@ function yoz(xabarlar: Xabar[]) {
   tinglovchilar.forEach((f) => f())
 }
 
+/** Suhbat tarixi o'zgarishiga obuna bo'lish (bir nechta oynada bir xil ko'rinsin) */
 function obuna(f: () => void) {
   tinglovchilar.add(f)
   return () => tinglovchilar.delete(f)
@@ -69,6 +72,7 @@ function obuna(f: () => void) {
 /* ---------- Katalog (kartochkalar uchun) — bir marta yuklanadi ---------- */
 
 let katalogVaadasi: Promise<Map<string, BookSummary>> | null = null
+/** Javobdagi kitob kartochkalari uchun qisqa katalogni bir marta yuklaydi */
 function katalog() {
   katalogVaadasi ??= fetch("/api/ai/kitoblar")
     .then((r) => (r.ok ? (r.json() as Promise<BookSummary[]>) : []))
@@ -100,6 +104,7 @@ export function YordamchiSuhbat({ ixcham = false, keyin }: { ixcham?: boolean; k
   return <Suhbat ixcham={ixcham} ism={user.name} />
 }
 
+/** "Yordamchidan foydalanish uchun kiring" xabari va kirish tugmasi */
 export function KirishKerak({ keyin, className }: { keyin?: string; className?: string }) {
   const t = useT()
   const href = keyin ? `/kirish?keyin=${encodeURIComponent(keyin)}` : "/kirish"
@@ -119,6 +124,7 @@ export function KirishKerak({ keyin, className }: { keyin?: string; className?: 
   )
 }
 
+/** AI yordamchi bilan suhbat oynasi: xabarlar, tayyor savollar va yozish maydoni */
 function Suhbat({ ixcham, ism }: { ixcham: boolean; ism: string }) {
   const xabarlar = useSyncExternalStore(obuna, oqi, () => BOSH)
   const t = useT()
@@ -145,6 +151,7 @@ function Suhbat({ ixcham, ism }: { ixcham: boolean; ism: string }) {
     pastki.current?.scrollIntoView({ block: "end" })
   }, [xabarlar.length, oqimda])
 
+  /** Savolni AI ga yuboradi, javobni so'z-so'z qo'shib boradi */
   async function yubor(savol: string) {
     const q = savol.trim()
     if (!q || oqimda !== null) return
@@ -181,6 +188,7 @@ function Suhbat({ ixcham, ism }: { ixcham: boolean; ism: string }) {
     requestAnimationFrame(() => inputRef.current?.focus())
   }
 
+  /** Suhbatni tozalab, yangisini boshlaydi */
   function yangiSuhbat() {
     abort.current?.abort()
     yoz([])
@@ -284,6 +292,7 @@ function Suhbat({ ixcham, ism }: { ixcham: boolean; ism: string }) {
   )
 }
 
+/** Bitta xabar pufakchasi (foydalanuvchi yoki AI) */
 function XabarKopik({
   xabar,
   kitoblar,

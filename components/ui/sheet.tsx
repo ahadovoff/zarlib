@@ -7,22 +7,27 @@ import { cn } from "cn"
 import { Button } from "@/components/ui/button"
 import { XIcon } from "lucide-react"
 
+/** Chetdan chiqadigan panel — asosiy komponent (shadcn/ui) */
 function Sheet({ ...props }: SheetPrimitive.Root.Props) {
   return <SheetPrimitive.Root data-slot="sheet" {...props} />
 }
 
+/** Chetdan chiqadigan panel — ochuvchi tugma (shadcn/ui) */
 function SheetTrigger({ ...props }: SheetPrimitive.Trigger.Props) {
   return <SheetPrimitive.Trigger data-slot="sheet-trigger" {...props} />
 }
 
+/** Chetdan chiqadigan panel — yopish tugmasi (shadcn/ui) */
 function SheetClose({ ...props }: SheetPrimitive.Close.Props) {
   return <SheetPrimitive.Close data-slot="sheet-close" {...props} />
 }
 
+/** Chetdan chiqadigan panel — sahifa ustiga chiqaruvchi qatlam (shadcn/ui) */
 function SheetPortal({ ...props }: SheetPrimitive.Portal.Props) {
   return <SheetPrimitive.Portal data-slot="sheet-portal" {...props} />
 }
 
+/** Chetdan chiqadigan panel — orqadagi qorong'i parda (shadcn/ui) */
 function SheetOverlay({ className, ...props }: SheetPrimitive.Backdrop.Props) {
   return (
     <SheetPrimitive.Backdrop
@@ -36,6 +41,7 @@ function SheetOverlay({ className, ...props }: SheetPrimitive.Backdrop.Props) {
   )
 }
 
+/** Chetdan chiqadigan panel — ichki qismi (shadcn/ui) */
 function SheetContent({
   className,
   children,
@@ -80,6 +86,7 @@ function SheetContent({
   )
 }
 
+/** Chetdan chiqadigan panel — sarlavha qismi (shadcn/ui) */
 function SheetHeader({ className, ...props }: React.ComponentProps<"div">) {
   return (
     <div
@@ -90,6 +97,7 @@ function SheetHeader({ className, ...props }: React.ComponentProps<"div">) {
   )
 }
 
+/** Chetdan chiqadigan panel — pastki qismi (tugmalar) (shadcn/ui) */
 function SheetFooter({ className, ...props }: React.ComponentProps<"div">) {
   return (
     <div
@@ -100,6 +108,7 @@ function SheetFooter({ className, ...props }: React.ComponentProps<"div">) {
   )
 }
 
+/** Chetdan chiqadigan panel — sarlavhasi (shadcn/ui) */
 function SheetTitle({ className, ...props }: SheetPrimitive.Title.Props) {
   return (
     <SheetPrimitive.Title
@@ -113,6 +122,7 @@ function SheetTitle({ className, ...props }: SheetPrimitive.Title.Props) {
   )
 }
 
+/** Chetdan chiqadigan panel — izoh matni (shadcn/ui) */
 function SheetDescription({
   className,
   ...props

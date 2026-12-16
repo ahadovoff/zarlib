@@ -7,6 +7,7 @@ import { Card, CardContent } from "@/components/ui/card"
 import { ADMIN_INSTAGRAM, ADMIN_TELEGRAM, InstagramBelgi, TelegramBelgi } from "@/components/ijtimoiy-belgilar"
 import { tOl } from "@/lib/til/server"
 
+/** Sahifa sarlavhasi va tavsifi (brauzer oynasi va qidiruv tizimlari uchun) */
 export async function generateMetadata(): Promise<Metadata> {
   const t = await tOl()
   return {
@@ -61,6 +62,7 @@ const MAQSADLAR = [
   },
 ]
 
+/** "Biz haqimizda" sahifasi: loyiha tarixi, maqsadlari va hamkorlik uchun Telegram/Instagram */
 export default async function HaqimizdaPage() {
   const t = await tOl()
   return (

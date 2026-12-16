@@ -15,6 +15,7 @@ export const metadata: Metadata = {
   robots: { index: false, follow: false },
 }
 
+/** Admin panel qobig'i: chap menyu va sahifa (faqat adminlar uchun) */
 export default function AdminLayout({ children }: { children: React.ReactNode }) {
   return (
     <div className="flex min-h-dvh flex-col">
@@ -49,11 +50,13 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
   )
 }
 
+/** Adminlikni serverda qayta tekshiradi: admin bo'lmasa — 404 */
 async function AdminGate({ children }: { children: React.ReactNode }) {
   await requireAdminPage()
   return children
 }
 
+/** Admin panel yuklanayotganda ko'rinadigan skelet */
 function AdminSkeleton() {
   return (
     <div className="flex flex-col gap-4">

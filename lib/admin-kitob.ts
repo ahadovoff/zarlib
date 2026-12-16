@@ -20,11 +20,13 @@ const MAYDONLAR = [
   "manbaNom", "manbaHavola", "manbaLitsenziya", "manbaIzoh", "izoh", "rang1", "rang2",
 ] as const
 
+/** Kitob matni fayli nomi: {id}.json */
 function matnNomi(id: string) {
   if (!ID_PATTERN.test(id)) throw new Error("noto'g'ri id")
   return `${id}.json`
 }
 
+/** Kitobning matn fayli mavjudmi */
 export async function matnBormi(id: string): Promise<boolean> {
   return ID_PATTERN.test(id) && bormi("kitoblar", matnNomi(id))
 }
@@ -39,6 +41,7 @@ async function aiKeshniOchir(id: string) {
   await bajar("DELETE FROM ai_kesh WHERE book_id = ?", [id])
 }
 
+/** Kitob o'zgarganda saytdagi keshni tozalaydi (yangi ma'lumot darhol ko'rinsin) */
 function keshniTozala(id: string) {
   revalidateTag(KITOBLAR_TAG, { expire: 0 })
   revalidateTag(matnTag(id), { expire: 0 })

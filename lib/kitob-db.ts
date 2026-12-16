@@ -25,6 +25,7 @@ type Row = {
   qoshilgan: string
 }
 
+/** Bazadagi JSON matnni obyektga aylantiradi (buzilgan bo'lsa — undefined) */
 function parseJson<T>(s: string | null): T | undefined {
   if (!s) return undefined
   try {
@@ -34,6 +35,7 @@ function parseJson<T>(s: string | null): T | undefined {
   }
 }
 
+/** Bazadagi kitob qatorini Book obyektiga aylantiradi */
 function rowToBook(r: Row): Book {
   const b: Book = {
     id: r.id,
@@ -62,6 +64,7 @@ function rowToBook(r: Row): Book {
   return b
 }
 
+/** Book obyektini bazaga yozish uchun qiymatlar ro'yxatiga aylantiradi */
 function bookToParams(b: Book) {
   return {
     id: b.id,
@@ -89,11 +92,13 @@ export async function readAllBooks(): Promise<Book[]> {
   return (await qatorlar<Row>("SELECT * FROM kitoblar ORDER BY tartib, rowid")).map(rowToBook)
 }
 
+/** Bitta kitobni bazadan o'qiydi */
 export async function readBook(id: string): Promise<Book | undefined> {
   const r = await qator<Row>("SELECT * FROM kitoblar WHERE id = ?", [id])
   return r ? rowToBook(r) : undefined
 }
 
+/** Shu id li kitob bazada bormi */
 export async function bookExists(id: string): Promise<boolean> {
   return Boolean(await qator("SELECT 1 AS bor FROM kitoblar WHERE id = ?", [id]))
 }

@@ -11,6 +11,7 @@ export function bugunBoshi(now = Date.now()) {
   return Math.floor((now + TOSHKENT) / KUN) * KUN - TOSHKENT
 }
 
+/** Admin bosh sahifasi uchun umumiy statistika (kitoblar, foydalanuvchilar, o'qishlar, sharhlar) */
 export async function boshqaruvStatistikasi() {
   const kitob = (await qator<{ jami: number; matn: number | null; mavjud: number | null }>(
     "SELECT COUNT(*) AS jami, SUM(holat = 'matn') AS matn, SUM(holat = 'mavjud') AS mavjud FROM kitoblar"
@@ -63,6 +64,7 @@ export type AdminFoydalanuvchi = {
   sharhlar: number
 }
 
+/** Admin uchun foydalanuvchilar ro'yxati: o'qigan kitoblari va sharhlari soni bilan */
 export async function foydalanuvchilar(): Promise<AdminFoydalanuvchi[]> {
   // Faqat kerakli ustunlar — password_hash va login_codes bu yerda yo'q
   return qatorlar<AdminFoydalanuvchi>(

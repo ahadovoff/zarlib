@@ -5,6 +5,7 @@ import { isSavedStatus, type SavedStatus } from "@/lib/library-shared"
 
 export type SavedRow = { book_id: string; status: SavedStatus; updated_at: number }
 
+/** Foydalanuvchi kutubxonasidagi kitoblar (eng oxirgi o'zgargani birinchi) */
 export async function getSavedList(userId: number): Promise<SavedRow[]> {
   const rows = await qatorlar<SavedRow>(
     "SELECT book_id, status, updated_at FROM saved_books WHERE user_id = ? ORDER BY updated_at DESC",
@@ -13,10 +14,12 @@ export async function getSavedList(userId: number): Promise<SavedRow[]> {
   return rows.filter((r) => isSavedStatus(r.status))
 }
 
+/** Kitob id → holat ko'rinishidagi ro'yxat (tez tekshirish uchun) */
 export async function getSavedMap(userId: number): Promise<Record<string, SavedStatus>> {
   return Object.fromEntries((await getSavedList(userId)).map((r) => [r.book_id, r.status]))
 }
 
+/** Kitob holatini saqlaydi (yo'q bo'lsa qo'shadi, bor bo'lsa yangilaydi) */
 export async function setSavedStatus(userId: number, bookId: string, status: SavedStatus) {
   await bajar(
     `INSERT INTO saved_books (user_id, book_id, status, updated_at) VALUES (?, ?, ?, ?)
@@ -25,6 +28,7 @@ export async function setSavedStatus(userId: number, bookId: string, status: Sav
   )
 }
 
+/** Kitobni kutubxonadan olib tashlaydi */
 export async function removeSaved(userId: number, bookId: string) {
   await bajar("DELETE FROM saved_books WHERE user_id = ? AND book_id = ?", [userId, bookId])
 }

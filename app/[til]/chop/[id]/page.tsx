@@ -10,6 +10,7 @@ import { tilOl, tOl } from "@/lib/til/server"
 
 import { ChopPanel } from "./chop-panel"
 
+/** Chop etish sahifasi sarlavhasi (qidiruv tizimlari indekslamaydi) */
 export async function generateMetadata(): Promise<Metadata> {
   return { title: (await tOl())("PDF sifatida saqlash"), robots: { index: false } }
 }
@@ -27,6 +28,7 @@ export default async function ChopPage({ params }: PageProps<"/[til]/chop/[id]">
   )
 }
 
+/** Kitobning butun matnini chop etish yoki PDF qilib saqlash uchun bitta sahifada chizadi */
 async function Chop({ params }: Pick<PageProps<"/[til]/chop/[id]">, "params">) {
   const { id } = await params
   const book = await getBook(id)

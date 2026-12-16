@@ -36,10 +36,12 @@ function sarlavhaQatorlari(nomi) {
   return { qatorlar: eng.q, olcham: r1(eng.olcham) }
 }
 
+/** Muqova tepasidagi janr yozuvi */
 function yorliqMatni(janr) {
   return janr.toUpperCase().replace(/'/g, "ʼ").replace(/I/g, "I")
 }
 
+/** Bitta kitob uchun to'liq muqova SVG sini yasaydi (fon, sahna, nom, muallif) */
 function muqova(kitob) {
   const sahna = sahnalar[kitob.id]
   if (!sahna) throw new Error(`Manzara yo'q: ${kitob.id}`)

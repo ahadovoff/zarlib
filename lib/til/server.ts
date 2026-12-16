@@ -7,11 +7,13 @@ import { til as tilParam } from "next/root-params"
 
 import { STANDART_TIL, tarjimon, tilmi, type T, type Til } from "@/lib/til"
 
+/** Joriy sahifaning tili (manzildagi [til] qismidan) */
 export async function tilOl(): Promise<Til> {
   const t = await tilParam()
   return tilmi(t) ? t : STANDART_TIL
 }
 
+/** Joriy tilga mos tarjima funksiyasi t("...") */
 export async function tOl(): Promise<T> {
   return tarjimon(await tilOl())
 }

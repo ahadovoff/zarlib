@@ -48,6 +48,7 @@ function setParams(updates: Record<string, string | null>) {
   window.history.replaceState(null, "", qs ? `?${qs}` : window.location.pathname)
 }
 
+/** Katalog: qidiruv maydoni, filtrlar (janr, muallif, holat, til), saralash va kitoblar to'ri; filtrlar manzilda (URL) saqlanadi */
 export function KatalogClient({ books, janrlar, mualliflar }: { books: BookSummary[]; janrlar: string[]; mualliflar: string[] }) {
   const searchParams = useSearchParams()
   const t = useT()
@@ -110,6 +111,7 @@ export function KatalogClient({ books, janrlar, mualliflar }: { books: BookSumma
 
   const filtrBor = Boolean(query || janr || muallif || holat || kitobTili)
 
+  /** Barcha filtrlarni va qidiruvni tozalaydi */
   function tozalash() {
     setQuery("")
     setParams({ q: null, janr: null, muallif: null, holat: null, tili: null })
@@ -214,6 +216,7 @@ export function KatalogClient({ books, janrlar, mualliflar }: { books: BookSumma
   )
 }
 
+/** Bitta filtr ochiladigan ro'yxati (sarlavha bilan) */
 function FilterSelect({
   label,
   items,

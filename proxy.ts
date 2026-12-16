@@ -8,8 +8,10 @@ const NOT_FOUND_PATH = "/_topilmadi"
 const SESSION_COOKIE = "kutubxona_session"
 
 /** Kirmagan foydalanuvchi ham ocha oladigan manzillar (qolgan hammasi — faqat kirganlar uchun) */
-const OCHIQ_SAHIFALAR = ["/kirish", "/royxatdan-otish", "/parolni-tiklash"]
+const OCHIQ_SAHIFALAR = ["/kirish", "/royxatdan-otish", "/parolni-tiklash", "/api-hujjat"]
 const OCHIQ_API = "/api/auth/"
+/** Ochiq API: boshqa sayt va dasturlar kirishsiz chaqiradi (faqat ochiq ma'lumot) */
+const OCHIQ_API_V1 = "/api/v1"
 
 /** Tanlangan til (cookie), bo'lmasa standart — o'zbek lotin */
 const tilOl = (request: NextRequest): Til => {
@@ -17,8 +19,7 @@ const tilOl = (request: NextRequest): Til => {
   return tilmi(v) ? v : STANDART_TIL
 }
 
-const notFound = (request: NextRequest) =>
-  NextResponse.rewrite(new URL(`/${tilOl(request)}${NOT_FOUND_PATH}`, request.url))
+const notFound = (request: NextRequest) => NextResponse.rewrite(new URL(`/${tilOl(request)}${NOT_FOUND_PATH}`, request.url))
 
 /**
  * Sahifa so'rovini tanlangan tildagi sahifaga ichkaridan yo'naltiradi: /katalog → /ru/katalog.
@@ -32,7 +33,10 @@ function sahifa(request: NextRequest) {
 }
 
 const ochiqmi = (pathname: string) =>
-  pathname.startsWith(OCHIQ_API) || OCHIQ_SAHIFALAR.some((p) => pathname === p || pathname.startsWith(`${p}/`))
+  pathname.startsWith(OCHIQ_API) ||
+  pathname === OCHIQ_API_V1 ||
+  pathname.startsWith(`${OCHIQ_API_V1}/`) ||
+  OCHIQ_SAHIFALAR.some((p) => pathname === p || pathname.startsWith(`${p}/`))
 
 /** Kirmagan foydalanuvchi: sahifa bo'lsa — /kirish ga, API yoki server action bo'lsa — 401 */
 function kirishgaYubor(request: NextRequest) {

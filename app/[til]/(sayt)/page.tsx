@@ -12,6 +12,7 @@ import { SizUchun } from "@/components/siz-uchun"
 import { getAllBooks, getJanrlar, getJanrSonlari, getStatistika, tavsiyaEtamiz, toSummary, yangiQoshilganlar } from "@/lib/kitoblar-til"
 import { tOl } from "@/lib/til/server"
 
+/** Bosh sahifa: qidiruv, kun kitobi, janrlar, shaxsiy tavsiyalar, yangi va jahon adabiyoti javonlari */
 export default async function HomePage() {
   const [all, yangiR, tavsiyaR, janrlar, janrSonlari, statistika] = await Promise.all([
     getAllBooks(),

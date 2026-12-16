@@ -38,10 +38,12 @@ export function SiteHeader() {
   )
 }
 
+/** Sayt menyusi (joriy manzilni o'zi aniqlaydi) */
 function SiteHeaderActive() {
   return <SiteHeaderView pathname={usePathname()} />
 }
 
+/** Sayt menyusi: logotip, sahifalar, til, mavzu, foydalanuvchi menyusi va telefon uchun yon panel */
 function SiteHeaderView({ pathname }: { pathname: string | null }) {
   const t = useT()
   return (

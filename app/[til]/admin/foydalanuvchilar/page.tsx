@@ -23,6 +23,7 @@ const sanaVaqt = new Intl.DateTimeFormat("uz-UZ", {
   minute: "2-digit",
 })
 
+/** Admin: foydalanuvchilar ro'yxati (email, o'qigan kitoblari, sharhlari, bloklash) */
 export default async function FoydalanuvchilarPage({ searchParams }: PageProps<"/[til]/admin/foydalanuvchilar">) {
   const admin = await requireAdminPage()
   const sp = await searchParams

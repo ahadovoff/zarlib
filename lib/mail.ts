@@ -35,6 +35,7 @@ type Mail = { to: string; subject: string; text: string; html: string; kind: str
 
 type Provayder = "gmail" | "resend"
 
+/** Email yuborish xizmati: Gmail yoki Resend (sozlamalarga qarab) */
 function provayder(): Provayder | null {
   if (process.env.MAIL_PROVIDER?.trim().toLowerCase() === "gmail") {
     return process.env.GMAIL_USER?.trim() && process.env.GMAIL_APP_PASSWORD?.trim() ? "gmail" : null
@@ -44,6 +45,7 @@ function provayder(): Provayder | null {
 
 const store = globalThis as unknown as { zarlibGmail?: Transporter }
 
+/** Gmail orqali yuboruvchi (bir marta yaratiladi) */
 function gmail(): Transporter {
   store.zarlibGmail ??= nodemailer.createTransport({
     host: "smtp.gmail.com",
@@ -58,6 +60,7 @@ function gmail(): Transporter {
   return store.zarlibGmail
 }
 
+/** Xatni tanlangan xizmat orqali yuboradi */
 async function send(mail: Mail) {
   const p = provayder()
   if (!p) {

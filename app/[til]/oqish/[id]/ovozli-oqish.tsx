@@ -48,6 +48,7 @@ const ERKAK =
   /\bmale|david|mark\b|george|pavel|dmitry|sardor|\bguy\b|ryan|thomas|daniel|\balex\b|fred|yuri|maxim|james|brian|matthew|justin|joey|ahmet|emre|eric|christopher|roger|steffan|andrew|brandon|davis|jason|tony|william|liam|ethan|noah|oliver|elliot|alfie|nikolai|artem|rishi|aaron|arthur|oleg/i
 
 export type Jins = "ayol" | "erkak" | null
+/** Ovoz nomidan jinsini aniqlaydi (ayol yoki erkak) — ro'yxatda ayol ovozlari birinchi turadi */
 export function jins(v: SpeechSynthesisVoice): Jins {
   if (AYOL.test(v.name)) return "ayol"
   if (ERKAK.test(v.name)) return "erkak"
@@ -215,6 +216,7 @@ export function OvozliOqish({ bookId, matnTili = "uz" }: { bookId: string; matnT
     return () => clearTimeout(tm)
   }, [bob])
 
+  /** Ovozli o'qishni ko'rinib turgan xatboshidan boshlaydi */
   function boshlash() {
     const synth = window.speechSynthesis
     if (holat === "pauza") {
@@ -233,6 +235,7 @@ export function OvozliOqish({ bookId, matnTili = "uz" }: { bookId: string; matnT
     ijroEt(Math.max(0, boshi))
   }
 
+  /** Tanlangan ovozni eslab qoladi va namunani eshittiradi (o'qiyotgan bo'lsa — yangi ovozda davom etadi) */
   function ovozniTanla(v: SpeechSynthesisVoice) {
     localStorage.setItem(tanlovKaliti(matnTili), v.voiceURI)
     setTanlangan(v.voiceURI)
@@ -256,6 +259,7 @@ export function OvozliOqish({ bookId, matnTili = "uz" }: { bookId: string; matnT
     }
   }
 
+  /** O'qish tezligini navbatdagi qiymatga almashtiradi (0.75× … 2×) */
   function tezlikniAlmashtir() {
     const keyingi = TEZLIKLAR[(TEZLIKLAR.indexOf(tezlik) + 1) % TEZLIKLAR.length]
     setTezlik(keyingi)

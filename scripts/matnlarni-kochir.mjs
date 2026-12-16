@@ -29,6 +29,7 @@ function cleanX(x) {
     .replace(/\r\n?/g, "\n")
 }
 
+/** Eski saytning JS kitob faylidan matnni ajratib oladi */
 function fromJs(file) {
   const src = fs.readFileSync(file, "utf8").replace(/^﻿/, "")
   const start = src.indexOf("ZARLIB_MATN(")

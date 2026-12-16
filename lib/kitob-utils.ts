@@ -8,6 +8,7 @@ export type { Book }
 /** Kartochkada kerak bo'ladigan maydonlar (mijozga ortiqcha ma'lumot yubormaslik uchun) */
 export type BookSummary = Pick<Book, "id" | "nomi" | "muallif" | "janr" | "yil" | "holat" | "muqova" | "rang" | "qisqa" | "matnTili">
 
+/** Kitobning kartochka uchun kerakli qisqa ko'rinishi (brauzerga kamroq ma'lumot yuboriladi) */
 export function toSummary(b: Book): BookSummary {
   return {
     id: b.id,
@@ -65,6 +66,7 @@ const LOTIN = [
 const KIRILL = "абвгдеёжзийклмнопрстуфхцчшщъыьэюяўқғҳ".split("")
 const RANG = new Map<string, number>([...LOTIN.map((h, i) => [h, 100 + i] as const), ...KIRILL.map((h, i) => [h, 200 + i] as const)])
 
+/** So'zni o'zbek alifbosi tartibidagi raqamlarga aylantiradi (o', g', sh, ch harflari bilan) */
 function harflar(s: string): number[] {
   const t = s.toLocaleLowerCase("uz").replace(/[ʻʼ‘’`´]/g, "'")
   const out: number[] = []
@@ -89,6 +91,7 @@ function harflar(s: string): number[] {
   return out
 }
 
+/** Ikki so'zni o'zbek alifbosi tartibida solishtiradi (saralash uchun) */
 export function compareUz(a: string, b: string): number {
   const x = harflar(a)
   const y = harflar(b)
@@ -120,6 +123,7 @@ export function yilKaliti(yil: Book["yil"]): number {
   return 0
 }
 
+/** Rim raqamini songa aylantiradi: XV → 15 */
 function romanToInt(s: string): number {
   const v: Record<string, number> = { I: 1, V: 5, X: 10, L: 50, C: 100 }
   let total = 0

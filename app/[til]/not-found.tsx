@@ -10,10 +10,12 @@ import { buttonVariants } from "@/components/ui/button"
 import { loadSessionInfo } from "@/lib/session"
 import { tOl } from "@/lib/til/server"
 
+/** "Sahifa topilmadi" sarlavhasi */
 export async function generateMetadata(): Promise<Metadata> {
   return { title: (await tOl())("Sahifa topilmadi") }
 }
 
+/** 404 sahifasi: sahifa topilmaganda bosh sahifa va katalogga havolalar */
 export default async function NotFound() {
   const t = await tOl()
   return (

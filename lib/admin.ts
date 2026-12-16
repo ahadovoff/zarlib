@@ -7,6 +7,7 @@ import { isAdminEmail } from "@/lib/admin-emails"
 import { isSameOrigin, type User } from "@/lib/auth"
 import { getCurrentUser } from "@/lib/session"
 
+/** Joriy foydalanuvchi admin bo'lsa — uni qaytaradi, aks holda null */
 export async function getAdminUser(): Promise<User | null> {
   const user = await getCurrentUser()
   return user && isAdminEmail(user.email) ? user : null

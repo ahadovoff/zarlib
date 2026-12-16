@@ -31,6 +31,7 @@ export function decodeUtf8(bytes: ArrayBuffer | Uint8Array): string | null {
   }
 }
 
+/** Admin yuklagan TXT faylni boblar va xatboshilarga ajratadi */
 export function parseTxt(raw: string, standartSarlavha: string): TxtNatija {
   const lines = raw.replace(/^﻿/, "").replace(/\r\n?/g, "\n").split("\n")
   const boblar: Bob[] = []

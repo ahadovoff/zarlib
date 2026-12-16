@@ -118,12 +118,14 @@ export function Tushuntir({ bookId, bob }: { bookId: string; bob: number }) {
 
   useEffect(() => () => clearTimeout(xabarTimer.current), [])
 
+  /** Ekran pastida qisqa xabar ko'rsatadi (masalan, "Iqtibos saqlandi") */
   function korsat(x: { matn: string; ok: boolean; kirish?: boolean }) {
     clearTimeout(xabarTimer.current)
     setXabar(x)
     xabarTimer.current = setTimeout(() => setXabar(null), x.kirish ? 5000 : 2500)
   }
 
+  /** Belgilangan parchani iqtibos sifatida saqlaydi */
   async function iqtibosSaqla() {
     if (!tanlov) return
     const { text, blok } = tanlov
@@ -136,6 +138,7 @@ export function Tushuntir({ bookId, bob }: { bookId: string; bob: number }) {
     else korsat({ matn: r.kirish ? t("Iqtibos saqlash uchun kiring.") : t(r.error), ok: false, kirish: r.kirish })
   }
 
+  /** Belgilangan parchani AI ga yuborib, izohini panelda ko'rsatadi */
   async function tushuntir() {
     if (!tanlov) return
     const text = tanlov.text

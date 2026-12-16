@@ -78,6 +78,7 @@ function guruhla(qatorlar: string[]): Guruh[] {
   return out
 }
 
+/** AI javobining bitta qatori: **qalin** matn va [[kitob]] belgilarini chizadi */
 function Qator({ text, kitoblar }: { text: string; kitoblar?: Map<string, BookSummary> }) {
   // AI lotin yozuvida javob beradi — kirill tanlangan bo'lsa shu yerda o'giriladi ([[id]] belgilariga tegilmaydi)
   const til = useTil()

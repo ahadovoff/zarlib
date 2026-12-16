@@ -27,6 +27,7 @@ type Varaq = {
 type Chang = { x: number; y: number; z: number; s: number; vx: number; vy: number; tw: number; tws: number }
 type Nur = { a: number; wid: number; ph: number }
 
+/** Bir xil boshlang'ich son bilan har safar bir xil "tasodifiy" sonlar beradi */
 function urug(seed: number) {
   let a = seed * 9301 + 49297
   return () => {
@@ -57,6 +58,7 @@ const GLOW: [number, number] = [0.25, 0.45]
 /** Fon rasmi: bulutlar ustidagi kutubxona (public/fon). null bo'lsa — rasmsiz, chizilgan osmon */
 const RASM: string | null = "/fon/fon-1.webp"
 
+/** Saytning jonli foni: rasm ustida uchayotgan oltin varaqlar, chang va nur (canvas) */
 export function OltinFon() {
   const ref = useRef<HTMLCanvasElement>(null)
   const rasm = RASM

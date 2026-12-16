@@ -66,6 +66,7 @@ export function soroqniTayyorla(q: string): string {
 type Tayyor = { n: string; joy: number[] }
 const kesh = new WeakMap<object, Tayyor>()
 
+/** Matnni qidiruvga tayyorlaydi (kichik harf, tutuq belgilarisiz) va natijani eslab qoladi */
 function tayyorla(kalit: object, s: string): Tayyor {
   const bor = kesh.get(kalit)
   if (bor) return bor
@@ -86,6 +87,7 @@ function tayyorla(kalit: object, s: string): Tayyor {
   return natija
 }
 
+/** Topilgan so'z atrofidan qisqa parcha kesib oladi (natijada ko'rsatish uchun) */
 function parcha(asl: string, bosh: number, oxir: number): Omit<Parcha, "bob" | "bobNomi"> {
   const ATROF = 90
   let a = Math.max(0, bosh - ATROF)

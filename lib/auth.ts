@@ -44,20 +44,25 @@ export async function isLoginLocked(email: string): Promise<boolean> {
   return Boolean(r && r.count >= LOGIN_MAX_FAILS)
 }
 
+/** Noto'g'ri parol urinishini sanaydi (ko'p bo'lsa vaqtincha bloklanadi) */
 export async function recordLoginFail(email: string) {
   await sana(loginKey(email), LOGIN_WINDOW_MS)
 }
 
+/** Muvaffaqiyatli kirishdan keyin urinishlar hisobini tozalaydi */
 export async function clearLoginFails(email: string) {
   await tozala(loginKey(email))
 }
 
+/** Matnning SHA-256 xeshi (tokenlar bazada shu ko'rinishda saqlanadi) */
 export const sha256 = (value: string) => createHash("sha256").update(value).digest("hex")
+/** Tasodifiy xavfsiz token (sessiya cookie'si uchun) */
 export const newToken = () => randomBytes(32).toString("base64url")
 
 /** Parolni bcrypt bilan xeshlaydi (ro'yxatdan o'tish va parolni tiklash uchun bir xil) */
 export const hashPassword = (password: string) => hash(password, BCRYPT_ROUNDS)
 
+/** Sessiya cookie'si sozlamalari: httpOnly (JavaScript o'qiy olmaydi), secure, muddat */
 export function cookieOptions(maxAgeMs: number) {
   return {
     httpOnly: true, // JavaScript cookie'ni o'qiy olmaydi
@@ -70,6 +75,7 @@ export function cookieOptions(maxAgeMs: number) {
 
 /* ---------- Foydalanuvchilar ---------- */
 
+/** Yangi foydalanuvchi yaratadi: parol bcrypt bilan xeshlanadi; email band bo'lsa — null */
 export async function createUser(name: string, email: string, password: string): Promise<User | null> {
   const passwordHash = await hashPassword(password)
   if (await qator("SELECT 1 AS bor FROM users WHERE email = ?", [email])) return null
@@ -86,6 +92,7 @@ export async function createUser(name: string, email: string, password: string):
 // Mavjud bo'lmagan pochta uchun ham bcrypt ishlaydi: javob vaqtidan pochta bazada bor-yo'qligini bilib bo'lmasin.
 let dummyHash: Promise<string> | undefined
 
+/** Email va parolni tekshiradi: to'g'ri bo'lsa — foydalanuvchi, aks holda null */
 export async function checkPassword(email: string, password: string): Promise<User | null> {
   const row = await qator<User & { password_hash: string }>("SELECT id, name, email, password_hash FROM users WHERE email = ?", [email])
   if (!row) {
@@ -119,6 +126,7 @@ export async function issueLoginCode(userId: number) {
 
 type CodeRow = { id: string; user_id: number; code_hash: string; expires_at: number; attempts: number; sent_at: number }
 
+/** Tasdiqlash kodi yozuvini vaqtinchalik token bo'yicha topadi */
 function findCode(pendingToken: string) {
   return qator<CodeRow>("SELECT * FROM login_codes WHERE id = ?", [sha256(pendingToken)])
 }
@@ -173,6 +181,7 @@ export async function reissueLoginCode(
 
 /* ---------- Sessiyalar ---------- */
 
+/** Yangi sessiya ochadi: tokenni qaytaradi, bazaga esa uning xeshini yozadi */
 export async function createSession(userId: number) {
   const token = newToken()
   const now = Date.now()
@@ -182,6 +191,7 @@ export async function createSession(userId: number) {
   return token
 }
 
+/** Cookie'dagi token bo'yicha foydalanuvchini topadi (muddati o'tgan yoki bloklangan bo'lsa — null) */
 export async function getSessionUser(token: string | undefined): Promise<User | null> {
   if (!token) return null
   const row = await qator<User>(
@@ -205,6 +215,7 @@ export async function setBlocked(userId: number, blocked: boolean) {
   }
 }
 
+/** Sessiyani o'chiradi (saytdan chiqish) */
 export async function deleteSession(token: string | undefined) {
   if (token) await bajar("DELETE FROM sessions WHERE token_hash = ?", [sha256(token)])
 }

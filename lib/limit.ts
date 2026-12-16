@@ -4,6 +4,7 @@ import { bajar, qator } from "@/lib/db"
 
 type Yozuv = { count: number; since: number; last: number }
 
+/** Cheklov yozuvini o'qiydi (oyna muddati o'tgan bo'lsa — null) */
 export async function oqi(key: string, oynaMs: number): Promise<Yozuv | null> {
   const r = await qator<Yozuv>("SELECT count, since, last FROM rate_limits WHERE key = ?", [key])
   if (!r || Date.now() - r.since > oynaMs) return null
@@ -23,6 +24,7 @@ export async function sana(key: string, oynaMs: number) {
   )
 }
 
+/** Cheklov hisobini tozalaydi */
 export async function tozala(key: string) {
   await bajar("DELETE FROM rate_limits WHERE key = ?", [key])
 }

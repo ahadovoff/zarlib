@@ -540,4 +540,5 @@ export const RU: Record<string, string> = {
   "Belgilar soni chegarasiga yetdi. Eskilarini o'chirib, qayta urinib ko'ring.": "Достигнут лимит закладок. Удалите старые и попробуйте снова.",
   "Iqtibos 1000 belgidan oshmasin — qisqaroq parcha tanlang.": "Цитата не должна превышать 1000 символов — выберите фрагмент короче.",
   "Saqlab bo'lmadi.": "Не удалось сохранить.",
+  "Ochiq API (dasturchilar uchun)": "Открытый API (для разработчиков)",
 }

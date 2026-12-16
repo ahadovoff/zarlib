@@ -4,6 +4,7 @@ import { Tabs as TabsPrimitive } from "@base-ui/react/tabs"
 import { cva, type VariantProps } from "class-variance-authority"
 import { cn } from "cn"
 
+/** Tablar (bo'limlarni almashtirish) — asosiy komponent (shadcn/ui) */
 function Tabs({
   className,
   orientation = "horizontal",
@@ -37,6 +38,7 @@ const tabsListVariants = cva(
   }
 )
 
+/** Tablar (bo'limlarni almashtirish) — tablar ro'yxati (shadcn/ui) */
 function TabsList({
   className,
   variant = "default",
@@ -52,6 +54,7 @@ function TabsList({
   )
 }
 
+/** Tablar (bo'limlarni almashtirish) — ochuvchi tugma (shadcn/ui) */
 function TabsTrigger({ className, ...props }: TabsPrimitive.Tab.Props) {
   return (
     <TabsPrimitive.Tab
@@ -68,6 +71,7 @@ function TabsTrigger({ className, ...props }: TabsPrimitive.Tab.Props) {
   )
 }
 
+/** Tablar (bo'limlarni almashtirish) — ichki qismi (shadcn/ui) */
 function TabsContent({ className, ...props }: TabsPrimitive.Panel.Props) {
   return (
     <TabsPrimitive.Panel

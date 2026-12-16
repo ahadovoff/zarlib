@@ -14,6 +14,7 @@ export type Args = InArgs
 
 const store = globalThis as unknown as { zarlibDb?: Client; zarlibDbTayyor?: Promise<Client> }
 
+/** Baza manzili: Turso (internetda) yoki mahalliy fayl (kompyuterda sinash uchun) */
 export function bazaManzili(): { url: string; authToken?: string; mahalliy: boolean } {
   const url = process.env.TURSO_DATABASE_URL?.trim()
   if (url) return { url, authToken: process.env.TURSO_AUTH_TOKEN?.trim() || undefined, mahalliy: url.startsWith("file:") }
@@ -54,6 +55,7 @@ async function jahonKitoblariniQosh(c: Client) {
   await c.batch(stmts, "write")
 }
 
+/** Bazaga ulanadi va birinchi marta jadvallarni yaratadi, jahon kitoblarini qo'shadi */
 async function ochish(): Promise<Client> {
   const { url, authToken, mahalliy } = bazaManzili()
   if (mahalliy) mkdirSync(path.join(process.cwd(), "data"), { recursive: true })
@@ -88,18 +90,22 @@ function obyektlar<T>(rs: ResultSet): T[] {
   return rs.rows.map((r) => Object.fromEntries(rs.columns.map((c, i) => [c, r[i]])) as T)
 }
 
+/** SQL so'rovni bajaradi (oddiy ulanishda yoki tranzaksiya ichida) */
 async function ijro(e: Ijrochi, sql: string, args?: Args) {
   return e.execute(args === undefined ? sql : { sql, args })
 }
 
+/** SELECT: barcha qatorlar ro'yxati */
 export async function qatorlar<T>(sql: string, args?: Args, e?: Ijrochi): Promise<T[]> {
   return obyektlar<T>(await ijro(e ?? (await getDb()), sql, args))
 }
 
+/** SELECT: bitta qator (yo'q bo'lsa undefined) */
 export async function qator<T>(sql: string, args?: Args, e?: Ijrochi): Promise<T | undefined> {
   return (await qatorlar<T>(sql, args, e))[0]
 }
 
+/** INSERT / UPDATE / DELETE: o'zgargan qatorlar soni va yangi yozuv id si */
 export async function bajar(sql: string, args?: Args, e?: Ijrochi): Promise<{ changes: number; lastId: number }> {
   const rs = await ijro(e ?? (await getDb()), sql, args)
   return { changes: rs.rowsAffected, lastId: rs.lastInsertRowid === undefined ? 0 : Number(rs.lastInsertRowid) }

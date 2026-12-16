@@ -13,6 +13,7 @@ const CRC_JADVAL = (() => {
   return t
 })()
 
+/** Fayl tekshiruv summasi (CRC-32) — ZIP/EPUB fayl formati talab qiladi */
 function crc32(b: Uint8Array): number {
   let c = 0xffffffff
   for (let i = 0; i < b.length; i++) c = CRC_JADVAL[(c ^ b[i]) & 0xff] ^ (c >>> 8)

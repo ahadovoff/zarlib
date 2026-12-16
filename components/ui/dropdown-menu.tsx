@@ -5,18 +5,22 @@ import { Menu as MenuPrimitive } from "@base-ui/react/menu"
 import { cn } from "cn"
 import { ChevronRightIcon, CheckIcon } from "lucide-react"
 
+/** Ochiladigan menyu — asosiy komponent (shadcn/ui) */
 function DropdownMenu({ ...props }: MenuPrimitive.Root.Props) {
   return <MenuPrimitive.Root data-slot="dropdown-menu" {...props} />
 }
 
+/** Ochiladigan menyu — sahifa ustiga chiqaruvchi qatlam (shadcn/ui) */
 function DropdownMenuPortal({ ...props }: MenuPrimitive.Portal.Props) {
   return <MenuPrimitive.Portal data-slot="dropdown-menu-portal" {...props} />
 }
 
+/** Ochiladigan menyu — ochuvchi tugma (shadcn/ui) */
 function DropdownMenuTrigger({ ...props }: MenuPrimitive.Trigger.Props) {
   return <MenuPrimitive.Trigger data-slot="dropdown-menu-trigger" {...props} />
 }
 
+/** Ochiladigan menyu — ichki qismi (shadcn/ui) */
 function DropdownMenuContent({
   align = "start",
   alignOffset = 0,
@@ -48,10 +52,12 @@ function DropdownMenuContent({
   )
 }
 
+/** Ochiladigan menyu — elementlar guruhi (shadcn/ui) */
 function DropdownMenuGroup({ ...props }: MenuPrimitive.Group.Props) {
   return <MenuPrimitive.Group data-slot="dropdown-menu-group" {...props} />
 }
 
+/** Ochiladigan menyu — guruh nomi (shadcn/ui) */
 function DropdownMenuLabel({
   className,
   inset,
@@ -72,6 +78,7 @@ function DropdownMenuLabel({
   )
 }
 
+/** Ochiladigan menyu — bitta bandi (shadcn/ui) */
 function DropdownMenuItem({
   className,
   inset,
@@ -95,10 +102,12 @@ function DropdownMenuItem({
   )
 }
 
+/** Ochiladigan menyu — ichki menyu (shadcn/ui) */
 function DropdownMenuSub({ ...props }: MenuPrimitive.SubmenuRoot.Props) {
   return <MenuPrimitive.SubmenuRoot data-slot="dropdown-menu-sub" {...props} />
 }
 
+/** Ochiladigan menyu — ichki menyuni ochuvchi band (shadcn/ui) */
 function DropdownMenuSubTrigger({
   className,
   inset,
@@ -123,6 +132,7 @@ function DropdownMenuSubTrigger({
   )
 }
 
+/** Ochiladigan menyu — ichki menyu ro'yxati (shadcn/ui) */
 function DropdownMenuSubContent({
   align = "start",
   alignOffset = -3,
@@ -144,6 +154,7 @@ function DropdownMenuSubContent({
   )
 }
 
+/** Ochiladigan menyu — belgilanadigan band (shadcn/ui) */
 function DropdownMenuCheckboxItem({
   className,
   children,
@@ -178,6 +189,7 @@ function DropdownMenuCheckboxItem({
   )
 }
 
+/** Ochiladigan menyu — bittasi tanlanadigan guruh (shadcn/ui) */
 function DropdownMenuRadioGroup({ ...props }: MenuPrimitive.RadioGroup.Props) {
   return (
     <MenuPrimitive.RadioGroup
@@ -187,6 +199,7 @@ function DropdownMenuRadioGroup({ ...props }: MenuPrimitive.RadioGroup.Props) {
   )
 }
 
+/** Ochiladigan menyu — bittasi tanlanadigan band (shadcn/ui) */
 function DropdownMenuRadioItem({
   className,
   children,
@@ -219,6 +232,7 @@ function DropdownMenuRadioItem({
   )
 }
 
+/** Ochiladigan menyu — ajratuvchi chiziq (shadcn/ui) */
 function DropdownMenuSeparator({
   className,
   ...props
@@ -232,6 +246,7 @@ function DropdownMenuSeparator({
   )
 }
 
+/** Ochiladigan menyu — klaviatura yorlig'i (shadcn/ui) */
 function DropdownMenuShortcut({
   className,
   ...props

@@ -9,6 +9,7 @@ const JAMI_MAX = 3000
 type Row = { id: number; book_id: string; tur: BelgiTur; bob: number; blok: number; matn: string; created_at: number }
 const toBelgi = (r: Row): Belgi => ({ id: r.id, bookId: r.book_id, tur: r.tur, bob: r.bob, blok: r.blok, matn: r.matn, t: r.created_at })
 
+/** Foydalanuvchining shu kitobdagi xatcho'p va iqtiboslari (bob va xatboshi tartibida) */
 export async function kitobBelgilari(userId: number, bookId: string): Promise<Belgi[]> {
   const rows = await qatorlar<Row>(
     "SELECT id, book_id, tur, bob, blok, matn, created_at FROM belgilar WHERE user_id = ? AND book_id = ? ORDER BY bob, blok, created_at",
@@ -17,6 +18,7 @@ export async function kitobBelgilari(userId: number, bookId: string): Promise<Be
   return rows.map(toBelgi)
 }
 
+/** Foydalanuvchining barcha belgilari (eng yangisi birinchi) */
 export async function barchaBelgilar(userId: number, limit = 300): Promise<Belgi[]> {
   const rows = await qatorlar<Row>(
     "SELECT id, book_id, tur, bob, blok, matn, created_at FROM belgilar WHERE user_id = ? ORDER BY created_at DESC LIMIT ?",

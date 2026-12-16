@@ -18,6 +18,7 @@ const gfMul = (x, y) => {
   return z & 0xff
 }
 
+/** Reed-Solomon xatoni tuzatish kodi uchun bo'luvchi ko'phad */
 function rsBoluvchi(daraja) {
   const r = new Array(daraja).fill(0)
   r[daraja - 1] = 1
@@ -32,6 +33,7 @@ function rsBoluvchi(daraja) {
   return r
 }
 
+/** Ma'lumot uchun Reed-Solomon tuzatish baytlarini hisoblaydi */
 function rsQoldiq(data, bol) {
   const r = new Array(bol.length).fill(0)
   for (const b of data) {
@@ -42,6 +44,7 @@ function rsQoldiq(data, bol) {
   return r
 }
 
+/** Matndan QR kod matritsasini yasaydi (qora/oq kataklar) */
 export function qrMatritsa(matn) {
   const bayt = [...Buffer.from(matn, "utf8")]
   const ver = Object.keys(JADVAL)
@@ -181,6 +184,7 @@ export function qrMatritsa(matn) {
   return m
 }
 
+/** QR kodni SVG rasmga aylantiradi */
 export function qrSvg(matn, rang = "#0f1a2e") {
   const m = qrMatritsa(matn)
   const chet = 4

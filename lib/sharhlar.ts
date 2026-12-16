@@ -40,6 +40,7 @@ function ismQisqa(name: string): string {
   return name.trim().split(/\s+/)[0]?.slice(0, 40) || "Kitobxon"
 }
 
+/** Kitobning o'rtacha bahosi, baholar soni va taqsimoti */
 export async function getSharhStat(bookId: string): Promise<SharhStat> {
   const rows = await qatorlar<{ baho: number; n: number }>(
     "SELECT s.baho, COUNT(*) AS n FROM sharhlar s JOIN users u ON u.id = s.user_id WHERE s.book_id = ? AND u.blocked_at IS NULL GROUP BY s.baho",
@@ -52,6 +53,7 @@ export async function getSharhStat(bookId: string): Promise<SharhStat> {
   return { ortacha: Math.round(ortacha * 10) / 10, soni, taqsimot }
 }
 
+/** Foydalanuvchining shu kitobga yozgan bahosi va sharhi */
 export async function getMeningSharhim(userId: number, bookId: string): Promise<{ baho: number; matn: string | null } | null> {
   const r = await qator<{ baho: number; matn: string | null }>("SELECT baho, matn FROM sharhlar WHERE user_id = ? AND book_id = ?", [
     userId,
@@ -60,6 +62,7 @@ export async function getMeningSharhim(userId: number, bookId: string): Promise<
   return r ? { baho: Number(r.baho), matn: r.matn ? String(r.matn) : null } : null
 }
 
+/** Baho va sharhni saqlaydi (bor bo'lsa yangilaydi) */
 export async function sharhYoz(userId: number, bookId: string, baho: number, matn: string | null) {
   const now = Date.now()
   await bajar(
@@ -69,6 +72,7 @@ export async function sharhYoz(userId: number, bookId: string, baho: number, mat
   )
 }
 
+/** Foydalanuvchining shu kitobdagi sharhini o'chiradi */
 export async function sharhOchir(userId: number, bookId: string) {
   await bajar("DELETE FROM sharhlar WHERE user_id = ? AND book_id = ?", [userId, bookId])
 }

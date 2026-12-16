@@ -26,6 +26,7 @@ const FAYL_RE = /^([a-z0-9]+(?:-[a-z0-9]+)*)-([0-9a-f]{16})\.(jpg|png|webp|svg)$
 /** Fayl nomi bizning formatdami ("../" kabi belgilar bilan boshqa joyga chiqib bo'lmaydi) */
 export const muqovaNomiTogri = (fayl: string) => FAYL_RE.test(fayl)
 
+/** Fayl kengaytmasidan muqova turini aniqlaydi (svg, png, jpg, webp) */
 export function muqovaTuriFayldan(fayl: string): MuqovaTuri | null {
   const m = fayl.match(FAYL_RE)
   return m ? (m[3] as MuqovaTuri) : null
@@ -96,6 +97,7 @@ export async function muqovaniOchir(url: string | undefined) {
   if (muqovaNomiTogri(fayl)) await ochir("muqovalar", fayl).catch(() => {})
 }
 
+/** Yuklangan muqova faylini o'qiydi */
 export async function muqovaniOqi(fayl: string): Promise<{ bytes: Buffer; tur: MuqovaTuri } | null> {
   const tur = muqovaTuriFayldan(fayl)
   if (!tur) return null

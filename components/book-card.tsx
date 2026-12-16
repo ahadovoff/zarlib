@@ -9,6 +9,7 @@ import { Badge } from "@/components/ui/badge"
 import { type BookSummary, yilMatni } from "@/lib/kitob-utils"
 import { cn } from "@/lib/utils"
 
+/** Kitob kartochkasi: muqova, nomi, muallif, janr, yil, til belgisi va o'qish foizi */
 export function BookCard({
   book,
   className,

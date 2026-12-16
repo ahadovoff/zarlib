@@ -10,6 +10,7 @@ import { aiStatistika } from "@/lib/ai"
 
 export const metadata = { title: "Boshqaruv" }
 
+/** Admin bosh sahifasi: kitoblar, foydalanuvchilar, o'qishlar va AI ishlatilishi statistikasi */
 export default async function AdminDashboard() {
   const admin = await requireAdminPage()
   const [s, ai] = await Promise.all([boshqaruvStatistikasi(), aiStatistika()])
@@ -74,6 +75,7 @@ export default async function AdminDashboard() {
   )
 }
 
+/** Bitta statistika kartochkasi (belgi, nomi, soni va izoh) */
 function Stat({ icon, label, value, hint }: { icon: React.ReactNode; label: string; value: number; hint?: string }) {
   return (
     <div className="flex flex-col gap-1 rounded-xl border bg-card p-4">

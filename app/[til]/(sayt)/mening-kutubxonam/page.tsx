@@ -20,10 +20,12 @@ import { MeningBelgilarim } from "./belgilarim"
 import { LibraryTabs } from "./library-tabs"
 import { MaqsadKarta } from "./maqsad-karta"
 
+/** Sahifa sarlavhasi (qidiruv tizimlari bu sahifani indekslamaydi) */
 export async function generateMetadata(): Promise<Metadata> {
   return { title: (await tOl())("Mening kutubxonam"), robots: { index: false } }
 }
 
+/** "Mening kutubxonam" sahifasi: sessiya tekshirilguncha skelet ko'rsatiladi */
 export default function MeningKutubxonamPage() {
   return (
     <div className="mx-auto flex w-full max-w-6xl flex-col gap-8 px-4 py-10 sm:px-6">
@@ -35,6 +37,7 @@ export default function MeningKutubxonamPage() {
   )
 }
 
+/** Foydalanuvchi kutubxonasi: statistika, yillik maqsad, kitoblar (holat bo'yicha), xatcho'plar va tavsiyalar */
 async function Library() {
   const user = await getCurrentUser()
   if (!user) redirect("/kirish?keyin=/mening-kutubxonam")
@@ -107,6 +110,7 @@ async function Library() {
   )
 }
 
+/** Kutubxonada hali kitob bo'lmaganda ko'rinadigan taklif (katalogga o'tish) */
 async function EmptyState() {
   const t = await tOl()
   return (
@@ -127,6 +131,7 @@ async function EmptyState() {
   )
 }
 
+/** Bitta statistika kartochkasi (belgi, nomi va soni) */
 function Stat({ icon, label, value }: { icon: React.ReactNode; label: string; value: number }) {
   return (
     <div className="flex flex-col gap-1 rounded-xl border bg-card/60 p-3">
@@ -138,6 +143,7 @@ function Stat({ icon, label, value }: { icon: React.ReactNode; label: string; va
   )
 }
 
+/** Kutubxona yuklanayotganda ko'rinadigan skelet */
 function LibrarySkeleton() {
   return (
     <div className="flex flex-col gap-8">

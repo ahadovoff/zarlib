@@ -17,6 +17,7 @@ type Ctx = ReaderState & {
 
 const ReaderContext = createContext<Ctx | null>(null)
 
+/** O'qish oynasining umumiy holati (joriy bob va o'qilgan foiz) — ichidagi barcha komponentlarga beriladi */
 export function ReaderProvider({ jami, children }: { jami: number; children: React.ReactNode }) {
   const [state, setState] = useState<ReaderState>({ bob: 0, jami, umumiy: 0 })
   const value = useMemo<Ctx>(
@@ -30,6 +31,7 @@ export function ReaderProvider({ jami, children }: { jami: number; children: Rea
   return <ReaderContext value={value}>{children}</ReaderContext>
 }
 
+/** React hook: o'qish oynasining umumiy holatini olish */
 export function useReader() {
   const ctx = use(ReaderContext)
   if (!ctx) throw new Error("useReader ReaderProvider ichida ishlatilishi kerak")

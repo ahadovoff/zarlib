@@ -6,6 +6,7 @@ import { YordamchiSuhbat } from "@/components/ai/yordamchi-suhbat"
 import { Skeleton } from "@/components/ui/skeleton"
 import { tOl } from "@/lib/til/server"
 
+/** Sahifa sarlavhasi va tavsifi (brauzer oynasi va qidiruv tizimlari uchun) */
 export async function generateMetadata(): Promise<Metadata> {
   const t = await tOl()
   return {
@@ -14,6 +15,7 @@ export async function generateMetadata(): Promise<Metadata> {
   }
 }
 
+/** AI yordamchi sahifasi: kitob tanlashga yordam beruvchi suhbat */
 export default async function YordamchiPage() {
   const t = await tOl()
   return (

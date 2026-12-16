@@ -39,6 +39,7 @@ const buttonVariants = cva(
   }
 )
 
+/** Tugma (sayt uslubidagi turlari va o'lchamlari bilan) (shadcn/ui) */
 function Button({
   className,
   variant = "default",
