@@ -1,6 +1,7 @@
 import { Suspense } from "react"
 
 import { YordamchiTugma } from "@/components/ai/yordamchi-tugma"
+import { OltinFon } from "@/components/oltin-fon"
 import { SessionProvider } from "@/components/session-provider"
 import { SiteFooter } from "@/components/site-footer"
 import { SiteHeader } from "@/components/site-header"
@@ -13,8 +14,10 @@ export default function SaytLayout({ children }: { children: React.ReactNode }) 
 
   return (
     <SessionProvider sessionPromise={sessionPromise}>
+      {/* Jonli fon: uchayotgan oltin varaqlar va chang (kontent uning ustida turadi) */}
+      <OltinFon />
       <SiteHeader />
-      <main className="flex flex-1 flex-col">{children}</main>
+      <main className="relative z-[1] flex flex-1 flex-col">{children}</main>
       <SiteFooter />
       {/* AI yordamchi tugmasi: kalit bo'lmasa ko'rinmaydi (sessiya ma'lumoti kelgach aniqlanadi) */}
       <Suspense fallback={null}>

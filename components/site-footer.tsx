@@ -9,7 +9,7 @@ export async function SiteFooter() {
   const janrlar = await getJanrlar()
   const t = await tOl()
   return (
-    <footer className="mt-auto border-t bg-card/40">
+    <footer className="relative z-[1] mt-auto border-t bg-card/40">
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 sm:px-6 md:grid-cols-[1.4fr_1fr_1fr]">
         <div className="flex flex-col gap-3">
           <Logo />
