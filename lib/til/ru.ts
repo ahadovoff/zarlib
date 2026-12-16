@@ -541,4 +541,9 @@ export const RU: Record<string, string> = {
   "Iqtibos 1000 belgidan oshmasin — qisqaroq parcha tanlang.": "Цитата не должна превышать 1000 символов — выберите фрагмент короче.",
   "Saqlab bo'lmadi.": "Не удалось сохранить.",
   "Ochiq API (dasturchilar uchun)": "Открытый API (для разработчиков)",
+  "Kutubxonadagi barcha mualliflar va ularning asarlari.": "Все авторы библиотеки и их произведения.",
+  "Kutubxonamiz mualliflari": "Авторы нашей библиотеки",
+  "{m} muallif, {k} ta kitob — alifbo tartibida.": "Авторов: {m}, книг: {k} — по алфавиту.",
+  "Alifbo": "Алфавит",
+  "{n} ta kitob": "Книг: {n}",
 }
