@@ -7,8 +7,6 @@ import { Menu } from "lucide-react"
 
 import { Logo } from "@/components/logo"
 import { isActive, NAV_ITEMS } from "@/components/site-nav"
-import { Girlyanda } from "@/components/qish/girlyanda"
-import { QorTugma } from "@/components/qish/qor-tugma"
 import { ThemeToggle } from "@/components/theme-toggle"
 import { useT } from "@/components/til-provider"
 import { TilTanlash } from "@/components/til-tanlash"
@@ -47,7 +45,7 @@ function SiteHeaderActive() {
 function SiteHeaderView({ pathname }: { pathname: string | null }) {
   const t = useT()
   return (
-    <header className="qor-shapka sticky top-0 z-40 border-b bg-background/80 backdrop-blur-md supports-backdrop-filter:bg-background/65">
+    <header className="sticky top-0 z-40 border-b bg-background/80 backdrop-blur-md supports-backdrop-filter:bg-background/65">
       <div className="mx-auto flex h-[4.5rem] max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
         <Link href="/" aria-label={`ZARLIB — ${t("bosh sahifa")}`} className="rounded-md outline-none focus-visible:ring-3 focus-visible:ring-ring/50">
           <Logo />
@@ -82,7 +80,6 @@ function SiteHeaderView({ pathname }: { pathname: string | null }) {
         </nav>
         <div className="hidden items-center gap-1 lg:flex">
           <TilTanlash />
-          <QorTugma />
           <ThemeToggle />
           <Suspense fallback={<span className="ml-1 size-8 rounded-full bg-muted" />}>
             <DesktopUserMenu />
@@ -92,7 +89,6 @@ function SiteHeaderView({ pathname }: { pathname: string | null }) {
         {/* Telefon menyusi */}
         <div className="flex items-center gap-1 lg:hidden">
           <TilTanlash className="px-1.5" />
-          <QorTugma />
           <ThemeToggle />
           <Sheet>
             <SheetTrigger render={<Button variant="ghost" size="icon" aria-label={t("Menyuni ochish")} />}>
@@ -147,7 +143,6 @@ function SiteHeaderView({ pathname }: { pathname: string | null }) {
           </Sheet>
         </div>
       </div>
-      <Girlyanda />
     </header>
   )
 }

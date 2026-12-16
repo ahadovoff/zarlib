@@ -33,7 +33,6 @@ export function BookCover({
   if (book.muqova) {
     return (
       <div className={base}>
-        <span aria-hidden="true" className="qor-muqova" />
         <Image
           src={book.muqova}
           alt={alt}
@@ -56,7 +55,6 @@ export function BookCover({
       role="img"
       aria-label={alt}
     >
-      <span aria-hidden="true" className="qor-muqova" />
       {/* Umurtqa soyasi */}
       <span className="absolute inset-y-0 left-0 w-[6%] bg-gradient-to-r from-black/35 to-transparent" />
       {/* Ramka */}
