@@ -5,7 +5,7 @@
 🌐 **Sayt:** https://zarlib-95m2.vercel.app
 📖 **Ochiq API qo‘llanmasi:** https://zarlib-95m2.vercel.app/api-hujjat
 
-Muallif: **Asilbek Ahadov**, DI-314 guruhi, 2026
+Muallif: **Asilbek Ahadov**
 
 ---
 
