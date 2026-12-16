@@ -17,7 +17,7 @@ export default function SaytLayout({ children }: { children: React.ReactNode }) 
       {/* Jonli fon: uchayotgan oltin varaqlar va chang (kontent uning ustida turadi) */}
       <OltinFon />
       <SiteHeader />
-      <main className="relative z-[1] flex flex-1 flex-col">{children}</main>
+      <main className="relative flex flex-1 flex-col">{children}</main>
       <SiteFooter />
       {/* AI yordamchi tugmasi: kalit bo'lmasa ko'rinmaydi (sessiya ma'lumoti kelgach aniqlanadi) */}
       <Suspense fallback={null}>
